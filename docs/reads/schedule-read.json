@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:10:25.605Z",
+  "generatedAt": "2026-11-28T20:42:00.372Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-28",
@@ -308,11 +308,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 111,
+        "final": 113,
         "scheduled": 266,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 1,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 4
@@ -684,11 +684,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MAN",
-        "awayAbbr": "BRE"
+        "awayAbbr": "BRE",
+        "score": [
+          0,
+          4
+        ]
       },
       "localDay": "2026-11-28",
       "localWeekday": "Saturday, Nov 28",
@@ -711,11 +715,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LEE",
-        "awayAbbr": "COV"
+        "awayAbbr": "COV",
+        "score": [
+          3,
+          0
+        ]
       },
       "localDay": "2026-11-28",
       "localWeekday": "Saturday, Nov 28",
