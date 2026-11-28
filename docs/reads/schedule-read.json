@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:42:00.372Z",
+  "generatedAt": "2026-11-28T23:24:40.553Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-28",
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1226,
         "final": 281,
-        "scheduled": 945,
+        "scheduled": 943,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 46,
         "inWindowReal": 46,
         "inWindowFollowed": 7
@@ -405,9 +405,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-11-28T22:00:00.000Z",
+      "nextGameUtc": "2026-11-29T01:00:00.000Z",
       "nextGameLocalDay": "2026-11-28",
-      "nextGameLabel": "Orlando Magic at Washington Wizards",
+      "nextGameLabel": "Indiana Pacers at Chicago Bulls",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -772,7 +772,7 @@
       "tv": [
         "MNMT2"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
@@ -798,7 +798,7 @@
       "tv": [
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
