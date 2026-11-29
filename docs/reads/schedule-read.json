@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:05:08.787Z",
+  "generatedAt": "2026-11-29T23:44:10.633Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-29",
@@ -98,11 +98,11 @@
       "inWindowGameIds": [
         "401873092"
       ],
-      "nextGameUtc": "2026-11-29T21:25:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLocal": "Sunday, Nov 29 at 2:25 PM",
-      "nextGameLabel": "Washington Commanders at Arizona Cardinals",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T21:05:00.000Z",
+      "nextGameLocalDay": "2026-12-06",
+      "nextGameLocal": "Sunday, Dec 6 at 2:05 PM",
+      "nextGameLabel": "Philadelphia Eagles at Arizona Cardinals",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -117,11 +117,11 @@
       "inWindowGameIds": [
         "401873091"
       ],
-      "nextGameUtc": "2026-11-29T21:25:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLocal": "Sunday, Nov 29 at 2:25 PM",
-      "nextGameLabel": "Seattle Seahawks at San Francisco 49ers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-08T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-07",
+      "nextGameLocal": "Monday, Dec 7 at 6:15 PM",
+      "nextGameLabel": "Dallas Cowboys at Seattle Seahawks",
+      "daysUntilNextGame": 8,
       "note": null
     },
     {
@@ -136,11 +136,11 @@
       "inWindowGameIds": [
         "401873091"
       ],
-      "nextGameUtc": "2026-11-29T21:25:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLocal": "Sunday, Nov 29 at 2:25 PM",
-      "nextGameLabel": "Seattle Seahawks at San Francisco 49ers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-06",
+      "nextGameLocal": "Sunday, Dec 6 at 11:00 AM",
+      "nextGameLabel": "San Francisco 49ers at New York Giants",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -218,11 +218,11 @@
         "401910062",
         "401910077"
       ],
-      "nextGameUtc": "2026-11-29T23:00:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLocal": "Sunday, Nov 29 at 4:00 PM",
-      "nextGameLabel": "Denver Nuggets at Toronto Raptors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-01T00:00:00.000Z",
+      "nextGameLocalDay": "2026-11-30",
+      "nextGameLocal": "Monday, Nov 30 at 5:00 PM",
+      "nextGameLabel": "Denver Nuggets at Detroit Pistons",
+      "daysUntilNextGame": 1,
       "note": null
     },
     {
@@ -353,10 +353,10 @@
       "counts": {
         "total": 272,
         "final": 168,
-        "scheduled": 97,
+        "scheduled": 95,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 7,
+        "pastUnresolved": 9,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 3
@@ -365,9 +365,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T21:25:00.000Z",
+      "nextGameUtc": "2026-11-30T01:20:00.000Z",
       "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Seattle Seahawks at San Francisco 49ers",
+      "nextGameLabel": "Las Vegas Raiders at Cleveland Browns",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -395,10 +395,10 @@
       "counts": {
         "total": 1226,
         "final": 286,
-        "scheduled": 937,
+        "scheduled": 932,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 8,
         "inWindow": 43,
         "inWindowReal": 43,
         "inWindowFollowed": 7
@@ -407,9 +407,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T22:00:00.000Z",
+      "nextGameUtc": "2026-11-30T01:30:00.000Z",
       "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Phoenix Suns at Utah Jazz",
+      "nextGameLabel": "LA Clippers at Golden State Warriors",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -1141,7 +1141,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SF",
@@ -1171,7 +1171,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARI",
@@ -1203,7 +1203,7 @@
         "Jazz+",
         "Arizona's Family 3TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
@@ -1227,7 +1227,7 @@
       "awayLabel": "Orlando Magic",
       "venue": "Little Caesars Arena, Detroit",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -1251,7 +1251,7 @@
       "awayLabel": "Atlanta Hawks",
       "venue": "Madison Square Garden, New York",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NY",
@@ -1275,7 +1275,7 @@
       "awayLabel": "Denver Nuggets",
       "venue": "Scotiabank Arena, Toronto",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -1305,7 +1305,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
