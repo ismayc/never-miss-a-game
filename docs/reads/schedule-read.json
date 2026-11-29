@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:10:24.126Z",
+  "generatedAt": "2026-11-29T15:09:14.261Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-29",
@@ -311,10 +311,10 @@
       "counts": {
         "total": 380,
         "final": 114,
-        "scheduled": 265,
+        "scheduled": 261,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 5,
         "inWindow": 23,
         "inWindowReal": 23,
         "inWindowFollowed": 6
@@ -323,9 +323,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T14:05:00.000Z",
+      "nextGameUtc": "2026-11-29T16:30:00.000Z",
       "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Tottenham Hotspur at Sunderland",
+      "nextGameLabel": "Manchester City at Arsenal",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -715,7 +715,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SUN",
@@ -741,7 +741,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
@@ -767,7 +767,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CRY",
@@ -794,7 +794,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BHA",
