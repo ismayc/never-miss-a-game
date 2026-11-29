@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:24:40.553Z",
+  "generatedAt": "2026-11-29T00:10:27.090Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-28",
@@ -308,11 +308,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 113,
+        "final": 114,
         "scheduled": 266,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 4
@@ -746,11 +746,15 @@
         "USA Net",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
-        "awayAbbr": "AVL"
+        "awayAbbr": "AVL",
+        "score": [
+          2,
+          2
+        ]
       },
       "localDay": "2026-11-28",
       "localWeekday": "Saturday, Nov 28",
