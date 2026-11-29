@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:10:27.090Z",
+  "generatedAt": "2026-11-29T05:51:07.370Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-28",
@@ -392,11 +392,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1226,
-        "final": 281,
-        "scheduled": 943,
+        "final": 282,
+        "scheduled": 940,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 4,
         "inWindow": 46,
         "inWindowReal": 46,
         "inWindowFollowed": 7
@@ -405,10 +405,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T01:00:00.000Z",
-      "nextGameLocalDay": "2026-11-28",
-      "nextGameLabel": "Indiana Pacers at Chicago Bulls",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-11-29T20:30:00.000Z",
+      "nextGameLocalDay": "2026-11-29",
+      "nextGameLabel": "Miami Heat at Cleveland Cavaliers",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -774,13 +774,18 @@
       "awayLabel": "Orlando Magic",
       "venue": "Capital One Arena, Washington",
       "tv": [
-        "MNMT2"
+        "MNMT2",
+        "MNMT"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
-        "awayAbbr": "ORL"
+        "awayAbbr": "ORL",
+        "score": [
+          91,
+          116
+        ]
       },
       "localDay": "2026-11-28",
       "localWeekday": "Saturday, Nov 28",
@@ -828,7 +833,7 @@
       "tv": [
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -856,7 +861,7 @@
         "Bucks App",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
@@ -882,7 +887,7 @@
       "tv": [
         "NBA TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
