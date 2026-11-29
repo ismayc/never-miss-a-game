@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:09:14.261Z",
+  "generatedAt": "2026-11-29T18:10:19.603Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-29",
@@ -176,11 +176,11 @@
         "401879218",
         "401879214"
       ],
-      "nextGameUtc": "2026-11-29T16:30:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLocal": "Sunday, Nov 29 at 9:30 AM",
-      "nextGameLabel": "Manchester City at Arsenal",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-02T19:30:00.000Z",
+      "nextGameLocalDay": "2026-12-02",
+      "nextGameLocal": "Wednesday, Dec 2 at 12:30 PM",
+      "nextGameLabel": "Leeds United at Manchester City",
+      "daysUntilNextGame": 3,
       "note": null
     },
     {
@@ -310,8 +310,8 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 114,
-        "scheduled": 261,
+        "final": 115,
+        "scheduled": 260,
         "placeholder": 0,
         "postponed": 0,
         "pastUnresolved": 5,
@@ -323,10 +323,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T16:30:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Manchester City at Arsenal",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-01T20:00:00.000Z",
+      "nextGameLocalDay": "2026-12-01",
+      "nextGameLabel": "Ipswich Town at Coventry City",
+      "daysUntilNextGame": 2,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -353,10 +353,10 @@
       "counts": {
         "total": 272,
         "final": 168,
-        "scheduled": 104,
+        "scheduled": 98,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 6,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 3
@@ -365,9 +365,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-11-29T18:00:00.000Z",
+      "nextGameUtc": "2026-11-29T21:05:00.000Z",
       "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Atlanta Falcons at Minnesota Vikings",
+      "nextGameLabel": "New England Patriots at Los Angeles Chargers",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -687,11 +687,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
-        "awayAbbr": "LIV"
+        "awayAbbr": "LIV",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -821,7 +825,7 @@
         "USA Net",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
@@ -849,7 +853,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -876,7 +880,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
@@ -903,7 +907,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CIN",
@@ -930,7 +934,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
@@ -957,7 +961,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -984,7 +988,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "JAX",
