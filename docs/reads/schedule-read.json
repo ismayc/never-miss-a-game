@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-30T06:10:20.764Z",
+  "generatedAt": "2026-11-30T12:10:21.753Z",
   "tz": "America/Phoenix",
   "window": {
-    "from": "2026-11-29",
-    "to": "2026-12-05",
+    "from": "2026-11-30",
+    "to": "2026-12-06",
     "days": 7,
     "localDays": [
-      "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ]
   },
   "root": "/home/runner/work/never-miss-a-game/sports-trackers",
@@ -96,13 +96,13 @@
       "totalThisSeason": 17,
       "inWindow": 1,
       "inWindowGameIds": [
-        "401873092"
+        "401873104"
       ],
       "nextGameUtc": "2026-12-06T21:05:00.000Z",
       "nextGameLocalDay": "2026-12-06",
       "nextGameLocal": "Sunday, Dec 6 at 2:05 PM",
       "nextGameLabel": "Philadelphia Eagles at Arizona Cardinals",
-      "daysUntilNextGame": 7,
+      "daysUntilNextGame": 6,
       "note": null
     },
     {
@@ -113,15 +113,13 @@
       "why": "NFC West — following the whole division keeps the standings picture legible.",
       "sourceStatus": "ok",
       "totalThisSeason": 17,
-      "inWindow": 1,
-      "inWindowGameIds": [
-        "401873091"
-      ],
+      "inWindow": 0,
+      "inWindowGameIds": [],
       "nextGameUtc": "2026-12-08T01:15:00.000Z",
       "nextGameLocalDay": "2026-12-07",
       "nextGameLocal": "Monday, Dec 7 at 6:15 PM",
       "nextGameLabel": "Dallas Cowboys at Seattle Seahawks",
-      "daysUntilNextGame": 8,
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -134,13 +132,13 @@
       "totalThisSeason": 17,
       "inWindow": 1,
       "inWindowGameIds": [
-        "401873091"
+        "401873095"
       ],
       "nextGameUtc": "2026-12-06T18:00:00.000Z",
       "nextGameLocalDay": "2026-12-06",
       "nextGameLocal": "Sunday, Dec 6 at 11:00 AM",
       "nextGameLabel": "San Francisco 49ers at New York Giants",
-      "daysUntilNextGame": 7,
+      "daysUntilNextGame": 6,
       "note": null
     },
     {
@@ -159,7 +157,7 @@
       "nextGameLocalDay": "2026-12-03",
       "nextGameLocal": "Thursday, Dec 3 at 6:15 PM",
       "nextGameLabel": "Kansas City Chiefs at Los Angeles Rams",
-      "daysUntilNextGame": 4,
+      "daysUntilNextGame": 3,
       "note": null
     },
     {
@@ -170,9 +168,8 @@
       "why": "Erling Haaland. Worth rearranging a morning for.",
       "sourceStatus": "ok",
       "totalThisSeason": 38,
-      "inWindow": 3,
+      "inWindow": 2,
       "inWindowGameIds": [
-        "401878753",
         "401879218",
         "401879214"
       ],
@@ -180,7 +177,7 @@
       "nextGameLocalDay": "2026-12-02",
       "nextGameLocal": "Wednesday, Dec 2 at 12:30 PM",
       "nextGameLabel": "Leeds United at Manchester City",
-      "daysUntilNextGame": 3,
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -191,9 +188,8 @@
       "why": "Szoboszlai is my favorite footballer, full stop.",
       "sourceStatus": "ok",
       "totalThisSeason": 38,
-      "inWindow": 3,
+      "inWindow": 2,
       "inWindowGameIds": [
-        "401879229",
         "401879219",
         "401879213"
       ],
@@ -201,7 +197,7 @@
       "nextGameLocalDay": "2026-12-02",
       "nextGameLocal": "Wednesday, Dec 2 at 12:30 PM",
       "nextGameLabel": "Sunderland at Liverpool",
-      "daysUntilNextGame": 3,
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -214,15 +210,15 @@
       "totalThisSeason": 82,
       "inWindow": 3,
       "inWindowGameIds": [
-        "401910057",
         "401910062",
-        "401910077"
+        "401910077",
+        "401937102"
       ],
       "nextGameUtc": "2026-12-01T00:00:00.000Z",
       "nextGameLocalDay": "2026-11-30",
       "nextGameLocal": "Monday, Nov 30 at 5:00 PM",
       "nextGameLabel": "Denver Nuggets at Detroit Pistons",
-      "daysUntilNextGame": 1,
+      "daysUntilNextGame": 0,
       "note": null
     },
     {
@@ -233,9 +229,8 @@
       "why": "Gotta support the Alien.",
       "sourceStatus": "ok",
       "totalThisSeason": 81,
-      "inWindow": 4,
+      "inWindow": 3,
       "inWindowGameIds": [
-        "401910052",
         "401910066",
         "401910088",
         "401909451"
@@ -244,7 +239,7 @@
       "nextGameLocalDay": "2026-11-30",
       "nextGameLocal": "Monday, Nov 30 at 6:00 PM",
       "nextGameLabel": "San Antonio Spurs at Milwaukee Bucks",
-      "daysUntilNextGame": 1,
+      "daysUntilNextGame": 0,
       "note": null
     }
   ],
@@ -301,8 +296,8 @@
         "tone": "on"
       },
       "week": {
-        "start": "2026-11-23",
-        "end": "2026-11-29",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "startsOn": "Monday"
       },
       "locale": "en-GB",
@@ -315,9 +310,9 @@
         "placeholder": 0,
         "postponed": 0,
         "pastUnresolved": 0,
-        "inWindow": 23,
-        "inWindowReal": 23,
-        "inWindowFollowed": 6
+        "inWindow": 20,
+        "inWindowReal": 20,
+        "inWindowFollowed": 4
       },
       "dataRange": {
         "first": "2026-08-21T19:00:00.000Z",
@@ -326,7 +321,7 @@
       "nextGameUtc": "2026-12-01T20:00:00.000Z",
       "nextGameLocalDay": "2026-12-01",
       "nextGameLabel": "Ipswich Town at Coventry City",
-      "daysUntilNextGame": 2,
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -357,8 +352,8 @@
         "placeholder": 0,
         "postponed": 0,
         "pastUnresolved": 0,
-        "inWindow": 12,
-        "inWindowReal": 12,
+        "inWindow": 14,
+        "inWindowReal": 14,
         "inWindowFollowed": 3
       },
       "dataRange": {
@@ -368,7 +363,7 @@
       "nextGameUtc": "2026-12-01T01:15:00.000Z",
       "nextGameLocalDay": "2026-11-30",
       "nextGameLabel": "Carolina Panthers at Tampa Bay Buccaneers",
-      "daysUntilNextGame": 1,
+      "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -394,14 +389,14 @@
       "commitsScores": true,
       "counts": {
         "total": 1226,
-        "final": 290,
+        "final": 296,
         "scheduled": 930,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 6,
-        "inWindow": 43,
-        "inWindowReal": 43,
-        "inWindowFollowed": 7
+        "pastUnresolved": 0,
+        "inWindow": 40,
+        "inWindowReal": 40,
+        "inWindowFollowed": 6
       },
       "dataRange": {
         "first": "2026-10-20T19:00:00.000Z",
@@ -410,7 +405,7 @@
       "nextGameUtc": "2026-12-01T00:00:00.000Z",
       "nextGameLocalDay": "2026-11-30",
       "nextGameLabel": "Washington Wizards at Charlotte Hornets",
-      "daysUntilNextGame": 1,
+      "daysUntilNextGame": 0,
       "notes": []
     },
     {
@@ -505,8 +500,8 @@
         "tone": "cold"
       },
       "week": {
-        "start": "2026-11-23",
-        "end": "2026-11-29",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "startsOn": "Monday"
       },
       "locale": "en-GB",
@@ -549,8 +544,8 @@
         "tone": "cold"
       },
       "week": {
-        "start": "2026-11-23",
-        "end": "2026-11-29",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "startsOn": "Monday"
       },
       "locale": "en-GB",
@@ -591,8 +586,8 @@
         "tone": "cold"
       },
       "week": {
-        "start": "2026-11-23",
-        "end": "2026-11-29",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "startsOn": "Monday"
       },
       "locale": "en-GB",
@@ -633,8 +628,8 @@
         "tone": "cold"
       },
       "week": {
-        "start": "2026-11-23",
-        "end": "2026-11-29",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "startsOn": "Monday"
       },
       "locale": "en-GB",
@@ -667,797 +662,13 @@
   "counts": {
     "sourcesOk": 10,
     "sourcesMissing": 0,
-    "gamesInWindow": 78,
-    "realGamesInWindow": 78,
+    "gamesInWindow": 74,
+    "realGamesInWindow": 74,
     "placeholdersInWindow": 0,
     "postponedInWindow": 0,
-    "followedGamesInWindow": 16
+    "followedGamesInWindow": 13
   },
   "games": [
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401879229",
-      "startUtc": "2026-11-29T12:00:00.000Z",
-      "homeLabel": "Everton",
-      "awayLabel": "Liverpool",
-      "venue": "Hill Dickinson Stadium, Liverpool",
-      "tv": [
-        "USA Net",
-        "Universo"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "EVE",
-        "awayAbbr": "LIV",
-        "score": [
-          1,
-          1
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "05:00",
-      "localTimeUser": "5:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "Liverpool"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401879224",
-      "startUtc": "2026-11-29T14:05:00.000Z",
-      "homeLabel": "Sunderland",
-      "awayLabel": "Tottenham Hotspur",
-      "venue": "Stadium of Light, Sunderland",
-      "tv": [
-        "Peacock"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "SUN",
-        "awayAbbr": "TOT",
-        "score": [
-          0,
-          2
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "07:05",
-      "localTimeUser": "7:05 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401879228",
-      "startUtc": "2026-11-29T14:05:00.000Z",
-      "homeLabel": "Fulham",
-      "awayLabel": "AFC Bournemouth",
-      "venue": "Craven Cottage, London",
-      "tv": [
-        "Peacock"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "FUL",
-        "awayAbbr": "BOU",
-        "score": [
-          1,
-          2
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "07:05",
-      "localTimeUser": "7:05 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401879230",
-      "startUtc": "2026-11-29T14:05:00.000Z",
-      "homeLabel": "Crystal Palace",
-      "awayLabel": "Hull City",
-      "venue": "Selhurst Park, London",
-      "tv": [
-        "Peacock"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "CRY",
-        "awayAbbr": "HUL",
-        "score": [
-          2,
-          3
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "07:05",
-      "localTimeUser": "7:05 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401879231",
-      "startUtc": "2026-11-29T14:05:00.000Z",
-      "homeLabel": "Brighton & Hove Albion",
-      "awayLabel": "Newcastle United",
-      "venue": "American Express Stadium, Falmer",
-      "tv": [
-        "USA Net",
-        "Universo"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "BHA",
-        "awayAbbr": "NEW",
-        "score": [
-          0,
-          1
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "07:05",
-      "localTimeUser": "7:05 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
-      "id": "401878753",
-      "startUtc": "2026-11-29T16:30:00.000Z",
-      "homeLabel": "Arsenal",
-      "awayLabel": "Manchester City",
-      "venue": "Emirates Stadium, London",
-      "tv": [
-        "USA Net",
-        "Tele"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "ARS",
-        "awayAbbr": "MNC",
-        "score": [
-          2,
-          2
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "09:30",
-      "localTimeUser": "9:30 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "Manchester City"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873084",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Minnesota Vikings",
-      "awayLabel": "Atlanta Falcons",
-      "venue": "U.S. Bank Stadium, Minneapolis",
-      "tv": [
-        "Fox"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "MIN",
-        "awayAbbr": "ATL",
-        "week": 12,
-        "score": [
-          28,
-          14
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873085",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Houston Texans",
-      "awayLabel": "Baltimore Ravens",
-      "venue": "Reliant Stadium, Houston",
-      "tv": [
-        "CBS"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "HOU",
-        "awayAbbr": "BAL",
-        "week": 12,
-        "score": [
-          26,
-          23
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873087",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Cincinnati Bengals",
-      "awayLabel": "New Orleans Saints",
-      "venue": "Paycor Stadium, Cincinnati",
-      "tv": [
-        "CBS"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "CIN",
-        "awayAbbr": "NO",
-        "week": 12,
-        "score": [
-          19,
-          9
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873088",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Indianapolis Colts",
-      "awayLabel": "New York Giants",
-      "venue": "Lucas Oil Stadium, Indianapolis",
-      "tv": [
-        "Fox"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "IND",
-        "awayAbbr": "NYG",
-        "week": 12,
-        "score": [
-          30,
-          34
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873089",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Miami Dolphins",
-      "awayLabel": "New York Jets",
-      "venue": "Hard Rock Stadium, Miami Gardens",
-      "tv": [
-        "CBS"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "MIA",
-        "awayAbbr": "NYJ",
-        "week": 12,
-        "score": [
-          12,
-          23
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873090",
-      "startUtc": "2026-11-29T18:00:00.000Z",
-      "homeLabel": "Jacksonville Jaguars",
-      "awayLabel": "Tennessee Titans",
-      "venue": "EverBank Stadium, Jacksonville",
-      "tv": [
-        "Fox"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "JAX",
-        "awayAbbr": "TEN",
-        "week": 12,
-        "score": [
-          37,
-          20
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "11:00 AM",
-      "localTimeUser": "11:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910054",
-      "startUtc": "2026-11-29T20:30:00.000Z",
-      "homeLabel": "Cleveland Cavaliers",
-      "awayLabel": "Miami Heat",
-      "venue": "Rocket Arena, Cleveland",
-      "tv": [
-        "DAZN CLE"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "CLE",
-        "awayAbbr": "MIA",
-        "score": [
-          119,
-          124
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "1:30 PM",
-      "localTimeUser": "1:30 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910051",
-      "startUtc": "2026-11-29T21:00:00.000Z",
-      "homeLabel": "Memphis Grizzlies",
-      "awayLabel": "Los Angeles Lakers",
-      "venue": "FedExForum, Memphis",
-      "tv": [
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +",
-        "DAZN MEM"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "MEM",
-        "awayAbbr": "LAL",
-        "score": [
-          95,
-          103
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "2:00 PM",
-      "localTimeUser": "2:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910052",
-      "startUtc": "2026-11-29T21:00:00.000Z",
-      "homeLabel": "San Antonio Spurs",
-      "awayLabel": "Boston Celtics",
-      "venue": "Frost Bank Center, San Antonio",
-      "tv": [
-        "NBA TV",
-        "DAZN SAS"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "SA",
-        "awayAbbr": "BOS",
-        "score": [
-          126,
-          105
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "2:00 PM",
-      "localTimeUser": "2:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "San Antonio Spurs"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873093",
-      "startUtc": "2026-11-29T21:05:00.000Z",
-      "homeLabel": "Los Angeles Chargers",
-      "awayLabel": "New England Patriots",
-      "venue": "SoFi Stadium, Inglewood",
-      "tv": [
-        "CBS"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "LAC",
-        "awayAbbr": "NE",
-        "week": 12,
-        "score": [
-          10,
-          35
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "2:05 PM",
-      "localTimeUser": "2:05 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873091",
-      "startUtc": "2026-11-29T21:25:00.000Z",
-      "homeLabel": "San Francisco 49ers",
-      "awayLabel": "Seattle Seahawks",
-      "venue": "Levi's Stadium, Santa Clara",
-      "tv": [
-        "Fox"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "SF",
-        "awayAbbr": "SEA",
-        "week": 12,
-        "score": [
-          20,
-          17
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "2:25 PM",
-      "localTimeUser": "2:25 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "Seattle Seahawks",
-        "San Francisco 49ers"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873092",
-      "startUtc": "2026-11-29T21:25:00.000Z",
-      "homeLabel": "Arizona Cardinals",
-      "awayLabel": "Washington Commanders",
-      "venue": "State Farm Stadium, Glendale",
-      "tv": [
-        "Fox"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "ARI",
-        "awayAbbr": "WSH",
-        "week": 12,
-        "score": [
-          17,
-          27
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "2:25 PM",
-      "localTimeUser": "2:25 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "Arizona Cardinals"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910053",
-      "startUtc": "2026-11-29T22:00:00.000Z",
-      "homeLabel": "Utah Jazz",
-      "awayLabel": "Phoenix Suns",
-      "venue": "Delta Center, Salt Lake City",
-      "tv": [
-        "Suns Live",
-        "KJZZ-TV",
-        "Jazz+",
-        "Arizona's Family 3TV"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "UTAH",
-        "awayAbbr": "PHX",
-        "score": [
-          112,
-          105
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "3:00 PM",
-      "localTimeUser": "3:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910055",
-      "startUtc": "2026-11-29T23:00:00.000Z",
-      "homeLabel": "Detroit Pistons",
-      "awayLabel": "Orlando Magic",
-      "venue": "Little Caesars Arena, Detroit",
-      "tv": [],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "DET",
-        "awayAbbr": "ORL"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "4:00 PM",
-      "localTimeUser": "4:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910056",
-      "startUtc": "2026-11-29T23:00:00.000Z",
-      "homeLabel": "New York Knicks",
-      "awayLabel": "Atlanta Hawks",
-      "venue": "Madison Square Garden, New York",
-      "tv": [],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "NY",
-        "awayAbbr": "ATL"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "4:00 PM",
-      "localTimeUser": "4:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910057",
-      "startUtc": "2026-11-29T23:00:00.000Z",
-      "homeLabel": "Toronto Raptors",
-      "awayLabel": "Denver Nuggets",
-      "venue": "Scotiabank Arena, Toronto",
-      "tv": [],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "TOR",
-        "awayAbbr": "DEN"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "4:00 PM",
-      "localTimeUser": "4:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [
-        "Denver Nuggets"
-      ],
-      "followed": true
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910058",
-      "startUtc": "2026-11-29T23:00:00.000Z",
-      "homeLabel": "Portland Trail Blazers",
-      "awayLabel": "New Orleans Pelicans",
-      "venue": "Moda Center, Portland",
-      "tv": [
-        "BlazerVision",
-        "GCSEN",
-        "Pelicans.com"
-      ],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "POR",
-        "awayAbbr": "NO"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "4:00 PM",
-      "localTimeUser": "4:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nfl",
-      "sportName": "NFL",
-      "emoji": "🏈",
-      "id": "401873086",
-      "startUtc": "2026-11-30T01:20:00.000Z",
-      "homeLabel": "Cleveland Browns",
-      "awayLabel": "Las Vegas Raiders",
-      "venue": "Huntington Bank Field, Cleveland",
-      "tv": [
-        "NBC"
-      ],
-      "status": "final",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "CLE",
-        "awayAbbr": "LV",
-        "week": 12,
-        "score": [
-          13,
-          16
-        ]
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "6:20 PM",
-      "localTimeUser": "6:20 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910059",
-      "startUtc": "2026-11-30T01:30:00.000Z",
-      "homeLabel": "Golden State Warriors",
-      "awayLabel": "LA Clippers",
-      "venue": "Chase Center, San Francisco",
-      "tv": [
-        "ClipperVision"
-      ],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "GS",
-        "awayAbbr": "LAC"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "6:30 PM",
-      "localTimeUser": "6:30 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "nba",
-      "sportName": "NBA",
-      "emoji": "🏀",
-      "id": "401910060",
-      "startUtc": "2026-11-30T02:00:00.000Z",
-      "homeLabel": "Sacramento Kings",
-      "awayLabel": "Minnesota Timberwolves",
-      "venue": "Golden 1 Center, Sacramento",
-      "tv": [
-        "DAZN MIN"
-      ],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "SAC",
-        "awayAbbr": "MIN"
-      },
-      "localDay": "2026-11-29",
-      "localWeekday": "Sunday, Nov 29",
-      "localTime": "7:00 PM",
-      "localTimeUser": "7:00 PM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
     {
       "sport": "nba",
       "sportName": "NBA",
@@ -2817,6 +2028,590 @@
       "tz": "America/Phoenix",
       "followedBy": [],
       "followed": false
+    },
+    {
+      "sport": "epl",
+      "sportName": "Premier League",
+      "emoji": "⚽",
+      "id": "401878748",
+      "startUtc": "2026-12-06T14:00:00.000Z",
+      "homeLabel": "Newcastle United",
+      "awayLabel": "Sunderland",
+      "venue": "St. James' Park, Newcastle-upon-Tyne",
+      "tv": [],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "NEW",
+        "awayAbbr": "SUN"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "07:00",
+      "localTimeUser": "7:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "epl",
+      "sportName": "Premier League",
+      "emoji": "⚽",
+      "id": "401879212",
+      "startUtc": "2026-12-06T14:00:00.000Z",
+      "homeLabel": "Everton",
+      "awayLabel": "Fulham",
+      "venue": "Hill Dickinson Stadium, Liverpool",
+      "tv": [],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "EVE",
+        "awayAbbr": "FUL"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "07:00",
+      "localTimeUser": "7:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "epl",
+      "sportName": "Premier League",
+      "emoji": "⚽",
+      "id": "401879209",
+      "startUtc": "2026-12-06T16:30:00.000Z",
+      "homeLabel": "Tottenham Hotspur",
+      "awayLabel": "Arsenal",
+      "venue": "Tottenham Hotspur Stadium, London",
+      "tv": [],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "TOT",
+        "awayAbbr": "ARS"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "09:30",
+      "localTimeUser": "9:30 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873095",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "New York Giants",
+      "awayLabel": "San Francisco 49ers",
+      "venue": "MetLife Stadium, East Rutherford",
+      "tv": [
+        "Fox"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "NYG",
+        "awayAbbr": "SF",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [
+        "San Francisco 49ers"
+      ],
+      "followed": true
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873097",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "Cleveland Browns",
+      "awayLabel": "Cincinnati Bengals",
+      "venue": "Huntington Bank Field, Cleveland",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "CLE",
+        "awayAbbr": "CIN",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873098",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "Atlanta Falcons",
+      "awayLabel": "Detroit Lions",
+      "venue": "Mercedes-Benz Stadium, Atlanta",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "ATL",
+        "awayAbbr": "DET",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873099",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "New Orleans Saints",
+      "awayLabel": "Green Bay Packers",
+      "venue": "Caesars Superdome, New Orleans",
+      "tv": [
+        "Fox"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "NO",
+        "awayAbbr": "GB",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873100",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "Chicago Bears",
+      "awayLabel": "Jacksonville Jaguars",
+      "venue": "Soldier Field, Chicago",
+      "tv": [
+        "Fox"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "CHI",
+        "awayAbbr": "JAX",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873101",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "Tampa Bay Buccaneers",
+      "awayLabel": "Los Angeles Chargers",
+      "venue": "Raymond James Stadium, Tampa",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "TB",
+        "awayAbbr": "LAC",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873102",
+      "startUtc": "2026-12-06T18:00:00.000Z",
+      "homeLabel": "Tennessee Titans",
+      "awayLabel": "Washington Commanders",
+      "venue": "Nissan Stadium, Nashville",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "TEN",
+        "awayAbbr": "WSH",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "11:00 AM",
+      "localTimeUser": "11:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937096",
+      "startUtc": "2026-12-06T20:30:00.000Z",
+      "homeLabel": "Houston Rockets",
+      "awayLabel": "Phoenix Suns",
+      "venue": "Toyota Center (Houston), Houston",
+      "tv": [
+        "Arizona's Family 3TV",
+        "Suns Live"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "HOU",
+        "awayAbbr": "PHX"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "1:30 PM",
+      "localTimeUser": "1:30 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873103",
+      "startUtc": "2026-12-06T21:05:00.000Z",
+      "homeLabel": "Denver Broncos",
+      "awayLabel": "Miami Dolphins",
+      "venue": "Empower Field at Mile High, Denver",
+      "tv": [
+        "Fox"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "DEN",
+        "awayAbbr": "MIA",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "2:05 PM",
+      "localTimeUser": "2:05 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873104",
+      "startUtc": "2026-12-06T21:05:00.000Z",
+      "homeLabel": "Arizona Cardinals",
+      "awayLabel": "Philadelphia Eagles",
+      "venue": "State Farm Stadium, Glendale",
+      "tv": [
+        "Fox"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "ARI",
+        "awayAbbr": "PHI",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "2:05 PM",
+      "localTimeUser": "2:05 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [
+        "Arizona Cardinals"
+      ],
+      "followed": true
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873105",
+      "startUtc": "2026-12-06T21:25:00.000Z",
+      "homeLabel": "New England Patriots",
+      "awayLabel": "Buffalo Bills",
+      "venue": "Gillette Stadium, Foxborough",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "NE",
+        "awayAbbr": "BUF",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "2:25 PM",
+      "localTimeUser": "2:25 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873106",
+      "startUtc": "2026-12-06T21:25:00.000Z",
+      "homeLabel": "Minnesota Vikings",
+      "awayLabel": "Carolina Panthers",
+      "venue": "U.S. Bank Stadium, Minneapolis",
+      "tv": [
+        "CBS"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "MIN",
+        "awayAbbr": "CAR",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "2:25 PM",
+      "localTimeUser": "2:25 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937097",
+      "startUtc": "2026-12-06T22:00:00.000Z",
+      "homeLabel": "Utah Jazz",
+      "awayLabel": "Milwaukee Bucks",
+      "venue": "Delta Center, Salt Lake City",
+      "tv": [],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "UTAH",
+        "awayAbbr": "MIL"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "3:00 PM",
+      "localTimeUser": "3:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937098",
+      "startUtc": "2026-12-06T23:00:00.000Z",
+      "homeLabel": "Cleveland Cavaliers",
+      "awayLabel": "Orlando Magic",
+      "venue": "Rocket Arena, Cleveland",
+      "tv": [
+        "DAZN CLE"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "CLE",
+        "awayAbbr": "ORL"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "4:00 PM",
+      "localTimeUser": "4:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937099",
+      "startUtc": "2026-12-06T23:00:00.000Z",
+      "homeLabel": "New York Knicks",
+      "awayLabel": "Washington Wizards",
+      "venue": "Madison Square Garden, New York",
+      "tv": [
+        "MNMT"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "NY",
+        "awayAbbr": "WSH"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "4:00 PM",
+      "localTimeUser": "4:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937100",
+      "startUtc": "2026-12-07T00:00:00.000Z",
+      "homeLabel": "Minnesota Timberwolves",
+      "awayLabel": "LA Clippers",
+      "venue": "Target Center, Minneapolis",
+      "tv": [
+        "DAZN MIN"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "MIN",
+        "awayAbbr": "LAC"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "5:00 PM",
+      "localTimeUser": "5:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937101",
+      "startUtc": "2026-12-07T00:00:00.000Z",
+      "homeLabel": "Oklahoma City Thunder",
+      "awayLabel": "Los Angeles Lakers",
+      "venue": "Paycom Center, Oklahoma City",
+      "tv": [
+        "KSBI",
+        "Thunder App",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "OKC",
+        "awayAbbr": "LAL"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "5:00 PM",
+      "localTimeUser": "5:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nfl",
+      "sportName": "NFL",
+      "emoji": "🏈",
+      "id": "401873107",
+      "startUtc": "2026-12-07T01:20:00.000Z",
+      "homeLabel": "Pittsburgh Steelers",
+      "awayLabel": "Houston Texans",
+      "venue": "Acrisure Stadium, Pittsburgh",
+      "tv": [
+        "NBC"
+      ],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "PIT",
+        "awayAbbr": "HOU",
+        "week": 13
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "6:20 PM",
+      "localTimeUser": "6:20 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401937102",
+      "startUtc": "2026-12-07T02:00:00.000Z",
+      "homeLabel": "Denver Nuggets",
+      "awayLabel": "Sacramento Kings",
+      "venue": "Ball Arena, Denver",
+      "tv": [],
+      "status": "scheduled",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "DEN",
+        "awayAbbr": "SAC"
+      },
+      "localDay": "2026-12-06",
+      "localWeekday": "Sunday, Dec 6",
+      "localTime": "7:00 PM",
+      "localTimeUser": "7:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [
+        "Denver Nuggets"
+      ],
+      "followed": true
     }
   ],
   "warnings": []
