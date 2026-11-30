@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:10:20.501Z",
+  "generatedAt": "2026-11-30T06:10:20.764Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-29",
@@ -352,11 +352,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 174,
-        "scheduled": 95,
+        "final": 178,
+        "scheduled": 94,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 0,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 3
@@ -365,10 +365,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-11-30T01:20:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "Las Vegas Raiders at Cleveland Browns",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-01T01:15:00.000Z",
+      "nextGameLocalDay": "2026-11-30",
+      "nextGameLabel": "Carolina Panthers at Tampa Bay Buccaneers",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -394,11 +394,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1226,
-        "final": 286,
-        "scheduled": 932,
+        "final": 290,
+        "scheduled": 930,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 8,
+        "pastUnresolved": 6,
         "inWindow": 43,
         "inWindowReal": 43,
         "inWindowFollowed": 7
@@ -407,10 +407,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-11-30T01:30:00.000Z",
-      "nextGameLocalDay": "2026-11-29",
-      "nextGameLabel": "LA Clippers at Golden State Warriors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-01T00:00:00.000Z",
+      "nextGameLocalDay": "2026-11-30",
+      "nextGameLabel": "Washington Wizards at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -1059,11 +1059,15 @@
       "tv": [
         "DAZN CLE"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
-        "awayAbbr": "MIA"
+        "awayAbbr": "MIA",
+        "score": [
+          119,
+          124
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1087,11 +1091,15 @@
         "Spectrum Sports Net +",
         "DAZN MEM"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
-        "awayAbbr": "LAL"
+        "awayAbbr": "LAL",
+        "score": [
+          95,
+          103
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1114,11 +1122,15 @@
         "NBA TV",
         "DAZN SAS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SA",
-        "awayAbbr": "BOS"
+        "awayAbbr": "BOS",
+        "score": [
+          126,
+          105
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1142,12 +1154,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",
         "awayAbbr": "NE",
-        "week": 12
+        "week": 12,
+        "score": [
+          10,
+          35
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1169,12 +1185,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SF",
         "awayAbbr": "SEA",
-        "week": 12
+        "week": 12,
+        "score": [
+          20,
+          17
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1199,12 +1219,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARI",
         "awayAbbr": "WSH",
-        "week": 12
+        "week": 12,
+        "score": [
+          17,
+          27
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1231,11 +1255,15 @@
         "Jazz+",
         "Arizona's Family 3TV"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
-        "awayAbbr": "PHX"
+        "awayAbbr": "PHX",
+        "score": [
+          112,
+          105
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1359,12 +1387,16 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
         "awayAbbr": "LV",
-        "week": 12
+        "week": 12,
+        "score": [
+          13,
+          16
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1386,7 +1418,7 @@
       "tv": [
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",
@@ -1412,7 +1444,7 @@
       "tv": [
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",

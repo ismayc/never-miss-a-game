@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Sunday, Nov 29 through Saturday, Dec 5 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-11-30T00:10:19.913Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-11-30T06:10:20.349Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -9,11 +9,10 @@ SOURCES
       · 1 postponed by the league (the repo marks it; not upcoming, not a missing result)
   ⚽ Premier League         In season      23 in window     next game in 2d (2026-12-01 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      12 in window     next game today
-      ⚠ 3 past matches with no committed result
+  🏈 NFL                    In season      12 in window     next game in 1d (2026-11-30 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      43 in window     next game today
-      ⚠ 8 past matches with no committed result
+  🏀 NBA                    In season      43 in window     next game in 1d (2026-11-30 local)
+      ⚠ 6 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
