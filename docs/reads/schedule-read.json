@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:44:10.633Z",
+  "generatedAt": "2026-11-30T00:10:20.501Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-29",
@@ -310,11 +310,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 119,
+        "final": 120,
         "scheduled": 260,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 23,
         "inWindowReal": 23,
         "inWindowFollowed": 6
@@ -352,11 +352,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 168,
+        "final": 174,
         "scheduled": 95,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 9,
+        "pastUnresolved": 3,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 3
@@ -841,11 +841,15 @@
         "USA Net",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
-        "awayAbbr": "MNC"
+        "awayAbbr": "MNC",
+        "score": [
+          2,
+          2
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -869,12 +873,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
         "awayAbbr": "ATL",
-        "week": 12
+        "week": 12,
+        "score": [
+          28,
+          14
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -896,12 +904,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
         "awayAbbr": "BAL",
-        "week": 12
+        "week": 12,
+        "score": [
+          26,
+          23
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -923,12 +935,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CIN",
         "awayAbbr": "NO",
-        "week": 12
+        "week": 12,
+        "score": [
+          19,
+          9
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -950,12 +966,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
         "awayAbbr": "NYG",
-        "week": 12
+        "week": 12,
+        "score": [
+          30,
+          34
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -977,12 +997,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
         "awayAbbr": "NYJ",
-        "week": 12
+        "week": 12,
+        "score": [
+          12,
+          23
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
@@ -1004,12 +1028,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "JAX",
         "awayAbbr": "TEN",
-        "week": 12
+        "week": 12,
+        "score": [
+          37,
+          20
+        ]
       },
       "localDay": "2026-11-29",
       "localWeekday": "Sunday, Nov 29",
