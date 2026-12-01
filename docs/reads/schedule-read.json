@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:10:21.753Z",
+  "generatedAt": "2026-12-01T00:10:26.073Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-30",
@@ -214,11 +214,11 @@
         "401910077",
         "401937102"
       ],
-      "nextGameUtc": "2026-12-01T00:00:00.000Z",
-      "nextGameLocalDay": "2026-11-30",
-      "nextGameLocal": "Monday, Nov 30 at 5:00 PM",
-      "nextGameLabel": "Denver Nuggets at Detroit Pistons",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-03T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-02",
+      "nextGameLocal": "Wednesday, Dec 2 at 5:00 PM",
+      "nextGameLabel": "Denver Nuggets at Philadelphia 76ers",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 296,
-        "scheduled": 930,
+        "scheduled": 928,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 40,
         "inWindowReal": 40,
         "inWindowFollowed": 6
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-01T00:00:00.000Z",
+      "nextGameUtc": "2026-12-01T00:30:00.000Z",
       "nextGameLocalDay": "2026-11-30",
-      "nextGameLabel": "Washington Wizards at Charlotte Hornets",
+      "nextGameLabel": "Oklahoma City Thunder at Brooklyn Nets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -681,7 +681,7 @@
       "tv": [
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -705,7 +705,7 @@
       "awayLabel": "Denver Nuggets",
       "venue": "Little Caesars Arena, Detroit",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -2438,7 +2438,10 @@
       "homeLabel": "Utah Jazz",
       "awayLabel": "Milwaukee Bucks",
       "venue": "Delta Center, Salt Lake City",
-      "tv": [],
+      "tv": [
+        "KJZZ-TV",
+        "Jazz+"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
