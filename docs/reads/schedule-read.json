@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:11:45.259Z",
+  "generatedAt": "2026-12-01T03:27:37.409Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-30",
@@ -348,10 +348,10 @@
       "counts": {
         "total": 272,
         "final": 178,
-        "scheduled": 94,
+        "scheduled": 93,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 14,
         "inWindowReal": 14,
         "inWindowFollowed": 3
@@ -360,10 +360,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-01T01:15:00.000Z",
-      "nextGameLocalDay": "2026-11-30",
-      "nextGameLabel": "Carolina Panthers at Tampa Bay Buccaneers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-04T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-03",
+      "nextGameLabel": "Kansas City Chiefs at Los Angeles Rams",
+      "daysUntilNextGame": 3,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 296,
-        "scheduled": 924,
+        "scheduled": 923,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 6,
+        "pastUnresolved": 7,
         "inWindow": 40,
         "inWindowReal": 40,
         "inWindowFollowed": 6
@@ -402,10 +402,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-01T03:00:00.000Z",
-      "nextGameLocalDay": "2026-11-30",
-      "nextGameLabel": "New Orleans Pelicans at Sacramento Kings",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-02T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-01",
+      "nextGameLabel": "Indiana Pacers at Cleveland Cavaliers",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -844,7 +844,7 @@
       "tv": [
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TB",
@@ -872,7 +872,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",
