@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:10:26.073Z",
+  "generatedAt": "2026-12-01T01:11:45.259Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-11-30",
@@ -235,11 +235,11 @@
         "401910088",
         "401909451"
       ],
-      "nextGameUtc": "2026-12-01T01:00:00.000Z",
-      "nextGameLocalDay": "2026-11-30",
-      "nextGameLocal": "Monday, Nov 30 at 6:00 PM",
-      "nextGameLabel": "San Antonio Spurs at Milwaukee Bucks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-03T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-02",
+      "nextGameLocal": "Wednesday, Dec 2 at 6:00 PM",
+      "nextGameLabel": "Toronto Raptors at San Antonio Spurs",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 296,
-        "scheduled": 928,
+        "scheduled": 924,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 6,
         "inWindow": 40,
         "inWindowReal": 40,
         "inWindowFollowed": 6
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-01T00:30:00.000Z",
+      "nextGameUtc": "2026-12-01T03:00:00.000Z",
       "nextGameLocalDay": "2026-11-30",
-      "nextGameLabel": "Oklahoma City Thunder at Brooklyn Nets",
+      "nextGameLabel": "New Orleans Pelicans at Sacramento Kings",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -735,7 +735,7 @@
         "DAZN (YES)",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -761,7 +761,7 @@
       "tv": [
         "NBCSN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
@@ -788,7 +788,7 @@
         "KFAA-TV",
         "MavsTV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DAL",
@@ -816,7 +816,7 @@
         "Bucks App",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
