@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:10:23.374Z",
+  "generatedAt": "2026-12-02T00:10:38.252Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-01",
@@ -306,10 +306,10 @@
       "counts": {
         "total": 380,
         "final": 120,
-        "scheduled": 260,
+        "scheduled": 259,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 20,
         "inWindowReal": 20,
         "inWindowFollowed": 4
@@ -318,10 +318,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-01T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-01",
-      "nextGameLabel": "Ipswich Town at Coventry City",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-02T19:30:00.000Z",
+      "nextGameLocalDay": "2026-12-02",
+      "nextGameLabel": "Leeds United at Manchester City",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 303,
-        "scheduled": 923,
+        "scheduled": 921,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 37,
         "inWindowReal": 37,
         "inWindowFollowed": 4
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-02T00:00:00.000Z",
+      "nextGameUtc": "2026-12-02T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-01",
-      "nextGameLabel": "Indiana Pacers at Cleveland Cavaliers",
+      "nextGameLabel": "Atlanta Hawks at Miami Heat",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -682,7 +682,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
@@ -709,7 +709,7 @@
         "DAZN CLE",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -735,7 +735,7 @@
       "tv": [
         "DAZN MEM"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
@@ -2324,7 +2324,8 @@
       "awayLabel": "LA Clippers",
       "venue": "Target Center, Minneapolis",
       "tv": [
-        "DAZN MIN"
+        "DAZN MIN",
+        "ClipperVision"
       ],
       "status": "scheduled",
       "seasonType": "regular",
@@ -2509,7 +2510,10 @@
       "homeLabel": "New Orleans Pelicans",
       "awayLabel": "Golden State Warriors",
       "venue": "Smoothie King Center, New Orleans",
-      "tv": [],
+      "tv": [
+        "GCSEN",
+        "Pelicans.com"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
