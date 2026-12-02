@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:10:38.252Z",
+  "generatedAt": "2026-12-02T01:21:46.933Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-01",
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 303,
-        "scheduled": 921,
+        "scheduled": 919,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 4,
         "inWindow": 37,
         "inWindowReal": 37,
         "inWindowFollowed": 4
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-02T00:30:00.000Z",
+      "nextGameUtc": "2026-12-02T01:30:00.000Z",
       "nextGameLocalDay": "2026-12-01",
-      "nextGameLabel": "Atlanta Hawks at Miami Heat",
+      "nextGameLabel": "Toronto Raptors at Houston Rockets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -759,7 +759,7 @@
       "awayLabel": "Atlanta Hawks",
       "venue": "Kaseya Center, Miami",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -785,7 +785,7 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
