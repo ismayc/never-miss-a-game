@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:21:46.933Z",
+  "generatedAt": "2026-12-02T06:10:21.676Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-01",
@@ -305,11 +305,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 120,
+        "final": 121,
         "scheduled": 259,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 20,
         "inWindowReal": 20,
         "inWindowFollowed": 4
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1226,
         "final": 303,
-        "scheduled": 919,
+        "scheduled": 915,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 8,
         "inWindow": 37,
         "inWindowReal": 37,
         "inWindowFollowed": 4
@@ -402,10 +402,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-02T01:30:00.000Z",
-      "nextGameLocalDay": "2026-12-01",
-      "nextGameLabel": "Toronto Raptors at Houston Rockets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-03T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-02",
+      "nextGameLabel": "Memphis Grizzlies at Detroit Pistons",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -682,11 +682,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
-        "awayAbbr": "IPS"
+        "awayAbbr": "IPS",
+        "score": [
+          2,
+          0
+        ]
       },
       "localDay": "2026-12-01",
       "localWeekday": "Tuesday, Dec 1",
@@ -809,7 +813,7 @@
       "awayLabel": "Toronto Raptors",
       "venue": "Toyota Center (Houston), Houston",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
@@ -837,7 +841,7 @@
         "Arizona's Family 3TV",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHX",
@@ -864,7 +868,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",
@@ -893,7 +897,7 @@
         "BlazerVision",
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
