@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Wednesday, Dec 2 through Tuesday, Dec 8 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-03T00:10:37.244Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-03T06:10:27.140Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -12,8 +12,8 @@ SOURCES
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      14 in window     next game in 1d (2026-12-03 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      29 in window     next game today
-      ⚠ 2 past matches with no committed result
+  🏀 NBA                    In season      29 in window     next game in 1d (2026-12-03 local)
+      ⚠ 11 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -40,7 +40,7 @@ FOLLOWED TEAMS
   Manchester City          Premier League     2 in window    next in 3d, Saturday, Dec 5 at 1:00 PM local — Manchester City at Brentford
   Liverpool                Premier League     2 in window    next in 3d, Saturday, Dec 5 at 5:30 AM local — Liverpool at Chelsea
   Denver Nuggets           NBA                2 in window    next in 4d, Sunday, Dec 6 at 7:00 PM local — Sacramento Kings at Denver Nuggets
-  San Antonio Spurs        NBA                2 in window    plays today
+  San Antonio Spurs        NBA                2 in window    next in 2d, Friday, Dec 4 at 7:30 PM local — San Antonio Spurs at Dallas Mavericks
 
 IN WINDOW: 62 real games, 12 involving a followed team
 
