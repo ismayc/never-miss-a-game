@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:33:07.809Z",
+  "generatedAt": "2026-12-04T12:10:25.733Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-04",
@@ -342,11 +342,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 179,
+        "final": 180,
         "scheduled": 92,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 14,
         "inWindowReal": 14,
         "inWindowFollowed": 3
@@ -384,11 +384,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1226,
-        "final": 322,
+        "final": 325,
         "scheduled": 901,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 0,
         "inWindow": 26,
         "inWindowReal": 26,
         "inWindowFollowed": 3
