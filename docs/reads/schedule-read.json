@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:10:27.785Z",
+  "generatedAt": "2026-12-04T06:10:24.089Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-03",
@@ -155,11 +155,11 @@
       "inWindowGameIds": [
         "401873096"
       ],
-      "nextGameUtc": "2026-12-04T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-03",
-      "nextGameLocal": "Thursday, Dec 3 at 6:15 PM",
-      "nextGameLabel": "Kansas City Chiefs at Los Angeles Rams",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T21:25:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
+      "nextGameLabel": "Los Angeles Rams at San Francisco 49ers",
+      "daysUntilNextGame": 10,
       "note": null
     },
     {
@@ -344,10 +344,10 @@
       "counts": {
         "total": 272,
         "final": 179,
-        "scheduled": 93,
+        "scheduled": 92,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 14,
         "inWindowReal": 14,
         "inWindowFollowed": 4
@@ -356,10 +356,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-04T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-03",
-      "nextGameLabel": "Kansas City Chiefs at Los Angeles Rams",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-06",
+      "nextGameLabel": "San Francisco 49ers at New York Giants",
+      "daysUntilNextGame": 3,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -386,10 +386,10 @@
       "counts": {
         "total": 1226,
         "final": 322,
-        "scheduled": 904,
+        "scheduled": 901,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 18,
         "inWindowReal": 18,
         "inWindowFollowed": 2
@@ -398,10 +398,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-04T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-03",
-      "nextGameLabel": "Washington Wizards at Miami Heat",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-05T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-04",
+      "nextGameLabel": "Philadelphia 76ers at Atlanta Hawks",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -704,7 +704,7 @@
       "tv": [
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -731,7 +731,7 @@
         "NBA TV",
         "DAZN CLE"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -757,7 +757,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAR",
@@ -789,7 +789,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
