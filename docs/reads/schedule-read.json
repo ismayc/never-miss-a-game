@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:10:33.936Z",
+  "generatedAt": "2026-12-05T06:10:24.618Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-04",
@@ -230,11 +230,11 @@
       "inWindowGameIds": [
         "401909451"
       ],
-      "nextGameUtc": "2026-12-05T02:30:00.000Z",
-      "nextGameLocalDay": "2026-12-04",
-      "nextGameLocal": "Friday, Dec 4 at 7:30 PM",
-      "nextGameLabel": "San Antonio Spurs at Dallas Mavericks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-14T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 5:00 PM",
+      "nextGameLabel": "LA Clippers at San Antonio Spurs",
+      "daysUntilNextGame": 9,
       "note": null
     }
   ],
@@ -385,10 +385,10 @@
       "counts": {
         "total": 1226,
         "final": 325,
-        "scheduled": 900,
+        "scheduled": 899,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 2,
         "inWindow": 26,
         "inWindowReal": 26,
         "inWindowFollowed": 3
@@ -397,10 +397,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-05T02:30:00.000Z",
-      "nextGameLocalDay": "2026-12-04",
-      "nextGameLabel": "San Antonio Spurs at Dallas Mavericks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T00:30:00.000Z",
+      "nextGameLocalDay": "2026-12-05",
+      "nextGameLabel": "Boston Celtics at Detroit Pistons",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -704,7 +704,7 @@
         "Prime Video",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DAL",
@@ -1570,7 +1570,6 @@
       "awayLabel": "Miami Heat",
       "venue": "Gainbridge Fieldhouse, Indianapolis",
       "tv": [
-        "Peacock",
         "NBCSN",
         "DAZN IND"
       ],
