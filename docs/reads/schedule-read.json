@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:10:29.398Z",
+  "generatedAt": "2026-12-05T19:55:32.568Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-05",
@@ -298,11 +298,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 131,
+        "final": 134,
         "scheduled": 244,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 5,
+        "pastUnresolved": 2,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -698,32 +698,6 @@
       "sport": "epl",
       "sportName": "Premier League",
       "emoji": "⚽",
-      "id": "401879210",
-      "startUtc": "2026-12-05T15:00:00.000Z",
-      "homeLabel": "Manchester United",
-      "awayLabel": "Coventry City",
-      "venue": "Old Trafford, Manchester",
-      "tv": [
-        "Peacock"
-      ],
-      "status": "past-unresolved",
-      "seasonType": "regular",
-      "extra": {
-        "homeAbbr": "MAN",
-        "awayAbbr": "COV"
-      },
-      "localDay": "2026-12-05",
-      "localWeekday": "Saturday, Dec 5",
-      "localTime": "08:00",
-      "localTimeUser": "8:00 AM",
-      "tz": "America/Phoenix",
-      "followedBy": [],
-      "followed": false
-    },
-    {
-      "sport": "epl",
-      "sportName": "Premier League",
-      "emoji": "⚽",
       "id": "401879211",
       "startUtc": "2026-12-05T15:00:00.000Z",
       "homeLabel": "Leeds United",
@@ -732,11 +706,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LEE",
-        "awayAbbr": "IPS"
+        "awayAbbr": "IPS",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-05",
       "localWeekday": "Saturday, Dec 5",
@@ -758,11 +736,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "AVL",
-        "awayAbbr": "CRY"
+        "awayAbbr": "CRY",
+        "score": [
+          3,
+          3
+        ]
       },
       "localDay": "2026-12-05",
       "localWeekday": "Saturday, Dec 5",
@@ -785,16 +767,46 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOU",
-        "awayAbbr": "HUL"
+        "awayAbbr": "HUL",
+        "score": [
+          0,
+          2
+        ]
       },
       "localDay": "2026-12-05",
       "localWeekday": "Saturday, Dec 5",
       "localTime": "08:00",
       "localTimeUser": "8:00 AM",
+      "tz": "America/Phoenix",
+      "followedBy": [],
+      "followed": false
+    },
+    {
+      "sport": "epl",
+      "sportName": "Premier League",
+      "emoji": "⚽",
+      "id": "401879210",
+      "startUtc": "2026-12-05T16:35:00.000Z",
+      "homeLabel": "Manchester United",
+      "awayLabel": "Coventry City",
+      "venue": "Old Trafford, Manchester",
+      "tv": [
+        "Peacock"
+      ],
+      "status": "past-unresolved",
+      "seasonType": "regular",
+      "extra": {
+        "homeAbbr": "MAN",
+        "awayAbbr": "COV"
+      },
+      "localDay": "2026-12-05",
+      "localWeekday": "Saturday, Dec 5",
+      "localTime": "09:35",
+      "localTimeUser": "9:35 AM",
       "tz": "America/Phoenix",
       "followedBy": [],
       "followed": false

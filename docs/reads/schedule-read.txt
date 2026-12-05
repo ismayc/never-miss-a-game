@@ -1,14 +1,14 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Saturday, Dec 5 through Friday, Dec 11 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-05T18:10:28.621Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-05T19:55:31.778Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      no upcoming games in committed data
       · 1 postponed by the league (the repo marks it; not upcoming, not a missing result)
   ⚽ Premier League         In season      10 in window     next game today
-      ⚠ 5 past matches with no committed result
+      ⚠ 2 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      14 in window     next game in 1d (2026-12-06 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
@@ -45,10 +45,10 @@ IN WINDOW: 48 real games, 7 involving a followed team
 
   Saturday, Dec 5
   ★ 5:30 AM  ⚽ Liverpool at Chelsea                           · Peacock
-    8:00 AM  ⚽ Coventry City at Manchester United             · Peacock
     8:00 AM  ⚽ Ipswich Town at Leeds United                   · Peacock
     8:00 AM  ⚽ Crystal Palace at Aston Villa                  · Peacock
     8:00 AM  ⚽ Hull City at AFC Bournemouth                   · USA Net/Universo
+    9:35 AM  ⚽ Coventry City at Manchester United             · Peacock
     10:30 AM ⚽ Brighton & Hove Albion at Nottingham Forest    · NBC/Universo
   ★ 1:00 PM  ⚽ Manchester City at Brentford                   · Peacock
     5:30 PM  🏀 Boston Celtics at Detroit Pistons              · Prime Video
