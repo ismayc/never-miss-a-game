@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:10:29.375Z",
+  "generatedAt": "2026-12-05T18:10:29.398Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-05",
@@ -298,11 +298,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 130,
-        "scheduled": 249,
+        "final": 131,
+        "scheduled": 244,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 5,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -311,9 +311,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-05T15:00:00.000Z",
+      "nextGameUtc": "2026-12-05T20:00:00.000Z",
       "nextGameLocalDay": "2026-12-05",
-      "nextGameLabel": "Coventry City at Manchester United",
+      "nextGameLabel": "Manchester City at Brentford",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -674,11 +674,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHE",
-        "awayAbbr": "LIV"
+        "awayAbbr": "LIV",
+        "score": [
+          3,
+          0
+        ]
       },
       "localDay": "2026-12-05",
       "localWeekday": "Saturday, Dec 5",
@@ -702,7 +706,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MAN",
@@ -728,7 +732,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LEE",
@@ -754,7 +758,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "AVL",
@@ -781,7 +785,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOU",
@@ -808,7 +812,7 @@
         "NBC",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NFO",
