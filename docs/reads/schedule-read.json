@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:10:25.733Z",
+  "generatedAt": "2026-12-05T00:10:33.936Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-04",
@@ -385,10 +385,10 @@
       "counts": {
         "total": 1226,
         "final": 325,
-        "scheduled": 901,
+        "scheduled": 900,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 26,
         "inWindowReal": 26,
         "inWindowFollowed": 3
@@ -397,9 +397,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-05T00:00:00.000Z",
+      "nextGameUtc": "2026-12-05T02:30:00.000Z",
       "nextGameLocalDay": "2026-12-04",
-      "nextGameLabel": "Philadelphia 76ers at Atlanta Hawks",
+      "nextGameLabel": "San Antonio Spurs at Dallas Mavericks",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -676,7 +676,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
