@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:10:21.632Z",
+  "generatedAt": "2026-12-05T13:10:29.375Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-05",
@@ -191,11 +191,11 @@
       "inWindowGameIds": [
         "401879213"
       ],
-      "nextGameUtc": "2026-12-05T12:30:00.000Z",
-      "nextGameLocalDay": "2026-12-05",
-      "nextGameLocal": "Saturday, Dec 5 at 5:30 AM",
-      "nextGameLabel": "Liverpool at Chelsea",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-12T15:00:00.000Z",
+      "nextGameLocalDay": "2026-12-12",
+      "nextGameLocal": "Saturday, Dec 12 at 8:00 AM",
+      "nextGameLabel": "Leeds United at Liverpool",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -299,10 +299,10 @@
       "counts": {
         "total": 380,
         "final": 130,
-        "scheduled": 250,
+        "scheduled": 249,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -311,9 +311,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-05T12:30:00.000Z",
+      "nextGameUtc": "2026-12-05T15:00:00.000Z",
       "nextGameLocalDay": "2026-12-05",
-      "nextGameLabel": "Liverpool at Chelsea",
+      "nextGameLabel": "Coventry City at Manchester United",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -674,7 +674,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHE",
