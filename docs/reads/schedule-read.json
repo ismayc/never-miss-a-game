@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:55:32.568Z",
+  "generatedAt": "2026-12-05T21:03:50.957Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-05",
@@ -172,11 +172,11 @@
       "inWindowGameIds": [
         "401879214"
       ],
-      "nextGameUtc": "2026-12-05T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-05",
-      "nextGameLocal": "Saturday, Dec 5 at 1:00 PM",
-      "nextGameLabel": "Manchester City at Brentford",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-12T17:30:00.000Z",
+      "nextGameLocalDay": "2026-12-12",
+      "nextGameLocal": "Saturday, Dec 12 at 10:30 AM",
+      "nextGameLabel": "Chelsea at Manchester City",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -299,10 +299,10 @@
       "counts": {
         "total": 380,
         "final": 134,
-        "scheduled": 244,
+        "scheduled": 243,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 3,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -311,10 +311,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-05T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-05",
-      "nextGameLabel": "Manchester City at Brentford",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T14:00:00.000Z",
+      "nextGameLocalDay": "2026-12-06",
+      "nextGameLabel": "Sunderland at Newcastle United",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -850,7 +850,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BRE",
