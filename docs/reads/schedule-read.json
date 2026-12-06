@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:10:19.580Z",
+  "generatedAt": "2026-12-06T15:31:38.557Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-06",
@@ -302,10 +302,10 @@
       "counts": {
         "total": 380,
         "final": 137,
-        "scheduled": 243,
+        "scheduled": 241,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 7,
         "inWindowReal": 7,
         "inWindowFollowed": 2
@@ -314,9 +314,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T14:00:00.000Z",
+      "nextGameUtc": "2026-12-06T16:30:00.000Z",
       "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "Sunderland at Newcastle United",
+      "nextGameLabel": "Arsenal at Tottenham Hotspur",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -677,7 +677,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NEW",
@@ -703,7 +703,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
