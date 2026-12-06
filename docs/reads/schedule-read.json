@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:10:20.838Z",
+  "generatedAt": "2026-12-06T05:59:52.786Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-05",
@@ -383,10 +383,10 @@
       "counts": {
         "total": 1226,
         "final": 327,
-        "scheduled": 899,
+        "scheduled": 897,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 24,
         "inWindowReal": 24,
         "inWindowFollowed": 2
@@ -395,10 +395,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-05",
-      "nextGameLabel": "Boston Celtics at Detroit Pistons",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-06T20:30:00.000Z",
+      "nextGameLocalDay": "2026-12-06",
+      "nextGameLabel": "Phoenix Suns at Houston Rockets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -890,7 +890,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -917,7 +917,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
