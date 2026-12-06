@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:01:49.126Z",
+  "generatedAt": "2026-12-06T23:58:06.651Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-06",
@@ -98,11 +98,11 @@
       "inWindowGameIds": [
         "401873104"
       ],
-      "nextGameUtc": "2026-12-06T21:05:00.000Z",
-      "nextGameLocalDay": "2026-12-06",
-      "nextGameLocal": "Sunday, Dec 6 at 2:05 PM",
-      "nextGameLabel": "Philadelphia Eagles at Arizona Cardinals",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-20T21:05:00.000Z",
+      "nextGameLocalDay": "2026-12-20",
+      "nextGameLocal": "Sunday, Dec 20 at 2:05 PM",
+      "nextGameLabel": "New York Jets at Arizona Cardinals",
+      "daysUntilNextGame": 14,
       "note": null
     },
     {
@@ -343,11 +343,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 180,
-        "scheduled": 85,
+        "final": 187,
+        "scheduled": 81,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 7,
+        "pastUnresolved": 4,
         "inWindow": 14,
         "inWindowReal": 14,
         "inWindowFollowed": 3
@@ -356,9 +356,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T21:05:00.000Z",
+      "nextGameUtc": "2026-12-07T01:20:00.000Z",
       "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "Miami Dolphins at Denver Broncos",
+      "nextGameLabel": "Houston Texans at Pittsburgh Steelers",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -386,10 +386,10 @@
       "counts": {
         "total": 1230,
         "final": 329,
-        "scheduled": 900,
+        "scheduled": 897,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 4,
         "inWindow": 34,
         "inWindowReal": 34,
         "inWindowFollowed": 4
@@ -398,9 +398,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T22:00:00.000Z",
+      "nextGameUtc": "2026-12-07T00:00:00.000Z",
       "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "Milwaukee Bucks at Utah Jazz",
+      "nextGameLabel": "LA Clippers at Minnesota Timberwolves",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -768,12 +768,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYG",
         "awayAbbr": "SF",
-        "week": 13
+        "week": 13,
+        "score": [
+          23,
+          33
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -797,12 +801,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
         "awayAbbr": "CIN",
-        "week": 13
+        "week": 13,
+        "score": [
+          27,
+          10
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -824,12 +832,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
         "awayAbbr": "DET",
-        "week": 13
+        "week": 13,
+        "score": [
+          12,
+          20
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -851,12 +863,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
         "awayAbbr": "GB",
-        "week": 13
+        "week": 13,
+        "score": [
+          20,
+          33
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -878,12 +894,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
         "awayAbbr": "JAX",
-        "week": 13
+        "week": 13,
+        "score": [
+          27,
+          9
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -905,12 +925,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TB",
         "awayAbbr": "LAC",
-        "week": 13
+        "week": 13,
+        "score": [
+          20,
+          12
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -932,12 +956,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TEN",
         "awayAbbr": "WSH",
-        "week": 13
+        "week": 13,
+        "score": [
+          27,
+          20
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -986,7 +1014,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DEN",
@@ -1013,7 +1041,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARI",
@@ -1042,7 +1070,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NE",
@@ -1069,7 +1097,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -1099,7 +1127,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
@@ -1125,7 +1153,7 @@
       "tv": [
         "DAZN CLE"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -1151,7 +1179,7 @@
       "tv": [
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NY",
