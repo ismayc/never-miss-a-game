@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:31:38.557Z",
+  "generatedAt": "2026-12-06T18:10:32.486Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-06",
@@ -136,11 +136,11 @@
       "inWindowGameIds": [
         "401873095"
       ],
-      "nextGameUtc": "2026-12-06T18:00:00.000Z",
-      "nextGameLocalDay": "2026-12-06",
-      "nextGameLocal": "Sunday, Dec 6 at 11:00 AM",
-      "nextGameLabel": "San Francisco 49ers at New York Giants",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T21:25:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
+      "nextGameLabel": "Los Angeles Rams at San Francisco 49ers",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -302,10 +302,10 @@
       "counts": {
         "total": 380,
         "final": 137,
-        "scheduled": 241,
+        "scheduled": 240,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 3,
         "inWindow": 7,
         "inWindowReal": 7,
         "inWindowFollowed": 2
@@ -314,10 +314,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T16:30:00.000Z",
-      "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "Arsenal at Tottenham Hotspur",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-12T15:00:00.000Z",
+      "nextGameLocalDay": "2026-12-12",
+      "nextGameLabel": "Leeds United at Liverpool",
+      "daysUntilNextGame": 6,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -344,10 +344,10 @@
       "counts": {
         "total": 272,
         "final": 180,
-        "scheduled": 92,
+        "scheduled": 85,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 7,
         "inWindow": 14,
         "inWindowReal": 14,
         "inWindowFollowed": 3
@@ -356,9 +356,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T18:00:00.000Z",
+      "nextGameUtc": "2026-12-06T21:05:00.000Z",
       "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "San Francisco 49ers at New York Giants",
+      "nextGameLabel": "Miami Dolphins at Denver Broncos",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -730,7 +730,7 @@
         "NBC",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
@@ -756,7 +756,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYG",
@@ -785,7 +785,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -812,7 +812,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -839,7 +839,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -866,7 +866,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -893,7 +893,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TB",
@@ -920,7 +920,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TEN",
