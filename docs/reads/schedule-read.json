@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:10:32.486Z",
+  "generatedAt": "2026-12-06T21:01:49.126Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-06",
@@ -301,11 +301,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 137,
+        "final": 140,
         "scheduled": 240,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 0,
         "inWindow": 7,
         "inWindowReal": 7,
         "inWindowFollowed": 2
@@ -386,10 +386,10 @@
       "counts": {
         "total": 1230,
         "final": 329,
-        "scheduled": 901,
+        "scheduled": 900,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 34,
         "inWindowReal": 34,
         "inWindowFollowed": 4
@@ -398,9 +398,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-06T20:30:00.000Z",
+      "nextGameUtc": "2026-12-06T22:00:00.000Z",
       "nextGameLocalDay": "2026-12-06",
-      "nextGameLabel": "Phoenix Suns at Houston Rockets",
+      "nextGameLabel": "Milwaukee Bucks at Utah Jazz",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -677,11 +677,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NEW",
-        "awayAbbr": "SUN"
+        "awayAbbr": "SUN",
+        "score": [
+          0,
+          1
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -703,11 +707,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
-        "awayAbbr": "FUL"
+        "awayAbbr": "FUL",
+        "score": [
+          2,
+          2
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -730,11 +738,15 @@
         "NBC",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
-        "awayAbbr": "ARS"
+        "awayAbbr": "ARS",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-12-06",
       "localWeekday": "Sunday, Dec 6",
@@ -948,7 +960,7 @@
         "Arizona's Family 3TV",
         "Suns Live"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
