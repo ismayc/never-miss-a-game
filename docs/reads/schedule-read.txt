@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Monday, Dec 7 through Sunday, Dec 13 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-07T07:41:41.584Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-07T12:10:24.013Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -12,7 +12,6 @@ SOURCES
   🏈 NFL                    In season      15 in window     next game today
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
   🏀 NBA                    In season      33 in window     next game today
-      ⚠ 5 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -44,8 +43,8 @@ FOLLOWED TEAMS
 IN WINDOW: 57 real games, 9 involving a followed team
 
   Monday, Dec 7
-    5:00 PM  🏀 Miami Heat at Indiana Pacers                   · NBCSN/DAZN IND
-    5:30 PM  🏀 Charlotte Hornets at Toronto Raptors          
+    5:00 PM  🏀 Miami Heat at Indiana Pacers                   · NBCSN/Peacock
+    5:30 PM  🏀 Charlotte Hornets at Toronto Raptors           · NBA League Pass
     6:00 PM  🏀 Brooklyn Nets at Chicago Bulls                 · DAZN (YES)
     6:00 PM  🏀 Golden State Warriors at New Orleans Pelicans  · GCSEN/Pelicans.com
   ★ 6:15 PM  🏈 Dallas Cowboys at Seattle Seahawks             · ESPN/ABC · Week 13
@@ -62,7 +61,7 @@ IN WINDOW: 57 real games, 9 involving a followed team
     5:30 PM  🏀 New Orleans Pelicans at Brooklyn Nets          · DAZN (YES)/GCSEN
     5:30 PM  🏀 Cleveland Cavaliers at Miami Heat              · DAZN CLE
     6:00 PM  🏀 Toronto Raptors at Milwaukee Bucks             · MyMi/Bucks App
-    6:00 PM  🏀 Portland Trail Blazers at Dallas Mavericks    
+    6:00 PM  🏀 Portland Trail Blazers at Dallas Mavericks     · KFAA-TV/MavsTV
     6:15 PM  🏈 Minnesota Vikings at New England Patriots      · Prime Video · Week 14
     7:00 PM  🏀 Oklahoma City Thunder at Phoenix Suns          · Arizona's Family 3TV/Suns Live
   ★ 8:00 PM  🏀 Denver Nuggets at Golden State Warriors       

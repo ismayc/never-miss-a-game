@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:41:42.304Z",
+  "generatedAt": "2026-12-07T12:10:24.341Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-07",
@@ -386,11 +386,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1230,
-        "final": 331,
+        "final": 336,
         "scheduled": 894,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 5,
+        "pastUnresolved": 0,
         "inWindow": 33,
         "inWindowReal": 33,
         "inWindowFollowed": 4
@@ -677,6 +677,7 @@
       "venue": "Gainbridge Fieldhouse, Indianapolis",
       "tv": [
         "NBCSN",
+        "Peacock",
         "DAZN IND"
       ],
       "status": "scheduled",
@@ -702,7 +703,9 @@
       "homeLabel": "Toronto Raptors",
       "awayLabel": "Charlotte Hornets",
       "venue": "Scotiabank Arena, Toronto",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1045,7 +1048,12 @@
       "homeLabel": "Dallas Mavericks",
       "awayLabel": "Portland Trail Blazers",
       "venue": "American Airlines Center, Dallas",
-      "tv": [],
+      "tv": [
+        "KFAA-TV",
+        "MavsTV",
+        "KUNP 16",
+        "BlazerVision"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
