@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:10:25.346Z",
+  "generatedAt": "2026-12-08T01:22:43.167Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-07",
@@ -116,11 +116,11 @@
         "401873108",
         "401873121"
       ],
-      "nextGameUtc": "2026-12-08T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-07",
-      "nextGameLocal": "Monday, Dec 7 at 6:15 PM",
-      "nextGameLabel": "Dallas Cowboys at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T21:25:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
+      "nextGameLabel": "New York Giants at Seattle Seahawks",
+      "daysUntilNextGame": 6,
       "note": null
     },
     {
@@ -345,10 +345,10 @@
       "counts": {
         "total": 272,
         "final": 192,
-        "scheduled": 80,
+        "scheduled": 79,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 15,
         "inWindowReal": 15,
         "inWindowFollowed": 3
@@ -357,10 +357,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-08T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-07",
-      "nextGameLabel": "Dallas Cowboys at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-11T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-10",
+      "nextGameLabel": "Minnesota Vikings at New England Patriots",
+      "daysUntilNextGame": 3,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -387,10 +387,10 @@
       "counts": {
         "total": 1230,
         "final": 336,
-        "scheduled": 893,
+        "scheduled": 890,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 4,
         "inWindow": 33,
         "inWindowReal": 33,
         "inWindowFollowed": 4
@@ -399,10 +399,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-08T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-07",
-      "nextGameLabel": "Charlotte Hornets at Toronto Raptors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-09T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-08",
+      "nextGameLabel": "Boston Celtics at Atlanta Hawks",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -706,7 +706,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -732,7 +732,7 @@
       "tv": [
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -759,7 +759,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -786,7 +786,7 @@
         "ESPN",
         "ABC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SEA",
