@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:10:24.341Z",
+  "generatedAt": "2026-12-08T00:10:25.346Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-07",
@@ -387,10 +387,10 @@
       "counts": {
         "total": 1230,
         "final": 336,
-        "scheduled": 894,
+        "scheduled": 893,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 33,
         "inWindowReal": 33,
         "inWindowFollowed": 4
@@ -399,9 +399,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-08T00:00:00.000Z",
+      "nextGameUtc": "2026-12-08T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-07",
-      "nextGameLabel": "Miami Heat at Indiana Pacers",
+      "nextGameLabel": "Charlotte Hornets at Toronto Raptors",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -680,7 +680,7 @@
         "Peacock",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
