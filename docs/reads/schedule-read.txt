@@ -1,19 +1,17 @@
 
 GAME-DAY CONCIERGE — schedule read
-Window Monday, Dec 7 through Sunday, Dec 13 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-08T01:22:42.100Z
+Window Tuesday, Dec 8 through Monday, Dec 14 (7 days) · times in America/Phoenix
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-08T12:10:24.906Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      no upcoming games in committed data
       · 1 postponed by the league (the repo marks it; not upcoming, not a missing result)
-  ⚽ Premier League         In season      9 in window      next game in 5d (2026-12-12 local)
+  ⚽ Premier League         In season      10 in window     next game in 4d (2026-12-12 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      15 in window     next game in 3d (2026-12-10 local)
-      ⚠ 1 past matches with no committed result
+  🏈 NFL                    In season      15 in window     next game in 2d (2026-12-10 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      33 in window     next game in 1d (2026-12-08 local)
-      ⚠ 4 past matches with no committed result
+  🏀 NBA                    In season      40 in window     next game today
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -33,23 +31,16 @@ FOLLOWED TEAMS
   Minnesota Lynx           WNBA               0 in window    no future games in committed data (offseason)
   New York Liberty         WNBA               0 in window    no future games in committed data (offseason)
   Portland Fire            WNBA               0 in window    no future games in committed data (offseason)
-  Arizona Cardinals        NFL                0 in window    next in 13d, Sunday, Dec 20 at 2:05 PM local — New York Jets at Arizona Cardinals
-  Seattle Seahawks         NFL                2 in window    next in 6d, Sunday, Dec 13 at 2:25 PM local — New York Giants at Seattle Seahawks
-  San Francisco 49ers      NFL                1 in window    next in 6d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
-  Los Angeles Rams         NFL                1 in window    next in 6d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
-  Manchester City          Premier League     1 in window    next in 5d, Saturday, Dec 12 at 10:30 AM local — Chelsea at Manchester City
-  Liverpool                Premier League     1 in window    next in 5d, Saturday, Dec 12 at 8:00 AM local — Leeds United at Liverpool
-  Denver Nuggets           NBA                2 in window    next in 3d, Thursday, Dec 10 at 8:00 PM local — Denver Nuggets at Golden State Warriors
-  San Antonio Spurs        NBA                2 in window    next in 1d, Tuesday, Dec 8 at 7:30 PM local — San Antonio Spurs at Memphis Grizzlies
+  Arizona Cardinals        NFL                0 in window    next in 12d, Sunday, Dec 20 at 2:05 PM local — New York Jets at Arizona Cardinals
+  Seattle Seahawks         NFL                1 in window    next in 5d, Sunday, Dec 13 at 2:25 PM local — New York Giants at Seattle Seahawks
+  San Francisco 49ers      NFL                1 in window    next in 5d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
+  Los Angeles Rams         NFL                1 in window    next in 5d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
+  Manchester City          Premier League     1 in window    next in 4d, Saturday, Dec 12 at 10:30 AM local — Chelsea at Manchester City
+  Liverpool                Premier League     1 in window    next in 4d, Saturday, Dec 12 at 8:00 AM local — Leeds United at Liverpool
+  Denver Nuggets           NBA                2 in window    next in 2d, Thursday, Dec 10 at 8:00 PM local — Denver Nuggets at Golden State Warriors
+  San Antonio Spurs        NBA                2 in window    plays today
 
-IN WINDOW: 57 real games, 9 involving a followed team
-
-  Monday, Dec 7
-    5:00 PM  🏀 Miami Heat at Indiana Pacers                   · NBCSN/Peacock
-    5:30 PM  🏀 Charlotte Hornets at Toronto Raptors           · NBA League Pass
-    6:00 PM  🏀 Brooklyn Nets at Chicago Bulls                 · DAZN (YES)
-    6:00 PM  🏀 Golden State Warriors at New Orleans Pelicans  · GCSEN/Pelicans.com
-  ★ 6:15 PM  🏈 Dallas Cowboys at Seattle Seahawks             · ESPN/ABC · Week 13
+IN WINDOW: 65 real games, 8 involving a followed team
 
   Tuesday, Dec 8
     5:00 PM  🏀 Boston Celtics at Atlanta Hawks                · Prime Video
@@ -110,4 +101,19 @@ IN WINDOW: 57 real games, 9 involving a followed team
   ★ 5:00 PM  🏀 LA Clippers at San Antonio Spurs               · DAZN SAS/ClipperVision
     6:20 PM  🏈 Buffalo Bills at Green Bay Packers             · NBC · Week 14
     7:00 PM  🏀 New Orleans Pelicans at Sacramento Kings       · GCSEN/Pelicans.com
+
+  Monday, Dec 14
+    1:00 PM  ⚽ Tottenham Hotspur at Hull City                
+    5:00 PM  🏀 Toronto Raptors at Charlotte Hornets          
+    5:00 PM  🏀 Brooklyn Nets at Detroit Pistons               · DAZN (YES)
+    5:00 PM  🏀 Philadelphia 76ers at Orlando Magic            · NBCSN
+    5:30 PM  🏀 Washington Wizards at Boston Celtics           · MNMT
+    6:00 PM  🏀 Miami Heat at Chicago Bulls                   
+    6:00 PM  🏀 Milwaukee Bucks at Dallas Mavericks            · KFAA-TV/MavsTV
+    6:00 PM  🏀 Golden State Warriors at Memphis Grizzlies     · DAZN MEM
+    6:15 PM  🏈 Pittsburgh Steelers at Jacksonville Jaguars    · ESPN · Week 14
+    6:30 PM  🏀 New York Knicks at Houston Rockets            
+    7:00 PM  🏀 Atlanta Hawks at Phoenix Suns                  · Suns Live/Arizona's Family 3TV
+    7:00 PM  🏀 Minnesota Timberwolves at Utah Jazz            · KJZZ-TV/Jazz+
+    8:00 PM  🏀 New Orleans Pelicans at Los Angeles Lakers     · NBA TV/Spectrum Sports Net
 
