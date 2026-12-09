@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:18:18.809Z",
+  "generatedAt": "2026-12-09T06:10:32.409Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-08",
@@ -385,11 +385,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1230,
-        "final": 340,
+        "final": 341,
         "scheduled": 888,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 1,
         "inWindow": 40,
         "inWindowReal": 40,
         "inWindowFollowed": 4
@@ -677,12 +677,16 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
         "awayAbbr": "BOS",
-        "round": "CSF"
+        "round": "CSF",
+        "score": [
+          97,
+          111
+        ]
       },
       "localDay": "2026-12-08",
       "localWeekday": "Tuesday, Dec 8",
