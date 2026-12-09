@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:10:21.459Z",
+  "generatedAt": "2026-12-09T03:18:18.809Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-08",
@@ -231,11 +231,11 @@
         "401937080",
         "401910102"
       ],
-      "nextGameUtc": "2026-12-09T02:30:00.000Z",
-      "nextGameLocalDay": "2026-12-08",
-      "nextGameLocal": "Tuesday, Dec 8 at 7:30 PM",
-      "nextGameLabel": "San Antonio Spurs at Memphis Grizzlies",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-14T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 5:00 PM",
+      "nextGameLabel": "LA Clippers at San Antonio Spurs",
+      "daysUntilNextGame": 5,
       "note": null
     }
   ],
@@ -386,10 +386,10 @@
       "counts": {
         "total": 1230,
         "final": 340,
-        "scheduled": 889,
+        "scheduled": 888,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 2,
         "inWindow": 40,
         "inWindowReal": 40,
         "inWindowFollowed": 4
@@ -398,10 +398,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-09T02:30:00.000Z",
-      "nextGameLocalDay": "2026-12-08",
-      "nextGameLabel": "San Antonio Spurs at Memphis Grizzlies",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-11T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-10",
+      "nextGameLabel": "New York Knicks at Charlotte Hornets",
+      "daysUntilNextGame": 2,
       "notes": []
     },
     {
@@ -704,7 +704,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
