@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Wednesday, Dec 9 through Tuesday, Dec 15 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-09T12:10:37.431Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-10T00:10:25.989Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -11,8 +11,7 @@ SOURCES
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      15 in window     next game in 1d (2026-12-10 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      40 in window     next game in 1d (2026-12-10 local)
-      ⚠ 1 past matches with no committed result
+  🏀 NBA                    In season      41 in window     next game in 1d (2026-12-10 local)
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -39,9 +38,9 @@ FOLLOWED TEAMS
   Manchester City          Premier League     1 in window    next in 3d, Saturday, Dec 12 at 10:30 AM local — Chelsea at Manchester City
   Liverpool                Premier League     1 in window    next in 3d, Saturday, Dec 12 at 8:00 AM local — Leeds United at Liverpool
   Denver Nuggets           NBA                3 in window    next in 1d, Thursday, Dec 10 at 8:00 PM local — Denver Nuggets at Golden State Warriors
-  San Antonio Spurs        NBA                2 in window    next in 4d, Sunday, Dec 13 at 5:00 PM local — LA Clippers at San Antonio Spurs
+  San Antonio Spurs        NBA                3 in window    next in 2d, Friday, Dec 11 at 6:00 PM local — San Antonio Spurs at Boston Celtics
 
-IN WINDOW: 65 real games, 9 involving a followed team
+IN WINDOW: 66 real games, 10 involving a followed team
 
   Thursday, Dec 10
     5:00 PM  🏀 New York Knicks at Charlotte Hornets          
@@ -58,6 +57,9 @@ IN WINDOW: 65 real games, 9 involving a followed team
     8:00 PM  🏀 Utah Jazz at Los Angeles Lakers                · Spectrum Sports Net/Spectrum Sports Net +
     8:00 PM  🏀 Minnesota Timberwolves at Sacramento Kings     · DAZN MIN
     8:30 PM  🏀 Houston Rockets at LA Clippers                 · ClipperVision
+
+  Friday, Dec 11
+  ★ 6:00 PM  🏀 San Antonio Spurs at Boston Celtics            · Prime Video
 
   Saturday, Dec 12
   ★ 8:00 AM  ⚽ Leeds United at Liverpool                     

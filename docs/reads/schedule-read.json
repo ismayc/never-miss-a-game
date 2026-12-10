@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:10:38.323Z",
+  "generatedAt": "2026-12-10T00:10:26.644Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-09",
@@ -226,17 +226,18 @@
       "label": "San Antonio Spurs",
       "why": "Gotta support the Alien.",
       "sourceStatus": "ok",
-      "totalThisSeason": 82,
-      "inWindow": 2,
+      "totalThisSeason": 83,
+      "inWindow": 3,
       "inWindowGameIds": [
+        "401909456",
         "401910102",
         "401910115"
       ],
-      "nextGameUtc": "2026-12-14T00:00:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLocal": "Sunday, Dec 13 at 5:00 PM",
-      "nextGameLabel": "LA Clippers at San Antonio Spurs",
-      "daysUntilNextGame": 4,
+      "nextGameUtc": "2026-12-12T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-11",
+      "nextGameLocal": "Friday, Dec 11 at 6:00 PM",
+      "nextGameLabel": "San Antonio Spurs at Boston Celtics",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -385,15 +386,15 @@
       "hour12": true,
       "commitsScores": true,
       "counts": {
-        "total": 1230,
-        "final": 341,
-        "scheduled": 888,
+        "total": 1231,
+        "final": 342,
+        "scheduled": 889,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
-        "inWindow": 40,
-        "inWindowReal": 40,
-        "inWindowFollowed": 5
+        "pastUnresolved": 0,
+        "inWindow": 41,
+        "inWindowReal": 41,
+        "inWindowFollowed": 6
       },
       "dataRange": {
         "first": "2026-10-20T19:00:00.000Z",
@@ -659,11 +660,11 @@
   "counts": {
     "sourcesOk": 10,
     "sourcesMissing": 0,
-    "gamesInWindow": 65,
-    "realGamesInWindow": 65,
+    "gamesInWindow": 66,
+    "realGamesInWindow": 66,
     "placeholdersInWindow": 0,
     "postponedInWindow": 0,
-    "followedGamesInWindow": 9
+    "followedGamesInWindow": 10
   },
   "games": [
     {
@@ -1037,6 +1038,35 @@
       "tz": "America/Phoenix",
       "followedBy": [],
       "followed": false
+    },
+    {
+      "sport": "nba",
+      "sportName": "NBA",
+      "emoji": "🏀",
+      "id": "401909456",
+      "startUtc": "2026-12-12T01:00:00.000Z",
+      "homeLabel": "Boston Celtics",
+      "awayLabel": "San Antonio Spurs",
+      "venue": "Hinkle Fieldhouse, Indianapolis",
+      "tv": [
+        "Prime Video"
+      ],
+      "status": "scheduled",
+      "seasonType": "cup",
+      "extra": {
+        "homeAbbr": "BOS",
+        "awayAbbr": "SA",
+        "neutral": true
+      },
+      "localDay": "2026-12-11",
+      "localWeekday": "Friday, Dec 11",
+      "localTime": "6:00 PM",
+      "localTimeUser": "6:00 PM",
+      "tz": "America/Phoenix",
+      "followedBy": [
+        "San Antonio Spurs"
+      ],
+      "followed": true
     },
     {
       "sport": "epl",
