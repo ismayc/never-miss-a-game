@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:10:30.444Z",
+  "generatedAt": "2026-12-11T00:10:28.556Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-10",
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 342,
-        "scheduled": 889,
+        "scheduled": 885,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 4,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-11T00:00:00.000Z",
+      "nextGameUtc": "2026-12-11T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-10",
-      "nextGameLabel": "New York Knicks at Charlotte Hornets",
+      "nextGameLabel": "New Orleans Pelicans at Brooklyn Nets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -678,7 +678,7 @@
       "awayLabel": "New York Knicks",
       "venue": "Spectrum Center, Charlotte",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -702,7 +702,7 @@
       "awayLabel": "Chicago Bulls",
       "venue": "Kia Center, Orlando",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
@@ -729,7 +729,7 @@
         "MNMT",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
@@ -753,7 +753,7 @@
       "awayLabel": "Detroit Pistons",
       "venue": "Xfinity Mobile Arena, Philadelphia",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
