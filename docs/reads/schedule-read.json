@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:10:28.556Z",
+  "generatedAt": "2026-12-11T06:10:20.989Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-10",
@@ -212,11 +212,11 @@
         "401910096",
         "401910116"
       ],
-      "nextGameUtc": "2026-12-11T03:00:00.000Z",
-      "nextGameLocalDay": "2026-12-10",
-      "nextGameLocal": "Thursday, Dec 10 at 8:00 PM",
-      "nextGameLabel": "Denver Nuggets at Golden State Warriors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T02:30:00.000Z",
+      "nextGameLocalDay": "2026-12-12",
+      "nextGameLocal": "Saturday, Dec 12 at 7:30 PM",
+      "nextGameLabel": "Denver Nuggets at Utah Jazz",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -347,10 +347,10 @@
       "counts": {
         "total": 272,
         "final": 193,
-        "scheduled": 79,
+        "scheduled": 78,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 15,
         "inWindowReal": 15,
         "inWindowFollowed": 2
@@ -359,10 +359,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-11T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-10",
-      "nextGameLabel": "Minnesota Vikings at New England Patriots",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLabel": "Atlanta Falcons at Cleveland Browns",
+      "daysUntilNextGame": 3,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -388,11 +388,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 342,
-        "scheduled": 885,
+        "final": 344,
+        "scheduled": 876,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 11,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,10 +401,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-11T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-10",
-      "nextGameLabel": "New Orleans Pelicans at Brooklyn Nets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-12T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-11",
+      "nextGameLabel": "San Antonio Spurs at Boston Celtics",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -729,11 +729,15 @@
         "MNMT",
         "DAZN IND"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
-        "awayAbbr": "IND"
+        "awayAbbr": "IND",
+        "score": [
+          106,
+          105
+        ]
       },
       "localDay": "2026-12-10",
       "localWeekday": "Thursday, Dec 10",
@@ -753,11 +757,15 @@
       "awayLabel": "Detroit Pistons",
       "venue": "Xfinity Mobile Arena, Philadelphia",
       "tv": [],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
-        "awayAbbr": "DET"
+        "awayAbbr": "DET",
+        "score": [
+          93,
+          110
+        ]
       },
       "localDay": "2026-12-10",
       "localWeekday": "Thursday, Dec 10",
@@ -781,7 +789,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -807,7 +815,7 @@
       "tv": [
         "DAZN CLE"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -834,7 +842,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
@@ -863,7 +871,7 @@
         "KUNP 16",
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DAL",
@@ -889,7 +897,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NE",
@@ -919,7 +927,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHX",
@@ -943,7 +951,7 @@
       "awayLabel": "Denver Nuggets",
       "venue": "Chase Center, San Francisco",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",
@@ -974,7 +982,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAL",
@@ -1000,7 +1008,7 @@
       "tv": [
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",
@@ -1026,7 +1034,7 @@
       "tv": [
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",
