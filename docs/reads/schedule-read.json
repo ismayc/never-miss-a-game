@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:10:30.374Z",
+  "generatedAt": "2026-12-12T18:10:18.428Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-12",
@@ -173,11 +173,11 @@
       "inWindowGameIds": [
         "401878742"
       ],
-      "nextGameUtc": "2026-12-12T17:30:00.000Z",
-      "nextGameLocalDay": "2026-12-12",
-      "nextGameLocal": "Saturday, Dec 12 at 10:30 AM",
-      "nextGameLabel": "Chelsea at Manchester City",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T15:00:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLocal": "Saturday, Dec 19 at 8:00 AM",
+      "nextGameLabel": "Hull City at Manchester City",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -192,11 +192,11 @@
       "inWindowGameIds": [
         "401878743"
       ],
-      "nextGameUtc": "2026-12-12T15:00:00.000Z",
-      "nextGameLocalDay": "2026-12-12",
-      "nextGameLocal": "Saturday, Dec 12 at 8:00 AM",
-      "nextGameLabel": "Leeds United at Liverpool",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T17:30:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLocal": "Saturday, Dec 19 at 10:30 AM",
+      "nextGameLabel": "Tottenham Hotspur at Liverpool",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -306,10 +306,10 @@
       "counts": {
         "total": 380,
         "final": 140,
-        "scheduled": 240,
+        "scheduled": 236,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 4,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -318,10 +318,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-12T15:00:00.000Z",
-      "nextGameLocalDay": "2026-12-12",
-      "nextGameLabel": "Leeds United at Liverpool",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T14:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLabel": "Nottingham Forest at Sunderland",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -682,7 +682,7 @@
         "USA Net",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LIV",
@@ -710,7 +710,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
@@ -736,7 +736,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
@@ -763,7 +763,7 @@
         "NBC",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MNC",

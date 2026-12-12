@@ -1,13 +1,14 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Saturday, Dec 12 through Friday, Dec 18 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-12T12:10:29.299Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-12T18:10:17.842Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      no upcoming games in committed data
       · 1 postponed by the league (the repo marks it; not upcoming, not a missing result)
-  ⚽ Premier League         In season      10 in window     next game today
+  ⚽ Premier League         In season      10 in window     next game in 1d (2026-12-13 local)
+      ⚠ 4 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      15 in window     next game in 1d (2026-12-13 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
@@ -35,8 +36,8 @@ FOLLOWED TEAMS
   Seattle Seahawks         NFL                1 in window    next in 1d, Sunday, Dec 13 at 2:25 PM local — New York Giants at Seattle Seahawks
   San Francisco 49ers      NFL                2 in window    next in 1d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
   Los Angeles Rams         NFL                1 in window    next in 1d, Sunday, Dec 13 at 2:25 PM local — Los Angeles Rams at San Francisco 49ers
-  Manchester City          Premier League     1 in window    plays today
-  Liverpool                Premier League     1 in window    plays today
+  Manchester City          Premier League     1 in window    next in 7d, Saturday, Dec 19 at 8:00 AM local — Hull City at Manchester City
+  Liverpool                Premier League     1 in window    next in 7d, Saturday, Dec 19 at 10:30 AM local — Tottenham Hotspur at Liverpool
   Denver Nuggets           NBA                3 in window    plays today
   San Antonio Spurs        NBA                4 in window    next in 1d, Sunday, Dec 13 at 5:00 PM local — LA Clippers at San Antonio Spurs
 
