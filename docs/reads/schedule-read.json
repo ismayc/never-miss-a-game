@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:10:18.428Z",
+  "generatedAt": "2026-12-12T21:38:59.692Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-12",
@@ -305,11 +305,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 140,
+        "final": 143,
         "scheduled": 236,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 1,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -682,11 +682,15 @@
         "USA Net",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LIV",
-        "awayAbbr": "LEE"
+        "awayAbbr": "LEE",
+        "score": [
+          0,
+          0
+        ]
       },
       "localDay": "2026-12-12",
       "localWeekday": "Saturday, Dec 12",
@@ -710,11 +714,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
-        "awayAbbr": "NEW"
+        "awayAbbr": "NEW",
+        "score": [
+          0,
+          3
+        ]
       },
       "localDay": "2026-12-12",
       "localWeekday": "Saturday, Dec 12",
@@ -736,11 +744,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
-        "awayAbbr": "BRE"
+        "awayAbbr": "BRE",
+        "score": [
+          0,
+          2
+        ]
       },
       "localDay": "2026-12-12",
       "localWeekday": "Saturday, Dec 12",
