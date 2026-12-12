@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:10:29.093Z",
+  "generatedAt": "2026-12-12T05:12:56.029Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-11",
@@ -235,11 +235,11 @@
         "401910115",
         "401910123"
       ],
-      "nextGameUtc": "2026-12-12T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-11",
-      "nextGameLocal": "Friday, Dec 11 at 6:00 PM",
-      "nextGameLabel": "San Antonio Spurs at Boston Celtics",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-14T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLocal": "Sunday, Dec 13 at 5:00 PM",
+      "nextGameLabel": "LA Clippers at San Antonio Spurs",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1231,
         "final": 355,
-        "scheduled": 876,
+        "scheduled": 875,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 44,
         "inWindowReal": 44,
         "inWindowFollowed": 7
@@ -402,10 +402,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-12T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-11",
-      "nextGameLabel": "San Antonio Spurs at Boston Celtics",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-12T22:00:00.000Z",
+      "nextGameLocalDay": "2026-12-12",
+      "nextGameLabel": "Milwaukee Bucks at Memphis Grizzlies",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -681,7 +681,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "cup",
       "extra": {
         "homeAbbr": "BOS",
