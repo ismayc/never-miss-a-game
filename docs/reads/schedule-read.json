@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:38:59.692Z",
+  "generatedAt": "2026-12-13T00:10:20.701Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-12",
@@ -305,11 +305,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 143,
+        "final": 144,
         "scheduled": 236,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1231,
         "final": 356,
-        "scheduled": 875,
+        "scheduled": 873,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-12T22:00:00.000Z",
+      "nextGameUtc": "2026-12-13T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-12",
-      "nextGameLabel": "Milwaukee Bucks at Memphis Grizzlies",
+      "nextGameLabel": "Orlando Magic at Philadelphia 76ers",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -775,11 +775,15 @@
         "NBC",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MNC",
-        "awayAbbr": "CHE"
+        "awayAbbr": "CHE",
+        "score": [
+          3,
+          3
+        ]
       },
       "localDay": "2026-12-12",
       "localWeekday": "Saturday, Dec 12",
@@ -805,7 +809,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
@@ -831,7 +835,7 @@
       "tv": [
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
