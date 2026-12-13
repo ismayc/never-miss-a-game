@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:53:30.468Z",
+  "generatedAt": "2026-12-13T18:10:25.256Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-13",
@@ -307,10 +307,10 @@
       "counts": {
         "total": 380,
         "final": 144,
-        "scheduled": 236,
+        "scheduled": 232,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 4,
         "inWindow": 11,
         "inWindowReal": 11,
         "inWindowFollowed": 2
@@ -319,9 +319,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T14:00:00.000Z",
+      "nextGameUtc": "2026-12-13T19:00:00.000Z",
       "nextGameLocalDay": "2026-12-13",
-      "nextGameLabel": "Nottingham Forest at Sunderland",
+      "nextGameLabel": "Manchester United at Crystal Palace",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -349,10 +349,10 @@
       "counts": {
         "total": 272,
         "final": 194,
-        "scheduled": 78,
+        "scheduled": 69,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 9,
         "inWindow": 17,
         "inWindowReal": 17,
         "inWindowFollowed": 4
@@ -361,9 +361,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T18:00:00.000Z",
+      "nextGameUtc": "2026-12-13T21:05:00.000Z",
       "nextGameLocalDay": "2026-12-13",
-      "nextGameLabel": "Atlanta Falcons at Cleveland Browns",
+      "nextGameLabel": "Los Angeles Chargers at Las Vegas Raiders",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -682,7 +682,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SUN",
@@ -708,7 +708,7 @@
       "tv": [
         "USA Net"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BHA",
@@ -734,7 +734,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
@@ -761,7 +761,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
@@ -787,7 +787,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -814,7 +814,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -841,7 +841,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYJ",
@@ -868,7 +868,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
@@ -895,7 +895,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
@@ -922,7 +922,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CAR",
@@ -949,7 +949,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BAL",
@@ -976,7 +976,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -1003,7 +1003,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CIN",
