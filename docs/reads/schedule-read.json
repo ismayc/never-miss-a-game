@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:10:20.701Z",
+  "generatedAt": "2026-12-13T04:59:27.595Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-12",
@@ -213,11 +213,11 @@
         "401910116",
         "401910132"
       ],
-      "nextGameUtc": "2026-12-13T02:30:00.000Z",
-      "nextGameLocalDay": "2026-12-12",
-      "nextGameLocal": "Saturday, Dec 12 at 7:30 PM",
-      "nextGameLabel": "Denver Nuggets at Utah Jazz",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-16T04:00:00.000Z",
+      "nextGameLocalDay": "2026-12-15",
+      "nextGameLocal": "Tuesday, Dec 15 at 9:00 PM",
+      "nextGameLabel": "Denver Nuggets at Portland Trail Blazers",
+      "daysUntilNextGame": 3,
       "note": null
     },
     {
@@ -389,11 +389,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 356,
-        "scheduled": 873,
+        "final": 357,
+        "scheduled": 867,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 7,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -402,10 +402,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-12",
-      "nextGameLabel": "Orlando Magic at Philadelphia 76ers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-13T20:00:00.000Z",
+      "nextGameLocalDay": "2026-12-13",
+      "nextGameLabel": "Boston Celtics at Brooklyn Nets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -809,11 +809,15 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
-        "awayAbbr": "MIL"
+        "awayAbbr": "MIL",
+        "score": [
+          136,
+          103
+        ]
       },
       "localDay": "2026-12-12",
       "localWeekday": "Saturday, Dec 12",
@@ -859,7 +863,7 @@
       "awayLabel": "Orlando Magic",
       "venue": "Xfinity Mobile Arena, Philadelphia",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
@@ -883,7 +887,7 @@
       "awayLabel": "Golden State Warriors",
       "venue": "Rocket Arena, Cleveland",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -909,7 +913,7 @@
       "tv": [
         "ABC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -937,7 +941,7 @@
         "Arizona's Family 3TV",
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHX",
@@ -964,7 +968,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
@@ -993,7 +997,7 @@
         "KUNP 16",
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
