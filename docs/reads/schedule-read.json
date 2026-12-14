@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:10:25.256Z",
+  "generatedAt": "2026-12-14T00:10:29.244Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-13",
@@ -116,11 +116,11 @@
         "401873121",
         "401873125"
       ],
-      "nextGameUtc": "2026-12-13T21:25:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
-      "nextGameLabel": "New York Giants at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T22:00:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLocal": "Saturday, Dec 19 at 3:00 PM",
+      "nextGameLabel": "Seattle Seahawks at Philadelphia Eagles",
+      "daysUntilNextGame": 6,
       "note": null
     },
     {
@@ -136,11 +136,11 @@
         "401873120",
         "401873124"
       ],
-      "nextGameUtc": "2026-12-13T21:25:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
-      "nextGameLabel": "Los Angeles Rams at San Francisco 49ers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-18T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-17",
+      "nextGameLocal": "Thursday, Dec 17 at 6:15 PM",
+      "nextGameLabel": "San Francisco 49ers at Los Angeles Chargers",
+      "daysUntilNextGame": 4,
       "note": null
     },
     {
@@ -155,11 +155,11 @@
       "inWindowGameIds": [
         "401873120"
       ],
-      "nextGameUtc": "2026-12-13T21:25:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLocal": "Sunday, Dec 13 at 2:25 PM",
-      "nextGameLabel": "Los Angeles Rams at San Francisco 49ers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-20T21:25:00.000Z",
+      "nextGameLocalDay": "2026-12-20",
+      "nextGameLocal": "Sunday, Dec 20 at 2:25 PM",
+      "nextGameLabel": "Dallas Cowboys at Los Angeles Rams",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -236,11 +236,11 @@
         "401910123",
         "401910144"
       ],
-      "nextGameUtc": "2026-12-14T00:00:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLocal": "Sunday, Dec 13 at 5:00 PM",
-      "nextGameLabel": "LA Clippers at San Antonio Spurs",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-16T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-15",
+      "nextGameLocal": "Tuesday, Dec 15 at 6:00 PM",
+      "nextGameLabel": "San Antonio Spurs at Cleveland Cavaliers",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -306,11 +306,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 144,
-        "scheduled": 232,
+        "final": 149,
+        "scheduled": 231,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 0,
         "inWindow": 11,
         "inWindowReal": 11,
         "inWindowFollowed": 2
@@ -319,10 +319,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T19:00:00.000Z",
-      "nextGameLocalDay": "2026-12-13",
-      "nextGameLabel": "Manchester United at Crystal Palace",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-14T20:00:00.000Z",
+      "nextGameLocalDay": "2026-12-14",
+      "nextGameLabel": "Tottenham Hotspur at Hull City",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -349,10 +349,10 @@
       "counts": {
         "total": 272,
         "final": 194,
-        "scheduled": 69,
+        "scheduled": 66,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 9,
+        "pastUnresolved": 12,
         "inWindow": 17,
         "inWindowReal": 17,
         "inWindowFollowed": 4
@@ -361,9 +361,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T21:05:00.000Z",
+      "nextGameUtc": "2026-12-14T01:20:00.000Z",
       "nextGameLocalDay": "2026-12-13",
-      "nextGameLabel": "Los Angeles Chargers at Las Vegas Raiders",
+      "nextGameLabel": "Buffalo Bills at Green Bay Packers",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 364,
-        "scheduled": 867,
+        "scheduled": 862,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 5,
         "inWindow": 51,
         "inWindowReal": 51,
         "inWindowFollowed": 7
@@ -403,9 +403,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-13T20:00:00.000Z",
+      "nextGameUtc": "2026-12-14T02:00:00.000Z",
       "nextGameLocalDay": "2026-12-13",
-      "nextGameLabel": "Boston Celtics at Brooklyn Nets",
+      "nextGameLabel": "New Orleans Pelicans at Sacramento Kings",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -682,11 +682,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SUN",
-        "awayAbbr": "NFO"
+        "awayAbbr": "NFO",
+        "score": [
+          2,
+          2
+        ]
       },
       "localDay": "2026-12-13",
       "localWeekday": "Sunday, Dec 13",
@@ -708,11 +712,15 @@
       "tv": [
         "USA Net"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BHA",
-        "awayAbbr": "EVE"
+        "awayAbbr": "EVE",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-13",
       "localWeekday": "Sunday, Dec 13",
@@ -734,11 +742,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
-        "awayAbbr": "BOU"
+        "awayAbbr": "BOU",
+        "score": [
+          4,
+          1
+        ]
       },
       "localDay": "2026-12-13",
       "localWeekday": "Sunday, Dec 13",
@@ -761,11 +773,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
-        "awayAbbr": "AVL"
+        "awayAbbr": "AVL",
+        "score": [
+          0,
+          6
+        ]
       },
       "localDay": "2026-12-13",
       "localWeekday": "Sunday, Dec 13",
@@ -1030,11 +1046,15 @@
       "tv": [
         "USA Net"
       ],
-      "status": "scheduled",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CRY",
-        "awayAbbr": "MAN"
+        "awayAbbr": "MAN",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-13",
       "localWeekday": "Sunday, Dec 13",
@@ -1056,7 +1076,7 @@
       "tv": [
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -1083,7 +1103,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "OKC",
@@ -1109,7 +1129,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LV",
@@ -1136,7 +1156,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SF",
@@ -1166,7 +1186,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SEA",
@@ -1195,7 +1215,7 @@
       "tv": [
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
@@ -1219,7 +1239,7 @@
       "awayLabel": "Houston Rockets",
       "venue": "United Center, Chicago",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -1246,7 +1266,7 @@
         "DAZN SAS",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SA",
