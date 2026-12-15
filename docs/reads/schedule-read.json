@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:10:32.349Z",
+  "generatedAt": "2026-12-15T00:41:28.925Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-14",
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 370,
-        "scheduled": 858,
+        "scheduled": 857,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 4,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -403,9 +403,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-15T00:30:00.000Z",
+      "nextGameUtc": "2026-12-15T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-14",
-      "nextGameLabel": "Washington Wizards at Boston Celtics",
+      "nextGameLabel": "Miami Heat at Chicago Bulls",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -785,7 +785,7 @@
       "tv": [
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
