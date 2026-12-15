@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:10:16.671Z",
+  "generatedAt": "2026-12-15T00:10:32.349Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-14",
@@ -307,10 +307,10 @@
       "counts": {
         "total": 380,
         "final": 149,
-        "scheduled": 231,
+        "scheduled": 230,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -319,10 +319,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-14T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-14",
-      "nextGameLabel": "Tottenham Hotspur at Hull City",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T12:30:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLabel": "Newcastle United at Brentford",
+      "daysUntilNextGame": 5,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 370,
-        "scheduled": 861,
+        "scheduled": 858,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -403,9 +403,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-15T00:00:00.000Z",
+      "nextGameUtc": "2026-12-15T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-14",
-      "nextGameLabel": "Toronto Raptors at Charlotte Hornets",
+      "nextGameLabel": "Washington Wizards at Boston Celtics",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -683,7 +683,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HUL",
@@ -707,7 +707,7 @@
       "awayLabel": "Toronto Raptors",
       "venue": "Spectrum Center, Charlotte",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -733,7 +733,7 @@
       "tv": [
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -759,7 +759,7 @@
       "tv": [
         "NBCSN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
