@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:56:59.545Z",
+  "generatedAt": "2026-12-16T06:10:30.301Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-15",
@@ -215,11 +215,11 @@
         "401910148",
         "401910168"
       ],
-      "nextGameUtc": "2026-12-16T04:00:00.000Z",
-      "nextGameLocalDay": "2026-12-15",
-      "nextGameLocal": "Tuesday, Dec 15 at 9:00 PM",
-      "nextGameLabel": "Denver Nuggets at Portland Trail Blazers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-18T02:00:00.000Z",
+      "nextGameLocalDay": "2026-12-17",
+      "nextGameLocal": "Thursday, Dec 17 at 7:00 PM",
+      "nextGameLabel": "Atlanta Hawks at Denver Nuggets",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -392,8 +392,8 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 381,
-        "scheduled": 849,
+        "final": 382,
+        "scheduled": 848,
         "placeholder": 0,
         "postponed": 0,
         "pastUnresolved": 1,
@@ -405,10 +405,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-16T04:00:00.000Z",
-      "nextGameLocalDay": "2026-12-15",
-      "nextGameLabel": "Denver Nuggets at Portland Trail Blazers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-17T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-16",
+      "nextGameLabel": "Washington Wizards at Boston Celtics",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -684,11 +684,15 @@
       "tv": [
         "NBC"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
-        "awayAbbr": "SA"
+        "awayAbbr": "SA",
+        "score": [
+          113,
+          117
+        ]
       },
       "localDay": "2026-12-15",
       "localWeekday": "Tuesday, Dec 15",
@@ -712,7 +716,7 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
