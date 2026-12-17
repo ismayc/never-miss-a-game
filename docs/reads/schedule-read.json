@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:10:20.260Z",
+  "generatedAt": "2026-12-17T04:48:14.481Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-16",
@@ -236,11 +236,11 @@
         "401910155",
         "401910166"
       ],
-      "nextGameUtc": "2026-12-17T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-16",
-      "nextGameLocal": "Wednesday, Dec 16 at 5:30 PM",
-      "nextGameLabel": "San Antonio Spurs at Toronto Raptors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-18",
+      "nextGameLocal": "Friday, Dec 18 at 6:00 PM",
+      "nextGameLabel": "Chicago Bulls at San Antonio Spurs",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 383,
-        "scheduled": 843,
+        "scheduled": 835,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 5,
+        "pastUnresolved": 13,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -403,10 +403,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-17T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-16",
-      "nextGameLabel": "Dallas Mavericks at Brooklyn Nets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-18T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-17",
+      "nextGameLabel": "Portland Trail Blazers at Indiana Pacers",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -816,7 +816,7 @@
         "KFAA-TV",
         "MavsTV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -842,7 +842,7 @@
       "tv": [
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -871,7 +871,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -895,7 +895,7 @@
       "awayLabel": "Miami Heat",
       "venue": "FedExForum, Memphis",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
@@ -922,7 +922,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -949,7 +949,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "OKC",
@@ -976,7 +976,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
@@ -1005,7 +1005,7 @@
         "Spectrum Sports Net +",
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
