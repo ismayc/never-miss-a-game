@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:10:22.725Z",
+  "generatedAt": "2026-12-17T18:10:33.756Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-17",
@@ -391,11 +391,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 383,
+        "final": 396,
         "scheduled": 835,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 13,
+        "pastUnresolved": 0,
         "inWindow": 57,
         "inWindowReal": 57,
         "inWindowFollowed": 8
