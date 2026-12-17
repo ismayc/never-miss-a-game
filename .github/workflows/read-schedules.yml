@@ -41,7 +41,13 @@ jobs:
     # partway through the season. Move this by hand once the season is over.
     runs-on: ubuntu-24.04
     steps:
+      # Check out the tip of main, not the commit that triggered the run. A run that
+      # waits in the concurrency group behind another run would otherwise start from
+      # the commit before that run's push, compare against a stale read, and hit a
+      # rebase conflict on the generated timestamps (run 50122680088, December 17, 2026).
       - uses: actions/checkout@v6
+        with:
+          ref: main
 
       - uses: actions/setup-node@v6
         with:
@@ -79,5 +85,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/reads
           git commit -m "reads: schedule read, $window"
-          git pull --rebase origin main
+          # docs/reads holds only generated files, so if a push landed after checkout,
+          # keep this run's newer read ("theirs" is the commit being replayed).
+          git pull --rebase -X theirs origin main
           git push origin HEAD:main
