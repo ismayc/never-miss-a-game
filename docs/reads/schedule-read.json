@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:10:20.162Z",
+  "generatedAt": "2026-12-17T00:10:20.260Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-16",
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 383,
-        "scheduled": 848,
+        "scheduled": 843,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 5,
         "inWindow": 55,
         "inWindowReal": 55,
         "inWindowFollowed": 7
@@ -403,9 +403,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-17T00:00:00.000Z",
+      "nextGameUtc": "2026-12-17T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-16",
-      "nextGameLabel": "Washington Wizards at Boston Celtics",
+      "nextGameLabel": "Dallas Mavericks at Brooklyn Nets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -683,7 +683,7 @@
         "ESPN",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
@@ -709,7 +709,7 @@
       "tv": [
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -736,7 +736,7 @@
         "Suns Live",
         "Arizona's Family 3TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -762,7 +762,7 @@
       "tv": [
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
@@ -788,7 +788,7 @@
       "tv": [
         "DAZN CLE"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
