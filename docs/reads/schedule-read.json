@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:10:22.051Z",
+  "generatedAt": "2026-12-18T04:06:27.290Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-17",
@@ -136,11 +136,11 @@
       "inWindowGameIds": [
         "401873124"
       ],
-      "nextGameUtc": "2026-12-18T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-17",
-      "nextGameLocal": "Thursday, Dec 17 at 6:15 PM",
-      "nextGameLabel": "San Francisco 49ers at Los Angeles Chargers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-27T21:25:00.000Z",
+      "nextGameLocalDay": "2026-12-27",
+      "nextGameLocal": "Sunday, Dec 27 at 2:25 PM",
+      "nextGameLabel": "San Francisco 49ers at Kansas City Chiefs",
+      "daysUntilNextGame": 10,
       "note": null
     },
     {
@@ -215,11 +215,11 @@
         "401910168",
         "401910184"
       ],
-      "nextGameUtc": "2026-12-18T02:00:00.000Z",
-      "nextGameLocalDay": "2026-12-17",
-      "nextGameLocal": "Thursday, Dec 17 at 7:00 PM",
-      "nextGameLabel": "Atlanta Hawks at Denver Nuggets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-20T02:00:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLocal": "Saturday, Dec 19 at 7:00 PM",
+      "nextGameLabel": "Los Angeles Lakers at Denver Nuggets",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -350,10 +350,10 @@
       "counts": {
         "total": 272,
         "final": 208,
-        "scheduled": 64,
+        "scheduled": 63,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 4
@@ -362,10 +362,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-18T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-17",
-      "nextGameLabel": "San Francisco 49ers at Los Angeles Chargers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T22:00:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLabel": "Seattle Seahawks at Philadelphia Eagles",
+      "daysUntilNextGame": 2,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -392,10 +392,10 @@
       "counts": {
         "total": 1231,
         "final": 396,
-        "scheduled": 833,
+        "scheduled": 832,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 3,
         "inWindow": 57,
         "inWindowReal": 57,
         "inWindowFollowed": 8
@@ -404,10 +404,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-18T02:00:00.000Z",
-      "nextGameLocalDay": "2026-12-17",
-      "nextGameLabel": "Atlanta Hawks at Denver Nuggets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-18",
+      "nextGameLabel": "Oklahoma City Thunder at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -737,7 +737,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",
@@ -764,7 +764,7 @@
       "awayLabel": "Atlanta Hawks",
       "venue": "Ball Arena, Denver",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DEN",
