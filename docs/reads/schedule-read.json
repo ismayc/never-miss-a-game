@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:10:33.756Z",
+  "generatedAt": "2026-12-18T00:10:22.051Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-17",
@@ -392,10 +392,10 @@
       "counts": {
         "total": 1231,
         "final": 396,
-        "scheduled": 835,
+        "scheduled": 833,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 57,
         "inWindowReal": 57,
         "inWindowFollowed": 8
@@ -404,9 +404,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-18T00:00:00.000Z",
+      "nextGameUtc": "2026-12-18T02:00:00.000Z",
       "nextGameLocalDay": "2026-12-17",
-      "nextGameLabel": "Portland Trail Blazers at Indiana Pacers",
+      "nextGameLabel": "Atlanta Hawks at Denver Nuggets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -683,7 +683,7 @@
       "tv": [
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
@@ -711,7 +711,7 @@
         "KFAA-TV",
         "MavsTV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
