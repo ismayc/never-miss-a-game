@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:10:27.553Z",
+  "generatedAt": "2026-12-19T20:54:41.668Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-19",
@@ -307,11 +307,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 150,
+        "final": 154,
         "scheduled": 225,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 5,
+        "pastUnresolved": 1,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -684,11 +684,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BRE",
-        "awayAbbr": "NEW"
+        "awayAbbr": "NEW",
+        "score": [
+          1,
+          4
+        ]
       },
       "localDay": "2026-12-19",
       "localWeekday": "Saturday, Dec 19",
@@ -710,11 +714,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOU",
-        "awayAbbr": "COV"
+        "awayAbbr": "COV",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-12-19",
       "localWeekday": "Saturday, Dec 19",
@@ -736,11 +744,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MNC",
-        "awayAbbr": "HUL"
+        "awayAbbr": "HUL",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-19",
       "localWeekday": "Saturday, Dec 19",
@@ -765,11 +777,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LEE",
-        "awayAbbr": "FUL"
+        "awayAbbr": "FUL",
+        "score": [
+          3,
+          0
+        ]
       },
       "localDay": "2026-12-19",
       "localWeekday": "Saturday, Dec 19",
