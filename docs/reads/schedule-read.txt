@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Friday, Dec 18 through Thursday, Dec 24 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-18T17:57:20.091Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-19T00:10:23.053Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -11,6 +11,7 @@ SOURCES
   🏈 NFL                    In season      16 in window     next game in 1d (2026-12-19 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
   🏀 NBA                    In season      54 in window     next game today
+      ⚠ 3 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -42,18 +43,18 @@ FOLLOWED TEAMS
 IN WINDOW: 80 real games, 12 involving a followed team
 
   Friday, Dec 18
-    5:00 PM  🏀 Oklahoma City Thunder at Charlotte Hornets     · KSBI/Thunder App
-    5:00 PM  🏀 New York Knicks at Washington Wizards          · MNMT
+    5:00 PM  🏀 Oklahoma City Thunder at Charlotte Hornets     · NBA League Pass/KSBI
+    5:00 PM  🏀 New York Knicks at Washington Wizards          · NBA League Pass/MNMT
     5:00 PM  🏀 Golden State Warriors at Toronto Raptors       · Prime Video
-    5:30 PM  🏀 Utah Jazz at Boston Celtics                    · KJZZ-TV/Jazz+
-    5:30 PM  🏀 Orlando Magic at Brooklyn Nets                 · DAZN (YES)
-    5:30 PM  🏀 Cleveland Cavaliers at Detroit Pistons        
-    6:00 PM  🏀 LA Clippers at Miami Heat                      · ClipperVision
-    6:00 PM  🏀 Houston Rockets at Memphis Grizzlies           · DAZN MEM
-    6:00 PM  🏀 Phoenix Suns at Milwaukee Bucks                · Suns Live/MyMi
-    6:00 PM  🏀 Los Angeles Lakers at Minnesota Timberwolves   · Spectrum Sports Net/Spectrum Sports Net +
-    6:00 PM  🏀 Sacramento Kings at New Orleans Pelicans       · GCSEN/Pelicans.com
-  ★ 6:00 PM  🏀 Chicago Bulls at San Antonio Spurs             · DAZN SAS
+    5:30 PM  🏀 Utah Jazz at Boston Celtics                    · NBA League Pass/KJZZ-TV
+    5:30 PM  🏀 Orlando Magic at Brooklyn Nets                 · NBA League Pass/DAZN (YES)
+    5:30 PM  🏀 Cleveland Cavaliers at Detroit Pistons         · NBA League Pass
+    6:00 PM  🏀 LA Clippers at Miami Heat                      · NBA League Pass/ClipperVision
+    6:00 PM  🏀 Houston Rockets at Memphis Grizzlies           · NBA League Pass/DAZN MEM
+    6:00 PM  🏀 Phoenix Suns at Milwaukee Bucks                · NBA League Pass/Suns Live
+    6:00 PM  🏀 Los Angeles Lakers at Minnesota Timberwolves   · NBA League Pass/Spectrum Sports Net
+    6:00 PM  🏀 Sacramento Kings at New Orleans Pelicans       · NBA League Pass/GCSEN
+  ★ 6:00 PM  🏀 Chicago Bulls at San Antonio Spurs             · NBA League Pass/DAZN SAS
 
   Saturday, Dec 19
     5:30 AM  ⚽ Newcastle United at Brentford                  · USA Net/Universo
@@ -62,9 +63,9 @@ IN WINDOW: 80 real games, 12 involving a followed team
     8:00 AM  ⚽ Fulham at Leeds United                         · USA Net/Universo
   ★ 10:30 AM ⚽ Tottenham Hotspur at Liverpool                 · NBC/Tele
   ★ 3:00 PM  🏈 Seattle Seahawks at Philadelphia Eagles        · Fox · Week 15
-    4:00 PM  🏀 Portland Trail Blazers at Charlotte Hornets    · KUNP 16/BlazerVision
-    5:00 PM  🏀 Orlando Magic at Atlanta Hawks                
-    6:00 PM  🏀 Chicago Bulls at Dallas Mavericks              · KFAA-TV/MavsTV
+    4:00 PM  🏀 Portland Trail Blazers at Charlotte Hornets    · NBA League Pass/KUNP 16
+    5:00 PM  🏀 Orlando Magic at Atlanta Hawks                 · NBA League Pass
+    6:00 PM  🏀 Chicago Bulls at Dallas Mavericks              · NBA League Pass/KFAA-TV
     6:20 PM  🏈 Chicago Bears at Buffalo Bills                 · CBS · Week 15
   ★ 7:00 PM  🏀 Los Angeles Lakers at Denver Nuggets           · NBA TV/Spectrum Sports Net
 
@@ -81,56 +82,56 @@ IN WINDOW: 80 real games, 12 involving a followed team
     11:00 AM 🏈 Jacksonville Jaguars at Houston Texans         · CBS · Week 15
     11:00 AM 🏈 Miami Dolphins at Green Bay Packers            · Fox · Week 15
     11:00 AM 🏈 New Orleans Saints at Tampa Bay Buccaneers     · Fox · Week 15
-    1:00 PM  🏀 Washington Wizards at Brooklyn Nets            · DAZN (YES)/MNMT
-    1:30 PM  🏀 Houston Rockets at Toronto Raptors            
-    2:00 PM  🏀 Phoenix Suns at Memphis Grizzlies              · Suns Live/DAZN MEM
+    1:00 PM  🏀 Washington Wizards at Brooklyn Nets            · NBA League Pass/DAZN (YES)
+    1:30 PM  🏀 Houston Rockets at Toronto Raptors             · NBA League Pass
+    2:00 PM  🏀 Phoenix Suns at Memphis Grizzlies              · NBA League Pass/Suns Live
   ★ 2:05 PM  🏈 New York Jets at Arizona Cardinals             · Fox · Week 15
   ★ 2:25 PM  🏈 Dallas Cowboys at Los Angeles Rams             · CBS · Week 15
     2:25 PM  🏈 Denver Broncos at Las Vegas Raiders            · CBS · Week 15
-    4:00 PM  🏀 Utah Jazz at Cleveland Cavaliers               · DAZN CLE/KJZZ-TV
-    4:00 PM  🏀 Sacramento Kings at Miami Heat                
-    5:00 PM  🏀 Oklahoma City Thunder at Atlanta Hawks         · KSBI/Thunder App
-  ★ 5:00 PM  🏀 San Antonio Spurs at New Orleans Pelicans      · GCSEN/Pelicans.com
-    6:00 PM  🏀 Detroit Pistons at Boston Celtics             
-    6:00 PM  🏀 Golden State Warriors at Milwaukee Bucks       · MyMi/Bucks App
+    4:00 PM  🏀 Utah Jazz at Cleveland Cavaliers               · NBA League Pass/DAZN CLE
+    4:00 PM  🏀 Sacramento Kings at Miami Heat                 · NBA League Pass
+    5:00 PM  🏀 Oklahoma City Thunder at Atlanta Hawks         · NBA League Pass/KSBI
+  ★ 5:00 PM  🏀 San Antonio Spurs at New Orleans Pelicans      · NBA League Pass/GCSEN
+    6:00 PM  🏀 Detroit Pistons at Boston Celtics              · NBA League Pass
+    6:00 PM  🏀 Golden State Warriors at Milwaukee Bucks       · NBA League Pass/MyMi
     6:20 PM  🏈 Detroit Lions at Minnesota Vikings             · NBC · Week 15
-    8:00 PM  🏀 Indiana Pacers at LA Clippers                  · ClipperVision/DAZN IND
+    8:00 PM  🏀 Indiana Pacers at LA Clippers                  · NBA League Pass/ClipperVision
 
   Monday, Dec 21
     1:00 PM  ⚽ Aston Villa at Chelsea                         · USA Net/Universo
-    5:00 PM  🏀 Philadelphia 76ers at Charlotte Hornets       
+    5:00 PM  🏀 Philadelphia 76ers at Charlotte Hornets        · NBA League Pass
     5:00 PM  🏀 New York Knicks at Cleveland Cavaliers         · NBCSN
-    5:00 PM  🏀 Sacramento Kings at Orlando Magic             
-    5:30 PM  🏀 Portland Trail Blazers at Brooklyn Nets        · KUNP 16/BlazerVision
-    5:30 PM  🏀 Chicago Bulls at Miami Heat                   
-    6:00 PM  🏀 Phoenix Suns at Minnesota Timberwolves         · Suns Live/Arizona's Family CBS5
-    6:00 PM  🏀 Memphis Grizzlies at New Orleans Pelicans      · GCSEN/Pelicans.com
-  ★ 6:00 PM  🏀 Milwaukee Bucks at San Antonio Spurs           · DAZN SAS/MyMi
+    5:00 PM  🏀 Sacramento Kings at Orlando Magic              · NBA League Pass
+    5:30 PM  🏀 Portland Trail Blazers at Brooklyn Nets        · NBA League Pass/KUNP 16
+    5:30 PM  🏀 Chicago Bulls at Miami Heat                    · NBA League Pass
+    6:00 PM  🏀 Phoenix Suns at Minnesota Timberwolves         · NBA League Pass/Suns Live
+    6:00 PM  🏀 Memphis Grizzlies at New Orleans Pelicans      · NBA League Pass/GCSEN
+  ★ 6:00 PM  🏀 Milwaukee Bucks at San Antonio Spurs           · NBA League Pass/DAZN SAS
     6:15 PM  🏈 New England Patriots at Kansas City Chiefs     · ESPN/ABC · Week 15
     8:00 PM  🏀 Indiana Pacers at Los Angeles Lakers           · NBA TV/Spectrum Sports Net
-  ★ 8:30 PM  🏀 Denver Nuggets at LA Clippers                  · ClipperVision
+  ★ 8:30 PM  🏀 Denver Nuggets at LA Clippers                  · NBA League Pass/ClipperVision
 
   Tuesday, Dec 22
-    5:00 PM  🏀 Toronto Raptors at Washington Wizards          · MNMT
+    5:00 PM  🏀 Toronto Raptors at Washington Wizards          · NBA League Pass/MNMT
     6:00 PM  🏀 Detroit Pistons at Oklahoma City Thunder       · NBC/KSBI
     8:30 PM  🏀 Dallas Mavericks at Golden State Warriors      · NBC/KFAA-TV
 
   Wednesday, Dec 23
-    5:00 PM  🏀 Detroit Pistons at Atlanta Hawks              
-    5:00 PM  🏀 Charlotte Hornets at Orlando Magic            
-    5:00 PM  🏀 Cleveland Cavaliers at Washington Wizards      · MNMT
-    5:30 PM  🏀 Portland Trail Blazers at Boston Celtics       · BlazerVision
-  ★ 5:30 PM  🏀 San Antonio Spurs at Brooklyn Nets             · DAZN (YES)
-    5:30 PM  🏀 Chicago Bulls at Miami Heat                   
-    5:30 PM  🏀 Utah Jazz at New York Knicks                   · KJZZ-TV/Jazz+
+    5:00 PM  🏀 Detroit Pistons at Atlanta Hawks               · NBA League Pass
+    5:00 PM  🏀 Charlotte Hornets at Orlando Magic             · NBA League Pass
+    5:00 PM  🏀 Cleveland Cavaliers at Washington Wizards      · NBA League Pass/MNMT
+    5:30 PM  🏀 Portland Trail Blazers at Boston Celtics       · NBA League Pass/BlazerVision
+  ★ 5:30 PM  🏀 San Antonio Spurs at Brooklyn Nets             · NBA League Pass/DAZN (YES)
+    5:30 PM  🏀 Chicago Bulls at Miami Heat                    · NBA League Pass
+    5:30 PM  🏀 Utah Jazz at New York Knicks                   · NBA League Pass/KJZZ-TV
     5:30 PM  🏀 Houston Rockets at Philadelphia 76ers          · Prime Video
-    6:00 PM  🏀 Toronto Raptors at Memphis Grizzlies          
-    6:00 PM  🏀 Minnesota Timberwolves at Milwaukee Bucks      · MyMi/Bucks App
-    6:00 PM  🏀 Oklahoma City Thunder at New Orleans Pelicans  · KSBI/GCSEN
-    7:00 PM  🏀 Indiana Pacers at Phoenix Suns                 · Suns Live/DAZN IND
+    6:00 PM  🏀 Toronto Raptors at Memphis Grizzlies           · NBA League Pass
+    6:00 PM  🏀 Minnesota Timberwolves at Milwaukee Bucks      · NBA League Pass/MyMi
+    6:00 PM  🏀 Oklahoma City Thunder at New Orleans Pelicans  · NBA League Pass/KSBI
+    7:00 PM  🏀 Indiana Pacers at Phoenix Suns                 · NBA League Pass/Suns Live
   ★ 8:00 PM  🏀 Denver Nuggets at Los Angeles Lakers           · Prime Video/Spectrum Sports Net
-    8:00 PM  🏀 Dallas Mavericks at Sacramento Kings           · KFAA-TV/MavsTV
-    8:30 PM  🏀 Golden State Warriors at LA Clippers           · ClipperVision
+    8:00 PM  🏀 Dallas Mavericks at Sacramento Kings           · NBA League Pass/KFAA-TV
+    8:30 PM  🏀 Golden State Warriors at LA Clippers           · NBA League Pass/ClipperVision
 
   Thursday, Dec 24
     6:15 PM  🏈 Houston Texans at Philadelphia Eagles          · Prime Video · Week 16

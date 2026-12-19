@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:57:21.227Z",
+  "generatedAt": "2026-12-19T00:10:23.562Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-18",
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 399,
-        "scheduled": 832,
+        "scheduled": 829,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-19T00:00:00.000Z",
+      "nextGameUtc": "2026-12-19T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-18",
-      "nextGameLabel": "Oklahoma City Thunder at Charlotte Hornets",
+      "nextGameLabel": "Utah Jazz at Boston Celtics",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -678,10 +678,11 @@
       "awayLabel": "Oklahoma City Thunder",
       "venue": "Spectrum Center, Charlotte",
       "tv": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -705,9 +706,10 @@
       "awayLabel": "New York Knicks",
       "venue": "Capital One Arena, Washington",
       "tv": [
+        "NBA League Pass",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
@@ -733,7 +735,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -757,6 +759,7 @@
       "awayLabel": "Utah Jazz",
       "venue": "TD Garden, Boston",
       "tv": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ],
@@ -784,6 +787,7 @@
       "awayLabel": "Orlando Magic",
       "venue": "Barclays Center, Brooklyn",
       "tv": [
+        "NBA League Pass",
         "DAZN (YES)"
       ],
       "status": "scheduled",
@@ -809,7 +813,9 @@
       "homeLabel": "Detroit Pistons",
       "awayLabel": "Cleveland Cavaliers",
       "venue": "Little Caesars Arena, Detroit",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -834,6 +840,7 @@
       "awayLabel": "LA Clippers",
       "venue": "Kaseya Center, Miami",
       "tv": [
+        "NBA League Pass",
         "ClipperVision"
       ],
       "status": "scheduled",
@@ -860,6 +867,7 @@
       "awayLabel": "Houston Rockets",
       "venue": "FedExForum, Memphis",
       "tv": [
+        "NBA League Pass",
         "DAZN MEM"
       ],
       "status": "scheduled",
@@ -886,6 +894,7 @@
       "awayLabel": "Phoenix Suns",
       "venue": "Fiserv Forum, Milwaukee",
       "tv": [
+        "NBA League Pass",
         "Suns Live",
         "MyMi",
         "Bucks App",
@@ -915,6 +924,7 @@
       "awayLabel": "Los Angeles Lakers",
       "venue": "Target Center, Minneapolis",
       "tv": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
@@ -942,6 +952,7 @@
       "awayLabel": "Sacramento Kings",
       "venue": "Smoothie King Center, New Orleans",
       "tv": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com"
       ],
@@ -969,6 +980,7 @@
       "awayLabel": "Chicago Bulls",
       "venue": "Frost Bank Center, San Antonio",
       "tv": [
+        "NBA League Pass",
         "DAZN SAS"
       ],
       "status": "scheduled",
@@ -1163,6 +1175,7 @@
       "awayLabel": "Portland Trail Blazers",
       "venue": "Spectrum Center, Charlotte",
       "tv": [
+        "NBA League Pass",
         "KUNP 16",
         "BlazerVision"
       ],
@@ -1189,7 +1202,9 @@
       "homeLabel": "Atlanta Hawks",
       "awayLabel": "Orlando Magic",
       "venue": "State Farm Arena, Atlanta",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1214,6 +1229,7 @@
       "awayLabel": "Chicago Bulls",
       "venue": "American Airlines Center, Dallas",
       "tv": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ],
@@ -1620,6 +1636,7 @@
       "awayLabel": "Washington Wizards",
       "venue": "Barclays Center, Brooklyn",
       "tv": [
+        "NBA League Pass",
         "DAZN (YES)",
         "MNMT"
       ],
@@ -1646,7 +1663,9 @@
       "homeLabel": "Toronto Raptors",
       "awayLabel": "Houston Rockets",
       "venue": "Scotiabank Arena, Toronto",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1671,6 +1690,7 @@
       "awayLabel": "Phoenix Suns",
       "venue": "FedExForum, Memphis",
       "tv": [
+        "NBA League Pass",
         "Suns Live",
         "DAZN MEM",
         "Arizona's Family 3TV"
@@ -1784,6 +1804,7 @@
       "awayLabel": "Utah Jazz",
       "venue": "Rocket Arena, Cleveland",
       "tv": [
+        "NBA League Pass",
         "DAZN CLE",
         "KJZZ-TV",
         "Jazz+"
@@ -1811,7 +1832,9 @@
       "homeLabel": "Miami Heat",
       "awayLabel": "Sacramento Kings",
       "venue": "Kaseya Center, Miami",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1836,6 +1859,7 @@
       "awayLabel": "Oklahoma City Thunder",
       "venue": "State Farm Arena, Atlanta",
       "tv": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App"
       ],
@@ -1863,6 +1887,7 @@
       "awayLabel": "San Antonio Spurs",
       "venue": "Smoothie King Center, New Orleans",
       "tv": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com",
         "DAZN SAS"
@@ -1892,7 +1917,9 @@
       "homeLabel": "Boston Celtics",
       "awayLabel": "Detroit Pistons",
       "venue": "TD Garden, Boston",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1917,6 +1944,7 @@
       "awayLabel": "Golden State Warriors",
       "venue": "Fiserv Forum, Milwaukee",
       "tv": [
+        "NBA League Pass",
         "MyMi",
         "Bucks App"
       ],
@@ -1971,6 +1999,7 @@
       "awayLabel": "Indiana Pacers",
       "venue": "Intuit Dome, Inglewood",
       "tv": [
+        "NBA League Pass",
         "ClipperVision",
         "DAZN IND"
       ],
@@ -2024,7 +2053,9 @@
       "homeLabel": "Charlotte Hornets",
       "awayLabel": "Philadelphia 76ers",
       "venue": "Spectrum Center, Charlotte",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2074,7 +2105,9 @@
       "homeLabel": "Orlando Magic",
       "awayLabel": "Sacramento Kings",
       "venue": "Kia Center, Orlando",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2099,6 +2132,7 @@
       "awayLabel": "Portland Trail Blazers",
       "venue": "Barclays Center, Brooklyn",
       "tv": [
+        "NBA League Pass",
         "KUNP 16",
         "BlazerVision",
         "DAZN (YES)"
@@ -2126,7 +2160,9 @@
       "homeLabel": "Miami Heat",
       "awayLabel": "Chicago Bulls",
       "venue": "Kaseya Center, Miami",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2151,6 +2187,7 @@
       "awayLabel": "Phoenix Suns",
       "venue": "Target Center, Minneapolis",
       "tv": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family CBS5",
         "KPHE",
@@ -2180,6 +2217,7 @@
       "awayLabel": "Memphis Grizzlies",
       "venue": "Smoothie King Center, New Orleans",
       "tv": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com",
         "DAZN MEM"
@@ -2208,6 +2246,7 @@
       "awayLabel": "Milwaukee Bucks",
       "venue": "Frost Bank Center, San Antonio",
       "tv": [
+        "NBA League Pass",
         "DAZN SAS",
         "MyMi",
         "Bucks App"
@@ -2295,6 +2334,7 @@
       "awayLabel": "Denver Nuggets",
       "venue": "Intuit Dome, Inglewood",
       "tv": [
+        "NBA League Pass",
         "ClipperVision"
       ],
       "status": "scheduled",
@@ -2323,6 +2363,7 @@
       "awayLabel": "Toronto Raptors",
       "venue": "Capital One Arena, Washington",
       "tv": [
+        "NBA League Pass",
         "MNMT"
       ],
       "status": "scheduled",
@@ -2404,7 +2445,9 @@
       "homeLabel": "Atlanta Hawks",
       "awayLabel": "Detroit Pistons",
       "venue": "State Farm Arena, Atlanta",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2428,7 +2471,9 @@
       "homeLabel": "Orlando Magic",
       "awayLabel": "Charlotte Hornets",
       "venue": "Kia Center, Orlando",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2453,6 +2498,7 @@
       "awayLabel": "Cleveland Cavaliers",
       "venue": "Capital One Arena, Washington",
       "tv": [
+        "NBA League Pass",
         "MNMT"
       ],
       "status": "scheduled",
@@ -2479,6 +2525,7 @@
       "awayLabel": "Portland Trail Blazers",
       "venue": "TD Garden, Boston",
       "tv": [
+        "NBA League Pass",
         "BlazerVision"
       ],
       "status": "scheduled",
@@ -2505,6 +2552,7 @@
       "awayLabel": "San Antonio Spurs",
       "venue": "Barclays Center, Brooklyn",
       "tv": [
+        "NBA League Pass",
         "DAZN (YES)"
       ],
       "status": "scheduled",
@@ -2532,7 +2580,9 @@
       "homeLabel": "Miami Heat",
       "awayLabel": "Chicago Bulls",
       "venue": "Kaseya Center, Miami",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2557,6 +2607,7 @@
       "awayLabel": "Utah Jazz",
       "venue": "Madison Square Garden, New York",
       "tv": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ],
@@ -2609,7 +2660,9 @@
       "homeLabel": "Memphis Grizzlies",
       "awayLabel": "Toronto Raptors",
       "venue": "FedExForum, Memphis",
-      "tv": [],
+      "tv": [
+        "NBA League Pass"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -2634,6 +2687,7 @@
       "awayLabel": "Minnesota Timberwolves",
       "venue": "Fiserv Forum, Milwaukee",
       "tv": [
+        "NBA League Pass",
         "MyMi",
         "Bucks App",
         "DAZN MIN"
@@ -2662,6 +2716,7 @@
       "awayLabel": "Oklahoma City Thunder",
       "venue": "Smoothie King Center, New Orleans",
       "tv": [
+        "NBA League Pass",
         "KSBI",
         "GCSEN",
         "Pelicans.com",
@@ -2691,6 +2746,7 @@
       "awayLabel": "Indiana Pacers",
       "venue": "Mortgage Matchup Center, Phoenix",
       "tv": [
+        "NBA League Pass",
         "Suns Live",
         "DAZN IND",
         "Arizona's Family CBS5",
@@ -2752,6 +2808,7 @@
       "awayLabel": "Dallas Mavericks",
       "venue": "Golden 1 Center, Sacramento",
       "tv": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ],
@@ -2779,6 +2836,7 @@
       "awayLabel": "Golden State Warriors",
       "venue": "Intuit Dome, Inglewood",
       "tv": [
+        "NBA League Pass",
         "ClipperVision"
       ],
       "status": "scheduled",
