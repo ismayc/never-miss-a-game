@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:32:46.798Z",
+  "generatedAt": "2026-12-19T13:10:25.119Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-19",
@@ -308,10 +308,10 @@
       "counts": {
         "total": 380,
         "final": 150,
-        "scheduled": 230,
+        "scheduled": 229,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -320,9 +320,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-19T12:30:00.000Z",
+      "nextGameUtc": "2026-12-19T15:00:00.000Z",
       "nextGameLocalDay": "2026-12-19",
-      "nextGameLabel": "Newcastle United at Brentford",
+      "nextGameLabel": "Coventry City at AFC Bournemouth",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -684,7 +684,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BRE",
