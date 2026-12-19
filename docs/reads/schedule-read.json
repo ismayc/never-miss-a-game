@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:10:23.562Z",
+  "generatedAt": "2026-12-19T04:00:19.870Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-18",
@@ -234,11 +234,11 @@
         "401910166",
         "401910176"
       ],
-      "nextGameUtc": "2026-12-19T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-18",
-      "nextGameLocal": "Friday, Dec 18 at 6:00 PM",
-      "nextGameLabel": "Chicago Bulls at San Antonio Spurs",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-21T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-20",
+      "nextGameLocal": "Sunday, Dec 20 at 5:00 PM",
+      "nextGameLabel": "San Antonio Spurs at New Orleans Pelicans",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 399,
-        "scheduled": 829,
+        "scheduled": 820,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 12,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,10 +401,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-19T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-18",
-      "nextGameLabel": "Utah Jazz at Boston Celtics",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-19T23:00:00.000Z",
+      "nextGameLocalDay": "2026-12-19",
+      "nextGameLabel": "Portland Trail Blazers at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -763,7 +763,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
@@ -790,7 +790,7 @@
         "NBA League Pass",
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -816,7 +816,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -843,7 +843,7 @@
         "NBA League Pass",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -870,7 +870,7 @@
         "NBA League Pass",
         "DAZN MEM"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
@@ -900,7 +900,7 @@
         "Bucks App",
         "Arizona's Family 3TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
@@ -928,7 +928,7 @@
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -956,7 +956,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -983,7 +983,7 @@
         "NBA League Pass",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SA",
