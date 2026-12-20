@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:10:22.934Z",
+  "generatedAt": "2026-12-20T21:08:33.778Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-20",
@@ -98,11 +98,11 @@
       "inWindowGameIds": [
         "401873135"
       ],
-      "nextGameUtc": "2026-12-20T21:05:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLocal": "Sunday, Dec 20 at 2:05 PM",
-      "nextGameLabel": "New York Jets at Arizona Cardinals",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-27T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-27",
+      "nextGameLocal": "Sunday, Dec 27 at 11:00 AM",
+      "nextGameLabel": "Arizona Cardinals at New Orleans Saints",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -305,11 +305,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 155,
+        "final": 159,
         "scheduled": 221,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 0,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 2
@@ -348,10 +348,10 @@
       "counts": {
         "total": 272,
         "final": 211,
-        "scheduled": 53,
+        "scheduled": 52,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 8,
+        "pastUnresolved": 9,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 3
@@ -360,9 +360,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-20T21:05:00.000Z",
+      "nextGameUtc": "2026-12-20T21:25:00.000Z",
       "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "New York Jets at Arizona Cardinals",
+      "nextGameLabel": "Dallas Cowboys at Los Angeles Rams",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1231,
         "final": 415,
-        "scheduled": 816,
+        "scheduled": 813,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 51,
         "inWindowReal": 51,
         "inWindowFollowed": 7
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-20T20:00:00.000Z",
+      "nextGameUtc": "2026-12-20T23:00:00.000Z",
       "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Washington Wizards at Brooklyn Nets",
+      "nextGameLabel": "Utah Jazz at Cleveland Cavaliers",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -681,11 +681,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SUN",
-        "awayAbbr": "CRY"
+        "awayAbbr": "CRY",
+        "score": [
+          2,
+          2
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -708,11 +712,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BHA",
-        "awayAbbr": "IPS"
+        "awayAbbr": "IPS",
+        "score": [
+          4,
+          0
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -734,11 +742,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NFO",
-        "awayAbbr": "EVE"
+        "awayAbbr": "EVE",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -761,11 +773,15 @@
         "NBC",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
-        "awayAbbr": "MAN"
+        "awayAbbr": "MAN",
+        "score": [
+          3,
+          2
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -1005,7 +1021,7 @@
         "DAZN (YES)",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -1031,7 +1047,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -1060,7 +1076,7 @@
         "DAZN MEM",
         "Arizona's Family 3TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
@@ -1086,7 +1102,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARI",
