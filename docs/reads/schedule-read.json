@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:41:42.301Z",
+  "generatedAt": "2026-12-20T16:53:10.420Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-20",
@@ -306,10 +306,10 @@
       "counts": {
         "total": 380,
         "final": 155,
-        "scheduled": 225,
+        "scheduled": 221,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 4,
         "inWindow": 12,
         "inWindowReal": 12,
         "inWindowFollowed": 2
@@ -318,10 +318,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-20T14:00:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Crystal Palace at Sunderland",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-21T20:00:00.000Z",
+      "nextGameLocalDay": "2026-12-21",
+      "nextGameLabel": "Aston Villa at Chelsea",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -347,11 +347,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 209,
+        "final": 211,
         "scheduled": 61,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 0,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 3
@@ -389,11 +389,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 411,
+        "final": 415,
         "scheduled": 816,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 0,
         "inWindow": 51,
         "inWindowReal": 51,
         "inWindowFollowed": 7
@@ -681,7 +681,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SUN",
@@ -708,7 +708,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BHA",
@@ -734,7 +734,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NFO",
@@ -761,7 +761,7 @@
         "NBC",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARS",
