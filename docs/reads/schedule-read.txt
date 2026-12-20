@@ -1,17 +1,17 @@
 
 GAME-DAY CONCIERGE — schedule read
-Window Saturday, Dec 19 through Friday, Dec 25 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-20T03:49:29.547Z
+Window Sunday, Dec 20 through Saturday, Dec 26 (7 days) · times in America/Phoenix
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-20T11:41:41.834Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
-  🏀 WNBA                   Offseason      0 in window      next game in 139d (2027-05-07 local)
-  ⚽ Premier League         In season      10 in window     next game in 1d (2026-12-20 local)
+  🏀 WNBA                   Offseason      0 in window      next game in 138d (2027-05-07 local)
+  ⚽ Premier League         In season      12 in window     next game today
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      19 in window     next game in 1d (2026-12-20 local)
+  🏈 NFL                    In season      19 in window     next game today
       ⚠ 2 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      47 in window     next game in 1d (2026-12-20 local)
+  🏀 NBA                    In season      51 in window     next game today
       ⚠ 4 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
@@ -29,32 +29,19 @@ SOURCES
       · Copa América 2024, complete. Uniform -04:00 offset.
 
 FOLLOWED TEAMS
-  Minnesota Lynx           WNBA               0 in window    next in 140d, Saturday, May 8 at 5:00 PM local — Minnesota Lynx at Las Vegas Aces
-  New York Liberty         WNBA               0 in window    next in 139d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
-  Portland Fire            WNBA               0 in window    next in 139d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
-  Arizona Cardinals        NFL                1 in window    next in 1d, Sunday, Dec 20 at 2:05 PM local — New York Jets at Arizona Cardinals
-  Seattle Seahawks         NFL                2 in window    next in 6d, Friday, Dec 25 at 6:15 PM local — Los Angeles Rams at Seattle Seahawks
-  San Francisco 49ers      NFL                0 in window    next in 8d, Sunday, Dec 27 at 2:25 PM local — San Francisco 49ers at Kansas City Chiefs
-  Los Angeles Rams         NFL                2 in window    next in 1d, Sunday, Dec 20 at 2:25 PM local — Dallas Cowboys at Los Angeles Rams
-  Manchester City          Premier League     1 in window    next in 7d, Saturday, Dec 26 at 1:00 PM local — Manchester City at Newcastle United
-  Liverpool                Premier League     1 in window    next in 7d, Saturday, Dec 26 at 10:30 AM local — Liverpool at Hull City
-  Denver Nuggets           NBA                4 in window    next in 2d, Monday, Dec 21 at 8:30 PM local — Denver Nuggets at LA Clippers
-  San Antonio Spurs        NBA                4 in window    next in 1d, Sunday, Dec 20 at 5:00 PM local — San Antonio Spurs at New Orleans Pelicans
+  Minnesota Lynx           WNBA               0 in window    next in 139d, Saturday, May 8 at 5:00 PM local — Minnesota Lynx at Las Vegas Aces
+  New York Liberty         WNBA               0 in window    next in 138d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
+  Portland Fire            WNBA               0 in window    next in 138d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
+  Arizona Cardinals        NFL                1 in window    plays today
+  Seattle Seahawks         NFL                1 in window    next in 5d, Friday, Dec 25 at 6:15 PM local — Los Angeles Rams at Seattle Seahawks
+  San Francisco 49ers      NFL                0 in window    next in 7d, Sunday, Dec 27 at 2:25 PM local — San Francisco 49ers at Kansas City Chiefs
+  Los Angeles Rams         NFL                2 in window    plays today
+  Manchester City          Premier League     1 in window    next in 6d, Saturday, Dec 26 at 1:00 PM local — Manchester City at Newcastle United
+  Liverpool                Premier League     1 in window    next in 6d, Saturday, Dec 26 at 10:30 AM local — Liverpool at Hull City
+  Denver Nuggets           NBA                3 in window    next in 1d, Monday, Dec 21 at 8:30 PM local — Denver Nuggets at LA Clippers
+  San Antonio Spurs        NBA                4 in window    plays today
 
-IN WINDOW: 76 real games, 14 involving a followed team
-
-  Saturday, Dec 19
-    5:30 AM  ⚽ Newcastle United at Brentford                  · USA Net/Universo
-    8:00 AM  ⚽ Coventry City at AFC Bournemouth               · Peacock
-  ★ 8:00 AM  ⚽ Hull City at Manchester City                   · Peacock
-    8:00 AM  ⚽ Fulham at Leeds United                         · USA Net/Universo
-  ★ 10:30 AM ⚽ Tottenham Hotspur at Liverpool                 · NBC/Tele
-  ★ 3:00 PM  🏈 Seattle Seahawks at Philadelphia Eagles        · Fox · Week 15
-    4:00 PM  🏀 Portland Trail Blazers at Charlotte Hornets    · NBA League Pass/KUNP 16
-    5:00 PM  🏀 Orlando Magic at Atlanta Hawks                 · NBA League Pass
-    6:00 PM  🏀 Chicago Bulls at Dallas Mavericks              · NBA League Pass/KFAA-TV
-    6:20 PM  🏈 Chicago Bears at Buffalo Bills                 · CBS · Week 15
-  ★ 7:00 PM  🏀 Los Angeles Lakers at Denver Nuggets           · NBA TV/Spectrum Sports Net
+IN WINDOW: 82 real games, 12 involving a followed team
 
   Sunday, Dec 20
     7:00 AM  ⚽ Crystal Palace at Sunderland                   · Peacock
@@ -132,4 +119,23 @@ IN WINDOW: 76 real games, 14 involving a followed team
     6:00 PM  🏀 Oklahoma City Thunder at Minnesota Timberwolves · ABC/ESPN
   ★ 6:15 PM  🏈 Los Angeles Rams at Seattle Seahawks           · Fox · Week 16
   ★ 8:30 PM  🏀 Denver Nuggets at Golden State Warriors        · ABC/ESPN
+
+  Saturday, Dec 26
+    5:30 AM  ⚽ Leeds United at Aston Villa                   
+    8:00 AM  ⚽ AFC Bournemouth at Tottenham Hotspur          
+    8:00 AM  ⚽ Brighton & Hove Albion at Fulham              
+    8:00 AM  ⚽ Brentford at Ipswich Town                     
+    8:00 AM  ⚽ Sunderland at Everton                         
+  ★ 10:30 AM ⚽ Liverpool at Hull City                        
+    11:00 AM 🏀 Portland Trail Blazers at Washington Wizards   · NBA League Pass/KUNP 16
+  ★ 1:00 PM  ⚽ Manchester City at Newcastle United           
+    1:30 PM  🏀 Charlotte Hornets at Atlanta Hawks             · NBA League Pass
+    2:30 PM  🏈 Cincinnati Bengals at Indianapolis Colts       · NFL Net · Week 16
+    3:00 PM  🏀 Indiana Pacers at Utah Jazz                    · NBA League Pass/KJZZ-TV
+    4:00 PM  🏀 New Orleans Pelicans at Brooklyn Nets          · NBA League Pass/DAZN (YES)
+    5:00 PM  🏀 Toronto Raptors at Orlando Magic               · NBA League Pass
+    6:00 PM  🏀 Detroit Pistons at Chicago Bulls               · NBA League Pass
+    6:00 PM  🏀 Phoenix Suns at Dallas Mavericks               · NBA TV/KFAA-TV
+    6:00 PM  🏈 Washington Commanders at Minnesota Vikings     · NFL Net · Week 16
+    8:30 PM  🏀 Memphis Grizzlies at LA Clippers               · NBA League Pass/ClipperVision
 
