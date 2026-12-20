@@ -1,17 +1,18 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Saturday, Dec 19 through Friday, Dec 25 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-19T20:54:41.292Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-20T00:10:24.477Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 139d (2027-05-07 local)
   ⚽ Premier League         In season      10 in window     next game in 1d (2026-12-20 local)
-      ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      19 in window     next game today
+      ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
   🏀 NBA                    In season      47 in window     next game today
+      ⚠ 2 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -32,7 +33,7 @@ FOLLOWED TEAMS
   New York Liberty         WNBA               0 in window    next in 139d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
   Portland Fire            WNBA               0 in window    next in 139d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
   Arizona Cardinals        NFL                1 in window    next in 1d, Sunday, Dec 20 at 2:05 PM local — New York Jets at Arizona Cardinals
-  Seattle Seahawks         NFL                2 in window    plays today
+  Seattle Seahawks         NFL                2 in window    next in 6d, Friday, Dec 25 at 6:15 PM local — Los Angeles Rams at Seattle Seahawks
   San Francisco 49ers      NFL                0 in window    next in 8d, Sunday, Dec 27 at 2:25 PM local — San Francisco 49ers at Kansas City Chiefs
   Los Angeles Rams         NFL                2 in window    next in 1d, Sunday, Dec 20 at 2:25 PM local — Dallas Cowboys at Los Angeles Rams
   Manchester City          Premier League     1 in window    next in 7d, Saturday, Dec 26 at 1:00 PM local — Manchester City at Newcastle United

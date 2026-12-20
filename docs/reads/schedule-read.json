@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:54:41.668Z",
+  "generatedAt": "2026-12-20T00:10:25.129Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-19",
@@ -118,11 +118,11 @@
         "401873125",
         "401873143"
       ],
-      "nextGameUtc": "2026-12-19T22:00:00.000Z",
-      "nextGameLocalDay": "2026-12-19",
-      "nextGameLocal": "Saturday, Dec 19 at 3:00 PM",
-      "nextGameLabel": "Seattle Seahawks at Philadelphia Eagles",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-26T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-25",
+      "nextGameLocal": "Friday, Dec 25 at 6:15 PM",
+      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
+      "daysUntilNextGame": 6,
       "note": null
     },
     {
@@ -307,11 +307,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 154,
+        "final": 155,
         "scheduled": 225,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 10,
         "inWindowReal": 10,
         "inWindowFollowed": 2
@@ -350,10 +350,10 @@
       "counts": {
         "total": 272,
         "final": 209,
-        "scheduled": 63,
+        "scheduled": 62,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 4
@@ -362,9 +362,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-19T22:00:00.000Z",
+      "nextGameUtc": "2026-12-20T01:20:00.000Z",
       "nextGameLocalDay": "2026-12-19",
-      "nextGameLabel": "Seattle Seahawks at Philadelphia Eagles",
+      "nextGameLabel": "Chicago Bears at Buffalo Bills",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -392,10 +392,10 @@
       "counts": {
         "total": 1231,
         "final": 411,
-        "scheduled": 820,
+        "scheduled": 818,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 47,
         "inWindowReal": 47,
         "inWindowFollowed": 8
@@ -404,9 +404,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-19T23:00:00.000Z",
+      "nextGameUtc": "2026-12-20T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-19",
-      "nextGameLabel": "Portland Trail Blazers at Charlotte Hornets",
+      "nextGameLabel": "Chicago Bulls at Dallas Mavericks",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -808,11 +808,15 @@
         "NBC",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LIV",
-        "awayAbbr": "TOT"
+        "awayAbbr": "TOT",
+        "score": [
+          2,
+          1
+        ]
       },
       "localDay": "2026-12-19",
       "localWeekday": "Saturday, Dec 19",
@@ -836,7 +840,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
@@ -867,7 +871,7 @@
         "KUNP 16",
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -893,7 +897,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
