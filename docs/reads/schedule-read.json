@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:10:28.839Z",
+  "generatedAt": "2026-12-21T04:11:04.392Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-20",
@@ -347,11 +347,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 219,
-        "scheduled": 50,
+        "final": 222,
+        "scheduled": 49,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 1,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 3
@@ -360,10 +360,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-21T01:20:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Detroit Lions at Minnesota Vikings",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-22T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-21",
+      "nextGameLabel": "New England Patriots at Kansas City Chiefs",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1231,
         "final": 415,
-        "scheduled": 809,
+        "scheduled": 806,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 7,
+        "pastUnresolved": 10,
         "inWindow": 51,
         "inWindowReal": 51,
         "inWindowFollowed": 7
@@ -402,10 +402,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-21T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Detroit Pistons at Boston Celtics",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-22T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-21",
+      "nextGameLabel": "Philadelphia 76ers at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -1134,12 +1134,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ARI",
         "awayAbbr": "NYJ",
-        "week": 15
+        "week": 15,
+        "score": [
+          14,
+          35
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -1163,12 +1167,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAR",
         "awayAbbr": "DAL",
-        "week": 15
+        "week": 15,
+        "score": [
+          30,
+          23
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -1192,12 +1200,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LV",
         "awayAbbr": "DEN",
-        "week": 15
+        "week": 15,
+        "score": [
+          30,
+          31
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -1333,7 +1345,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
@@ -1361,7 +1373,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
@@ -1387,7 +1399,7 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -1416,7 +1428,7 @@
         "ClipperVision",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",
