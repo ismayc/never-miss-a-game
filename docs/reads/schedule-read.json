@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:08:33.778Z",
+  "generatedAt": "2026-12-21T00:10:28.839Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-20",
@@ -154,11 +154,11 @@
         "401873136",
         "401873143"
       ],
-      "nextGameUtc": "2026-12-20T21:25:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLocal": "Sunday, Dec 20 at 2:25 PM",
-      "nextGameLabel": "Dallas Cowboys at Los Angeles Rams",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-26T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-25",
+      "nextGameLocal": "Friday, Dec 25 at 6:15 PM",
+      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
+      "daysUntilNextGame": 5,
       "note": null
     },
     {
@@ -235,11 +235,11 @@
         "401910176",
         "401909097"
       ],
-      "nextGameUtc": "2026-12-21T00:00:00.000Z",
-      "nextGameLocalDay": "2026-12-20",
-      "nextGameLocal": "Sunday, Dec 20 at 5:00 PM",
-      "nextGameLabel": "San Antonio Spurs at New Orleans Pelicans",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-22T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-21",
+      "nextGameLocal": "Monday, Dec 21 at 6:00 PM",
+      "nextGameLabel": "Milwaukee Bucks at San Antonio Spurs",
+      "daysUntilNextGame": 1,
       "note": null
     }
   ],
@@ -347,11 +347,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 211,
-        "scheduled": 52,
+        "final": 219,
+        "scheduled": 50,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 9,
+        "pastUnresolved": 3,
         "inWindow": 19,
         "inWindowReal": 19,
         "inWindowFollowed": 3
@@ -360,9 +360,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-20T21:25:00.000Z",
+      "nextGameUtc": "2026-12-21T01:20:00.000Z",
       "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Dallas Cowboys at Los Angeles Rams",
+      "nextGameLabel": "Detroit Lions at Minnesota Vikings",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -390,10 +390,10 @@
       "counts": {
         "total": 1231,
         "final": 415,
-        "scheduled": 813,
+        "scheduled": 809,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 7,
         "inWindow": 51,
         "inWindowReal": 51,
         "inWindowFollowed": 7
@@ -402,9 +402,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-20T23:00:00.000Z",
+      "nextGameUtc": "2026-12-21T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-20",
-      "nextGameLabel": "Utah Jazz at Cleveland Cavaliers",
+      "nextGameLabel": "Detroit Pistons at Boston Celtics",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -803,12 +803,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
         "awayAbbr": "ATL",
-        "week": 15
+        "week": 15,
+        "score": [
+          21,
+          22
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -830,12 +834,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PIT",
         "awayAbbr": "BAL",
-        "week": 15
+        "week": 15,
+        "score": [
+          13,
+          13
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -857,12 +865,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CAR",
         "awayAbbr": "CIN",
-        "week": 15
+        "week": 15,
+        "score": [
+          45,
+          20
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -884,12 +896,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYG",
         "awayAbbr": "CLE",
-        "week": 15
+        "week": 15,
+        "score": [
+          21,
+          13
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -911,12 +927,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TEN",
         "awayAbbr": "IND",
-        "week": 15
+        "week": 15,
+        "score": [
+          20,
+          14
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -938,12 +958,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
         "awayAbbr": "JAX",
-        "week": 15
+        "week": 15,
+        "score": [
+          10,
+          16
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -965,12 +989,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GB",
         "awayAbbr": "MIA",
-        "week": 15
+        "week": 15,
+        "score": [
+          28,
+          7
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -992,12 +1020,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TB",
         "awayAbbr": "NO",
-        "week": 15
+        "week": 15,
+        "score": [
+          20,
+          32
+        ]
       },
       "localDay": "2026-12-20",
       "localWeekday": "Sunday, Dec 20",
@@ -1131,7 +1163,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAR",
@@ -1160,7 +1192,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LV",
@@ -1190,7 +1222,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -1216,7 +1248,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -1244,7 +1276,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -1273,7 +1305,7 @@
         "Pelicans.com",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
