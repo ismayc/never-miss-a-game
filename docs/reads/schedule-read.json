@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:10:28.564Z",
+  "generatedAt": "2026-12-21T21:24:22.269Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-21",
@@ -308,10 +308,10 @@
       "counts": {
         "total": 380,
         "final": 159,
-        "scheduled": 221,
+        "scheduled": 220,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 11,
         "inWindowReal": 11,
         "inWindowFollowed": 2
@@ -320,10 +320,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-21T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-21",
-      "nextGameLabel": "Aston Villa at Chelsea",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-26T12:30:00.000Z",
+      "nextGameLocalDay": "2026-12-26",
+      "nextGameLabel": "Leeds United at Aston Villa",
+      "daysUntilNextGame": 5,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -391,11 +391,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 415,
+        "final": 425,
         "scheduled": 806,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 10,
+        "pastUnresolved": 0,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -684,7 +684,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHE",
