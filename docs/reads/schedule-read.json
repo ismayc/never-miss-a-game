@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:05:39.664Z",
+  "generatedAt": "2026-12-22T06:10:24.511Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-21",
@@ -215,11 +215,11 @@
         "401909101",
         "401910203"
       ],
-      "nextGameUtc": "2026-12-22T03:30:00.000Z",
-      "nextGameLocalDay": "2026-12-21",
-      "nextGameLocal": "Monday, Dec 21 at 8:30 PM",
-      "nextGameLabel": "Denver Nuggets at LA Clippers",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-24T03:00:00.000Z",
+      "nextGameLocalDay": "2026-12-23",
+      "nextGameLocal": "Wednesday, Dec 23 at 8:00 PM",
+      "nextGameLabel": "Denver Nuggets at Los Angeles Lakers",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -237,11 +237,11 @@
         "401909097",
         "401910202"
       ],
-      "nextGameUtc": "2026-12-22T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-21",
-      "nextGameLocal": "Monday, Dec 21 at 6:00 PM",
-      "nextGameLabel": "Milwaukee Bucks at San Antonio Spurs",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-24T00:30:00.000Z",
+      "nextGameLocalDay": "2026-12-23",
+      "nextGameLocal": "Wednesday, Dec 23 at 5:30 PM",
+      "nextGameLabel": "San Antonio Spurs at Brooklyn Nets",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -307,11 +307,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 159,
+        "final": 160,
         "scheduled": 220,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 11,
         "inWindowReal": 11,
         "inWindowFollowed": 2
@@ -350,10 +350,10 @@
       "counts": {
         "total": 272,
         "final": 223,
-        "scheduled": 49,
+        "scheduled": 48,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -362,10 +362,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-22T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-21",
-      "nextGameLabel": "New England Patriots at Kansas City Chiefs",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-25T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-24",
+      "nextGameLabel": "Houston Texans at Philadelphia Eagles",
+      "daysUntilNextGame": 3,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -392,10 +392,10 @@
       "counts": {
         "total": 1231,
         "final": 425,
-        "scheduled": 803,
+        "scheduled": 796,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 10,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -404,10 +404,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-22T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-21",
-      "nextGameLabel": "Portland Trail Blazers at Brooklyn Nets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-23T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-22",
+      "nextGameLabel": "Toronto Raptors at Washington Wizards",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -684,11 +684,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHE",
-        "awayAbbr": "AVL"
+        "awayAbbr": "AVL",
+        "score": [
+          0,
+          2
+        ]
       },
       "localDay": "2026-12-21",
       "localWeekday": "Monday, Dec 21",
@@ -791,7 +795,7 @@
         "BlazerVision",
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -817,7 +821,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -847,7 +851,7 @@
         "KPHE",
         "KPHO"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -876,7 +880,7 @@
         "Pelicans.com",
         "DAZN MEM"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -905,7 +909,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SA",
@@ -934,7 +938,7 @@
         "ESPN",
         "ABC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "KC",
@@ -964,7 +968,7 @@
         "Spectrum Sports Net +",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAL",
@@ -991,7 +995,7 @@
         "NBA League Pass",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",

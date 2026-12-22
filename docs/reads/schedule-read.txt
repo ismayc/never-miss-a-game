@@ -1,18 +1,18 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Monday, Dec 21 through Sunday, Dec 27 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-22T00:05:39.376Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-22T06:10:23.916Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 137d (2027-05-07 local)
   ⚽ Premier League         In season      11 in window     next game in 5d (2026-12-26 local)
-      ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      16 in window     next game today
+  🏈 NFL                    In season      16 in window     next game in 3d (2026-12-24 local)
+      ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      53 in window     next game today
-      ⚠ 3 past matches with no committed result
+  🏀 NBA                    In season      53 in window     next game in 1d (2026-12-22 local)
+      ⚠ 10 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -38,8 +38,8 @@ FOLLOWED TEAMS
   Los Angeles Rams         NFL                1 in window    next in 4d, Friday, Dec 25 at 6:15 PM local — Los Angeles Rams at Seattle Seahawks
   Manchester City          Premier League     1 in window    next in 5d, Saturday, Dec 26 at 1:00 PM local — Manchester City at Newcastle United
   Liverpool                Premier League     1 in window    next in 5d, Saturday, Dec 26 at 10:30 AM local — Liverpool at Hull City
-  Denver Nuggets           NBA                4 in window    plays today
-  San Antonio Spurs        NBA                4 in window    plays today
+  Denver Nuggets           NBA                4 in window    next in 2d, Wednesday, Dec 23 at 8:00 PM local — Denver Nuggets at Los Angeles Lakers
+  San Antonio Spurs        NBA                4 in window    next in 2d, Wednesday, Dec 23 at 5:30 PM local — San Antonio Spurs at Brooklyn Nets
 
 IN WINDOW: 80 real games, 13 involving a followed team
 
