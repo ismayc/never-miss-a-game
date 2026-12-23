@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:10:23.554Z",
+  "generatedAt": "2026-12-23T00:10:31.973Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-22",
@@ -391,10 +391,10 @@
       "counts": {
         "total": 1231,
         "final": 435,
-        "scheduled": 796,
+        "scheduled": 795,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 47,
         "inWindowReal": 47,
         "inWindowFollowed": 7
@@ -403,9 +403,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-23T00:00:00.000Z",
+      "nextGameUtc": "2026-12-23T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-22",
-      "nextGameLabel": "Toronto Raptors at Washington Wizards",
+      "nextGameLabel": "Detroit Pistons at Oklahoma City Thunder",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -683,7 +683,7 @@
         "NBA League Pass",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
