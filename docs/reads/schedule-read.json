@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:10:33.038Z",
+  "generatedAt": "2026-12-24T00:10:25.448Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-23",
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1231,
         "final": 438,
-        "scheduled": 793,
+        "scheduled": 790,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -405,9 +405,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-24T00:00:00.000Z",
+      "nextGameUtc": "2026-12-24T00:30:00.000Z",
       "nextGameLocalDay": "2026-12-23",
-      "nextGameLabel": "Detroit Pistons at Atlanta Hawks",
+      "nextGameLabel": "Portland Trail Blazers at Boston Celtics",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -684,7 +684,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -710,7 +710,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
@@ -737,7 +737,7 @@
         "NBA League Pass",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
