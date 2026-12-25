@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:10:22.820Z",
+  "generatedAt": "2026-12-25T04:49:20.329Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-24",
@@ -350,10 +350,10 @@
       "counts": {
         "total": 272,
         "final": 224,
-        "scheduled": 48,
+        "scheduled": 47,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -362,10 +362,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-25T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-24",
-      "nextGameLabel": "Houston Texans at Philadelphia Eagles",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-25T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-25",
+      "nextGameLabel": "Green Bay Packers at Chicago Bears",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -683,7 +683,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHI",
