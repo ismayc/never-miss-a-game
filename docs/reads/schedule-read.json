@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:10:31.610Z",
+  "generatedAt": "2026-12-25T22:30:22.420Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-25",
@@ -352,10 +352,10 @@
       "counts": {
         "total": 272,
         "final": 225,
-        "scheduled": 46,
+        "scheduled": 45,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 2,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -364,9 +364,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-25T21:30:00.000Z",
+      "nextGameUtc": "2026-12-26T01:15:00.000Z",
       "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "Buffalo Bills at Denver Broncos",
+      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -394,10 +394,10 @@
       "counts": {
         "total": 1231,
         "final": 453,
-        "scheduled": 777,
+        "scheduled": 775,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 3,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,9 +406,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-25T19:30:00.000Z",
+      "nextGameUtc": "2026-12-26T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "Miami Heat at Boston Celtics",
+      "nextGameLabel": "Oklahoma City Thunder at Minnesota Timberwolves",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -742,7 +742,7 @@
         "ABC",
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
@@ -768,7 +768,7 @@
       "tv": [
         "Netflix"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DEN",
@@ -796,7 +796,7 @@
         "ABC",
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAL",
