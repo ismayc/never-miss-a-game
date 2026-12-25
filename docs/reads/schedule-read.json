@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:10:20.497Z",
+  "generatedAt": "2026-12-25T18:10:31.610Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-25",
@@ -239,11 +239,11 @@
         "401910215",
         "401910226"
       ],
-      "nextGameUtc": "2026-12-25T17:00:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLocal": "Friday, Dec 25 at 10:00 AM",
-      "nextGameLabel": "San Antonio Spurs at New York Knicks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-28T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-27",
+      "nextGameLocal": "Sunday, Dec 27 at 5:00 PM",
+      "nextGameLabel": "Atlanta Hawks at San Antonio Spurs",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -352,10 +352,10 @@
       "counts": {
         "total": 272,
         "final": 225,
-        "scheduled": 47,
+        "scheduled": 46,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -364,9 +364,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-25T18:00:00.000Z",
+      "nextGameUtc": "2026-12-25T21:30:00.000Z",
       "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "Green Bay Packers at Chicago Bears",
+      "nextGameLabel": "Buffalo Bills at Denver Broncos",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -394,10 +394,10 @@
       "counts": {
         "total": 1231,
         "final": 453,
-        "scheduled": 778,
+        "scheduled": 777,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,9 +406,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-25T17:00:00.000Z",
+      "nextGameUtc": "2026-12-25T19:30:00.000Z",
       "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "San Antonio Spurs at New York Knicks",
+      "nextGameLabel": "Miami Heat at Boston Celtics",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -686,7 +686,7 @@
         "ABC",
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NY",
@@ -714,7 +714,7 @@
       "tv": [
         "Netflix"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
