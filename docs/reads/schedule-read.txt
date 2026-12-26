@@ -1,13 +1,13 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Saturday, Dec 26 through Friday, Jan 1 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-26T12:30:53.595Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-26T17:54:04.590Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 132d (2027-05-07 local)
   ⚽ Premier League         In season      21 in window     next game today
-      ⚠ 1 past matches with no committed result
+      ⚠ 6 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      13 in window     next game today
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
@@ -36,7 +36,7 @@ FOLLOWED TEAMS
   San Francisco 49ers      NFL                1 in window    next in 1d, Sunday, Dec 27 at 2:25 PM local — San Francisco 49ers at Kansas City Chiefs
   Los Angeles Rams         NFL                0 in window    next in 8d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
   Manchester City          Premier League     2 in window    plays today
-  Liverpool                Premier League     2 in window    plays today
+  Liverpool                Premier League     2 in window    next in 4d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
   Denver Nuggets           NBA                3 in window    next in 1d, Sunday, Dec 27 at 6:00 PM local — Indiana Pacers at Denver Nuggets
   San Antonio Spurs        NBA                4 in window    next in 1d, Sunday, Dec 27 at 5:00 PM local — Atlanta Hawks at San Antonio Spurs
 

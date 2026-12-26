@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:30:54.028Z",
+  "generatedAt": "2026-12-26T17:54:05.288Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-26",
@@ -191,11 +191,11 @@
         "401878733",
         "401879194"
       ],
-      "nextGameUtc": "2026-12-26T17:30:00.000Z",
-      "nextGameLocalDay": "2026-12-26",
-      "nextGameLocal": "Saturday, Dec 26 at 10:30 AM",
-      "nextGameLabel": "Liverpool at Hull City",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-30T20:15:00.000Z",
+      "nextGameLocalDay": "2026-12-30",
+      "nextGameLocal": "Wednesday, Dec 30 at 1:15 PM",
+      "nextGameLabel": "Liverpool at Aston Villa",
+      "daysUntilNextGame": 4,
       "note": null
     },
     {
@@ -305,10 +305,10 @@
       "counts": {
         "total": 380,
         "final": 160,
-        "scheduled": 219,
+        "scheduled": 214,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 6,
         "inWindow": 21,
         "inWindowReal": 21,
         "inWindowFollowed": 4
@@ -317,9 +317,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T15:00:00.000Z",
+      "nextGameUtc": "2026-12-26T20:00:00.000Z",
       "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "AFC Bournemouth at Tottenham Hotspur",
+      "nextGameLabel": "Manchester City at Newcastle United",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -707,7 +707,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
@@ -733,7 +733,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
@@ -759,7 +759,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
@@ -786,7 +786,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
@@ -814,7 +814,7 @@
         "Universo",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HUL",
