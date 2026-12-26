@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:54:05.288Z",
+  "generatedAt": "2026-12-26T18:10:28.122Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-26",
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 458,
-        "scheduled": 773,
+        "scheduled": 772,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T18:00:00.000Z",
+      "nextGameUtc": "2026-12-26T20:30:00.000Z",
       "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "Portland Trail Blazers at Washington Wizards",
+      "nextGameLabel": "Charlotte Hornets at Atlanta Hawks",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -845,7 +845,7 @@
         "BlazerVision",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
