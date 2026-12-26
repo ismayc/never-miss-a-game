@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:10:21.150Z",
+  "generatedAt": "2026-12-26T04:46:01.677Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-25",
@@ -117,11 +117,11 @@
       "inWindowGameIds": [
         "401873143"
       ],
-      "nextGameUtc": "2026-12-26T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLocal": "Friday, Dec 25 at 6:15 PM",
-      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-03T18:00:00.000Z",
+      "nextGameLocalDay": "2027-01-03",
+      "nextGameLocal": "Sunday, Jan 3 at 11:00 AM",
+      "nextGameLabel": "Seattle Seahawks at Carolina Panthers",
+      "daysUntilNextGame": 9,
       "note": null
     },
     {
@@ -155,11 +155,11 @@
       "inWindowGameIds": [
         "401873143"
       ],
-      "nextGameUtc": "2026-12-26T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLocal": "Friday, Dec 25 at 6:15 PM",
-      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-03T18:00:00.000Z",
+      "nextGameLocalDay": "2027-01-03",
+      "nextGameLocal": "Sunday, Jan 3 at 11:00 AM",
+      "nextGameLabel": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "daysUntilNextGame": 9,
       "note": null
     },
     {
@@ -217,11 +217,11 @@
         "401910210",
         "401910230"
       ],
-      "nextGameUtc": "2026-12-26T03:30:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLocal": "Friday, Dec 25 at 8:30 PM",
-      "nextGameLabel": "Denver Nuggets at Golden State Warriors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-28T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-27",
+      "nextGameLocal": "Sunday, Dec 27 at 6:00 PM",
+      "nextGameLabel": "Indiana Pacers at Denver Nuggets",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -352,10 +352,10 @@
       "counts": {
         "total": 272,
         "final": 226,
-        "scheduled": 45,
+        "scheduled": 44,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 2,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -364,10 +364,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "Los Angeles Rams at Seattle Seahawks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-26T21:30:00.000Z",
+      "nextGameLocalDay": "2026-12-26",
+      "nextGameLabel": "Cincinnati Bengals at Indianapolis Colts",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -394,10 +394,10 @@
       "counts": {
         "total": 1231,
         "final": 455,
-        "scheduled": 775,
+        "scheduled": 773,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 3,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,10 +406,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-25",
-      "nextGameLabel": "Oklahoma City Thunder at Minnesota Timberwolves",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-26T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-26",
+      "nextGameLabel": "Portland Trail Blazers at Washington Wizards",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -835,7 +835,7 @@
         "ABC",
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -861,7 +861,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SEA",
@@ -892,7 +892,7 @@
         "ABC",
         "ESPN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",

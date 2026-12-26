@@ -1,18 +1,18 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Friday, Dec 25 through Thursday, Dec 31 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-26T00:10:20.691Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-26T04:46:01.331Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 133d (2027-05-07 local)
   ⚽ Premier League         In season      20 in window     next game in 1d (2026-12-26 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      16 in window     next game today
-      ⚠ 1 past matches with no committed result
+  🏈 NFL                    In season      16 in window     next game in 1d (2026-12-26 local)
+      ⚠ 2 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      53 in window     next game today
-      ⚠ 1 past matches with no committed result
+  🏀 NBA                    In season      53 in window     next game in 1d (2026-12-26 local)
+      ⚠ 3 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -33,12 +33,12 @@ FOLLOWED TEAMS
   New York Liberty         WNBA               0 in window    next in 133d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
   Portland Fire            WNBA               0 in window    next in 133d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
   Arizona Cardinals        NFL                1 in window    next in 2d, Sunday, Dec 27 at 11:00 AM local — Arizona Cardinals at New Orleans Saints
-  Seattle Seahawks         NFL                1 in window    plays today
+  Seattle Seahawks         NFL                1 in window    next in 9d, Sunday, Jan 3 at 11:00 AM local — Seattle Seahawks at Carolina Panthers
   San Francisco 49ers      NFL                1 in window    next in 2d, Sunday, Dec 27 at 2:25 PM local — San Francisco 49ers at Kansas City Chiefs
-  Los Angeles Rams         NFL                1 in window    plays today
+  Los Angeles Rams         NFL                1 in window    next in 9d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
   Manchester City          Premier League     2 in window    next in 1d, Saturday, Dec 26 at 1:00 PM local — Manchester City at Newcastle United
   Liverpool                Premier League     2 in window    next in 1d, Saturday, Dec 26 at 10:30 AM local — Liverpool at Hull City
-  Denver Nuggets           NBA                4 in window    plays today
+  Denver Nuggets           NBA                4 in window    next in 2d, Sunday, Dec 27 at 6:00 PM local — Indiana Pacers at Denver Nuggets
   San Antonio Spurs        NBA                4 in window    next in 2d, Sunday, Dec 27 at 5:00 PM local — Atlanta Hawks at San Antonio Spurs
 
 IN WINDOW: 89 real games, 15 involving a followed team
