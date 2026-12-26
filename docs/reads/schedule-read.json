@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:30:22.420Z",
+  "generatedAt": "2026-12-26T00:10:21.150Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-25",
@@ -351,11 +351,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 225,
+        "final": 226,
         "scheduled": 45,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 3
@@ -393,11 +393,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 453,
+        "final": 455,
         "scheduled": 775,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 1,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -686,11 +686,15 @@
         "ABC",
         "ESPN"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NY",
-        "awayAbbr": "SA"
+        "awayAbbr": "SA",
+        "score": [
+          91,
+          93
+        ]
       },
       "localDay": "2026-12-25",
       "localWeekday": "Friday, Dec 25",
@@ -714,12 +718,16 @@
       "tv": [
         "Netflix"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
         "awayAbbr": "GB",
-        "week": 16
+        "week": 16,
+        "score": [
+          21,
+          19
+        ]
       },
       "localDay": "2026-12-25",
       "localWeekday": "Friday, Dec 25",
@@ -742,11 +750,15 @@
         "ABC",
         "ESPN"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BOS",
-        "awayAbbr": "MIA"
+        "awayAbbr": "MIA",
+        "score": [
+          131,
+          85
+        ]
       },
       "localDay": "2026-12-25",
       "localWeekday": "Friday, Dec 25",
