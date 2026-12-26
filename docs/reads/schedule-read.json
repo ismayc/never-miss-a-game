@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:10:28.122Z",
+  "generatedAt": "2026-12-26T21:25:56.041Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-26",
@@ -171,11 +171,11 @@
         "401878732",
         "401879192"
       ],
-      "nextGameUtc": "2026-12-26T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-26",
-      "nextGameLocal": "Saturday, Dec 26 at 1:00 PM",
-      "nextGameLabel": "Manchester City at Newcastle United",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-29T20:15:00.000Z",
+      "nextGameLocalDay": "2026-12-29",
+      "nextGameLocal": "Tuesday, Dec 29 at 1:15 PM",
+      "nextGameLabel": "Manchester City at Everton",
+      "daysUntilNextGame": 3,
       "note": null
     },
     {
@@ -304,11 +304,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 160,
-        "scheduled": 214,
+        "final": 165,
+        "scheduled": 213,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 6,
+        "pastUnresolved": 2,
         "inWindow": 21,
         "inWindowReal": 21,
         "inWindowFollowed": 4
@@ -317,10 +317,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T20:00:00.000Z",
-      "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "Manchester City at Newcastle United",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-27T14:00:00.000Z",
+      "nextGameLocalDay": "2026-12-27",
+      "nextGameLabel": "Chelsea at Coventry City",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 458,
-        "scheduled": 772,
+        "scheduled": 771,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 2,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T20:30:00.000Z",
+      "nextGameUtc": "2026-12-26T22:00:00.000Z",
       "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "Charlotte Hornets at Atlanta Hawks",
+      "nextGameLabel": "Indiana Pacers at Utah Jazz",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -681,11 +681,15 @@
         "Universo",
         "USA Net"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "AVL",
-        "awayAbbr": "LEE"
+        "awayAbbr": "LEE",
+        "score": [
+          2,
+          0
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -707,11 +711,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
-        "awayAbbr": "BOU"
+        "awayAbbr": "BOU",
+        "score": [
+          1,
+          0
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -733,11 +741,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
-        "awayAbbr": "BHA"
+        "awayAbbr": "BHA",
+        "score": [
+          0,
+          4
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -759,11 +771,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
-        "awayAbbr": "BRE"
+        "awayAbbr": "BRE",
+        "score": [
+          0,
+          0
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -786,11 +802,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
-        "awayAbbr": "SUN"
+        "awayAbbr": "SUN",
+        "score": [
+          0,
+          2
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -873,7 +893,7 @@
         "Tele",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NEW",
@@ -901,7 +921,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
