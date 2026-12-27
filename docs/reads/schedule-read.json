@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:25:56.041Z",
+  "generatedAt": "2026-12-27T00:10:18.654Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-26",
@@ -304,11 +304,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 165,
+        "final": 166,
         "scheduled": 213,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 1,
         "inWindow": 21,
         "inWindowReal": 21,
         "inWindowFollowed": 4
@@ -347,10 +347,10 @@
       "counts": {
         "total": 272,
         "final": 228,
-        "scheduled": 44,
+        "scheduled": 43,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 13,
         "inWindowReal": 13,
         "inWindowFollowed": 2
@@ -359,9 +359,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T21:30:00.000Z",
+      "nextGameUtc": "2026-12-27T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "Cincinnati Bengals at Indianapolis Colts",
+      "nextGameLabel": "Washington Commanders at Minnesota Vikings",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -388,11 +388,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 458,
-        "scheduled": 771,
+        "final": 459,
+        "scheduled": 768,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 4,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-26T22:00:00.000Z",
+      "nextGameUtc": "2026-12-27T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-26",
-      "nextGameLabel": "Indiana Pacers at Utah Jazz",
+      "nextGameLabel": "Detroit Pistons at Chicago Bulls",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -834,11 +834,15 @@
         "Universo",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HUL",
-        "awayAbbr": "LIV"
+        "awayAbbr": "LIV",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -865,11 +869,15 @@
         "BlazerVision",
         "MNMT"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
-        "awayAbbr": "POR"
+        "awayAbbr": "POR",
+        "score": [
+          123,
+          113
+        ]
       },
       "localDay": "2026-12-26",
       "localWeekday": "Saturday, Dec 26",
@@ -947,7 +955,7 @@
       "tv": [
         "NFL Net"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
@@ -977,7 +985,7 @@
         "Jazz+",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
@@ -1006,7 +1014,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BKN",
@@ -1032,7 +1040,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
