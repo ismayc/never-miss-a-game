@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:10:25.640Z",
+  "generatedAt": "2026-12-27T18:10:21.909Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-27",
@@ -98,11 +98,11 @@
       "inWindowGameIds": [
         "401873148"
       ],
-      "nextGameUtc": "2026-12-27T18:00:00.000Z",
-      "nextGameLocalDay": "2026-12-27",
-      "nextGameLocal": "Sunday, Dec 27 at 11:00 AM",
-      "nextGameLabel": "Arizona Cardinals at New Orleans Saints",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-03T21:05:00.000Z",
+      "nextGameLocalDay": "2027-01-03",
+      "nextGameLocal": "Sunday, Jan 3 at 2:05 PM",
+      "nextGameLabel": "Las Vegas Raiders at Arizona Cardinals",
+      "daysUntilNextGame": 7,
       "note": null
     },
     {
@@ -305,10 +305,10 @@
       "counts": {
         "total": 380,
         "final": 167,
-        "scheduled": 213,
+        "scheduled": 211,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 2,
         "inWindow": 21,
         "inWindowReal": 21,
         "inWindowFollowed": 3
@@ -317,9 +317,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-27T14:00:00.000Z",
+      "nextGameUtc": "2026-12-27T19:00:00.000Z",
       "nextGameLocalDay": "2026-12-27",
-      "nextGameLabel": "Chelsea at Coventry City",
+      "nextGameLabel": "Arsenal at Crystal Palace",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -347,10 +347,10 @@
       "counts": {
         "total": 272,
         "final": 230,
-        "scheduled": 42,
+        "scheduled": 36,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 6,
         "inWindow": 13,
         "inWindowReal": 13,
         "inWindowFollowed": 2
@@ -359,9 +359,9 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-27T18:00:00.000Z",
+      "nextGameUtc": "2026-12-27T21:05:00.000Z",
       "nextGameLocalDay": "2026-12-27",
-      "nextGameLabel": "Carolina Panthers at Pittsburgh Steelers",
+      "nextGameLabel": "Tennessee Titans at Las Vegas Raiders",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
@@ -681,7 +681,7 @@
         "USA Net",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
@@ -708,7 +708,7 @@
         "USA Net",
         "Tele"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MAN",
@@ -734,7 +734,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PIT",
@@ -761,7 +761,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -788,7 +788,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -817,7 +817,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BAL",
@@ -844,7 +844,7 @@
       "tv": [
         "Fox"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -871,7 +871,7 @@
       "tv": [
         "CBS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYJ",
