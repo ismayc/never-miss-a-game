@@ -1,19 +1,18 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Sunday, Dec 27 through Saturday, Jan 2 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-27T21:54:45.483Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-28T00:10:31.665Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 131d (2027-05-07 local)
   ⚽ Premier League         In season      21 in window     next game in 2d (2026-12-29 local)
-      ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      13 in window     next game today
-      ⚠ 8 past matches with no committed result
+      ⚠ 2 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
   🏀 NBA                    In season      56 in window     next game today
-      ⚠ 1 past matches with no committed result
+      ⚠ 8 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -40,7 +39,7 @@ FOLLOWED TEAMS
   Manchester City          Premier League     1 in window    next in 2d, Tuesday, Dec 29 at 1:15 PM local — Manchester City at Everton
   Liverpool                Premier League     2 in window    next in 3d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
   Denver Nuggets           NBA                4 in window    plays today
-  San Antonio Spurs        NBA                4 in window    plays today
+  San Antonio Spurs        NBA                4 in window    next in 2d, Tuesday, Dec 29 at 6:00 PM local — San Antonio Spurs at Memphis Grizzlies
 
 IN WINDOW: 90 real games, 13 involving a followed team
 
@@ -93,12 +92,12 @@ IN WINDOW: 90 real games, 13 involving a followed team
 
   Wednesday, Dec 30
     12:30 PM ⚽ Brentford at Coventry City                     · Peacock
-    12:30 PM ⚽ Nottingham Forest at Newcastle United         
-    12:30 PM ⚽ Sunderland at Manchester United               
-    12:30 PM ⚽ Arsenal at Fulham                             
+    12:30 PM ⚽ Nottingham Forest at Newcastle United          · Peacock
+    12:30 PM ⚽ Sunderland at Manchester United                · Peacock
+    12:30 PM ⚽ Arsenal at Fulham                              · Peacock
     12:30 PM ⚽ AFC Bournemouth at Crystal Palace              · Peacock
-    1:15 PM  ⚽ Chelsea at Ipswich Town                       
-  ★ 1:15 PM  ⚽ Liverpool at Aston Villa                      
+    1:15 PM  ⚽ Chelsea at Ipswich Town                        · Peacock
+  ★ 1:15 PM  ⚽ Liverpool at Aston Villa                       · USA Net/Universo
     5:00 PM  🏀 New Orleans Pelicans at Detroit Pistons        · NBA League Pass/GCSEN
     5:30 PM  🏀 Washington Wizards at Toronto Raptors          · NBA TV/MNMT
     6:00 PM  🏀 Boston Celtics at Chicago Bulls                · NBA League Pass

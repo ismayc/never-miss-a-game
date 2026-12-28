@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:54:45.773Z",
+  "generatedAt": "2026-12-28T00:10:32.553Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-27",
@@ -234,11 +234,11 @@
         "401910226",
         "401910235"
       ],
-      "nextGameUtc": "2026-12-28T00:00:00.000Z",
-      "nextGameLocalDay": "2026-12-27",
-      "nextGameLocal": "Sunday, Dec 27 at 5:00 PM",
-      "nextGameLabel": "Atlanta Hawks at San Antonio Spurs",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-30T01:00:00.000Z",
+      "nextGameLocalDay": "2026-12-29",
+      "nextGameLocal": "Tuesday, Dec 29 at 6:00 PM",
+      "nextGameLabel": "San Antonio Spurs at Memphis Grizzlies",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -304,11 +304,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 169,
+        "final": 170,
         "scheduled": 210,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 21,
         "inWindowReal": 21,
         "inWindowFollowed": 3
@@ -346,11 +346,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 230,
+        "final": 236,
         "scheduled": 34,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 8,
+        "pastUnresolved": 2,
         "inWindow": 13,
         "inWindowReal": 13,
         "inWindowFollowed": 2
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 466,
-        "scheduled": 764,
+        "scheduled": 757,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 8,
         "inWindow": 56,
         "inWindowReal": 56,
         "inWindowFollowed": 8
@@ -401,9 +401,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-27T23:00:00.000Z",
+      "nextGameUtc": "2026-12-28T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-27",
-      "nextGameLabel": "Washington Wizards at Cleveland Cavaliers",
+      "nextGameLabel": "Indiana Pacers at Denver Nuggets",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -742,12 +742,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PIT",
         "awayAbbr": "CAR",
-        "week": 16
+        "week": 16,
+        "score": [
+          6,
+          16
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -769,12 +773,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
         "awayAbbr": "TB",
-        "week": 16
+        "week": 16,
+        "score": [
+          9,
+          26
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -796,12 +804,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
         "awayAbbr": "ARI",
-        "week": 16
+        "week": 16,
+        "score": [
+          41,
+          16
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -825,12 +837,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "BAL",
         "awayAbbr": "CLE",
-        "week": 16
+        "week": 16,
+        "score": [
+          23,
+          20
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -852,12 +868,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
         "awayAbbr": "LAC",
-        "week": 16
+        "week": 16,
+        "score": [
+          20,
+          22
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -879,12 +899,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NYJ",
         "awayAbbr": "NE",
-        "week": 16
+        "week": 16,
+        "score": [
+          34,
+          0
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -907,11 +931,15 @@
         "NBC",
         "Tele"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CRY",
-        "awayAbbr": "ARS"
+        "awayAbbr": "ARS",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -1019,7 +1047,7 @@
         "DAZN CLE",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -1045,7 +1073,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIA",
@@ -1072,7 +1100,7 @@
         "NBA League Pass",
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NY",
@@ -1100,7 +1128,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ORL",
@@ -1128,7 +1156,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",
@@ -1155,7 +1183,7 @@
         "NBA League Pass",
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -1182,7 +1210,7 @@
         "NBA League Pass",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SA",
@@ -1843,7 +1871,9 @@
       "homeLabel": "Newcastle United",
       "awayLabel": "Nottingham Forest",
       "venue": "St. James' Park, Newcastle-upon-Tyne",
-      "tv": [],
+      "tv": [
+        "Peacock"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1867,7 +1897,9 @@
       "homeLabel": "Manchester United",
       "awayLabel": "Sunderland",
       "venue": "Old Trafford, Manchester",
-      "tv": [],
+      "tv": [
+        "Peacock"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1891,7 +1923,9 @@
       "homeLabel": "Fulham",
       "awayLabel": "Arsenal",
       "venue": "Craven Cottage, London",
-      "tv": [],
+      "tv": [
+        "Peacock"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1941,7 +1975,9 @@
       "homeLabel": "Ipswich Town",
       "awayLabel": "Chelsea",
       "venue": "Portman Road, Ipswich",
-      "tv": [],
+      "tv": [
+        "Peacock"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1965,7 +2001,10 @@
       "homeLabel": "Aston Villa",
       "awayLabel": "Liverpool",
       "venue": "Villa Park, Birmingham",
-      "tv": [],
+      "tv": [
+        "USA Net",
+        "Universo"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
