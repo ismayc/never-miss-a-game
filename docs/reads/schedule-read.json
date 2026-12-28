@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:10:32.553Z",
+  "generatedAt": "2026-12-28T04:57:15.222Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-27",
@@ -212,11 +212,11 @@
         "401910230",
         "401910242"
       ],
-      "nextGameUtc": "2026-12-28T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-27",
-      "nextGameLocal": "Sunday, Dec 27 at 6:00 PM",
-      "nextGameLabel": "Indiana Pacers at Denver Nuggets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-29T03:30:00.000Z",
+      "nextGameLocalDay": "2026-12-28",
+      "nextGameLocal": "Monday, Dec 28 at 8:30 PM",
+      "nextGameLabel": "Minnesota Timberwolves at Denver Nuggets",
+      "daysUntilNextGame": 1,
       "note": null
     },
     {
@@ -346,11 +346,11 @@
       "commitsScores": true,
       "counts": {
         "total": 272,
-        "final": 236,
-        "scheduled": 34,
+        "final": 238,
+        "scheduled": 33,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 2,
+        "pastUnresolved": 1,
         "inWindow": 13,
         "inWindowReal": 13,
         "inWindowFollowed": 2
@@ -359,10 +359,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-28T01:20:00.000Z",
-      "nextGameLocalDay": "2026-12-27",
-      "nextGameLabel": "Jacksonville Jaguars at Dallas Cowboys",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-29T01:15:00.000Z",
+      "nextGameLocalDay": "2026-12-28",
+      "nextGameLabel": "New York Giants at Detroit Lions",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -389,10 +389,10 @@
       "counts": {
         "total": 1231,
         "final": 466,
-        "scheduled": 757,
+        "scheduled": 753,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 8,
+        "pastUnresolved": 12,
         "inWindow": 56,
         "inWindowReal": 56,
         "inWindowFollowed": 8
@@ -401,10 +401,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-28T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-27",
-      "nextGameLabel": "Indiana Pacers at Denver Nuggets",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-29T00:30:00.000Z",
+      "nextGameLocalDay": "2026-12-28",
+      "nextGameLabel": "New Orleans Pelicans at Toronto Raptors",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -989,12 +989,16 @@
       "tv": [
         "Fox"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LV",
         "awayAbbr": "TEN",
-        "week": 16
+        "week": 16,
+        "score": [
+          16,
+          10
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -1016,12 +1020,16 @@
       "tv": [
         "CBS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "KC",
         "awayAbbr": "SF",
-        "week": 16
+        "week": 16,
+        "score": [
+          20,
+          9
+        ]
       },
       "localDay": "2026-12-27",
       "localWeekday": "Sunday, Dec 27",
@@ -1239,7 +1247,7 @@
         "NBA League Pass",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DEN",
@@ -1267,7 +1275,7 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DAL",
@@ -1295,7 +1303,7 @@
         "NBA League Pass",
         "DAZN MIN"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",
@@ -1322,7 +1330,7 @@
         "NBA League Pass",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAC",
@@ -1351,7 +1359,7 @@
         "Spectrum Sports Net +",
         "DAZN MEM"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAL",
