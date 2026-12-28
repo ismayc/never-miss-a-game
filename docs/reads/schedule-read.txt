@@ -1,18 +1,16 @@
 
 GAME-DAY CONCIERGE — schedule read
-Window Sunday, Dec 27 through Saturday, Jan 2 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-28T04:57:14.372Z
+Window Monday, Dec 28 through Sunday, Jan 3 (7 days) · times in America/Phoenix
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-28T12:10:23.101Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
-  🏀 WNBA                   Offseason      0 in window      next game in 131d (2027-05-07 local)
-  ⚽ Premier League         In season      21 in window     next game in 2d (2026-12-29 local)
+  🏀 WNBA                   Offseason      0 in window      next game in 130d (2027-05-07 local)
+  ⚽ Premier League         In season      20 in window     next game in 1d (2026-12-29 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
-  🏈 NFL                    In season      13 in window     next game in 1d (2026-12-28 local)
-      ⚠ 1 past matches with no committed result
+  🏈 NFL                    In season      16 in window     next game today
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      56 in window     next game in 1d (2026-12-28 local)
-      ⚠ 12 past matches with no committed result
+  🏀 NBA                    In season      52 in window     next game today
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -29,45 +27,19 @@ SOURCES
       · Copa América 2024, complete. Uniform -04:00 offset.
 
 FOLLOWED TEAMS
-  Minnesota Lynx           WNBA               0 in window    next in 132d, Saturday, May 8 at 5:00 PM local — Minnesota Lynx at Las Vegas Aces
-  New York Liberty         WNBA               0 in window    next in 131d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
-  Portland Fire            WNBA               0 in window    next in 131d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
-  Arizona Cardinals        NFL                1 in window    next in 7d, Sunday, Jan 3 at 2:05 PM local — Las Vegas Raiders at Arizona Cardinals
-  Seattle Seahawks         NFL                0 in window    next in 7d, Sunday, Jan 3 at 11:00 AM local — Seattle Seahawks at Carolina Panthers
-  San Francisco 49ers      NFL                1 in window    next in 7d, Sunday, Jan 3 at 2:25 PM local — Philadelphia Eagles at San Francisco 49ers
-  Los Angeles Rams         NFL                0 in window    next in 7d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
-  Manchester City          Premier League     1 in window    next in 2d, Tuesday, Dec 29 at 1:15 PM local — Manchester City at Everton
-  Liverpool                Premier League     2 in window    next in 3d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
-  Denver Nuggets           NBA                4 in window    next in 1d, Monday, Dec 28 at 8:30 PM local — Minnesota Timberwolves at Denver Nuggets
-  San Antonio Spurs        NBA                4 in window    next in 2d, Tuesday, Dec 29 at 6:00 PM local — San Antonio Spurs at Memphis Grizzlies
+  Minnesota Lynx           WNBA               0 in window    next in 131d, Saturday, May 8 at 5:00 PM local — Minnesota Lynx at Las Vegas Aces
+  New York Liberty         WNBA               0 in window    next in 130d, Friday, May 7 at 4:30 PM local — New York Liberty at Houston Comets
+  Portland Fire            WNBA               0 in window    next in 130d, Friday, May 7 at 7:00 PM local — Phoenix Mercury at Portland Fire
+  Arizona Cardinals        NFL                1 in window    next in 6d, Sunday, Jan 3 at 2:05 PM local — Las Vegas Raiders at Arizona Cardinals
+  Seattle Seahawks         NFL                1 in window    next in 6d, Sunday, Jan 3 at 11:00 AM local — Seattle Seahawks at Carolina Panthers
+  San Francisco 49ers      NFL                1 in window    next in 6d, Sunday, Jan 3 at 2:25 PM local — Philadelphia Eagles at San Francisco 49ers
+  Los Angeles Rams         NFL                1 in window    next in 6d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
+  Manchester City          Premier League     2 in window    next in 1d, Tuesday, Dec 29 at 1:15 PM local — Manchester City at Everton
+  Liverpool                Premier League     2 in window    next in 2d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
+  Denver Nuggets           NBA                4 in window    plays today
+  San Antonio Spurs        NBA                4 in window    next in 1d, Tuesday, Dec 29 at 6:00 PM local — San Antonio Spurs at Memphis Grizzlies
 
-IN WINDOW: 90 real games, 13 involving a followed team
-
-  Sunday, Dec 27
-    7:00 AM  ⚽ Chelsea at Coventry City                       · USA Net/Tele
-    9:30 AM  ⚽ Nottingham Forest at Manchester United         · USA Net/Tele
-    11:00 AM 🏈 Carolina Panthers at Pittsburgh Steelers       · Fox · Week 16
-    11:00 AM 🏈 Tampa Bay Buccaneers at Atlanta Falcons        · CBS · Week 16
-  ★ 11:00 AM 🏈 Arizona Cardinals at New Orleans Saints        · Fox · Week 16
-    11:00 AM 🏈 Cleveland Browns at Baltimore Ravens           · CBS · Week 16
-    11:00 AM 🏈 Los Angeles Chargers at Miami Dolphins         · Fox · Week 16
-    11:00 AM 🏈 New England Patriots at New York Jets          · CBS · Week 16
-    12:00 PM ⚽ Arsenal at Crystal Palace                      · NBC/Tele
-    1:30 PM  🏀 Oklahoma City Thunder at Houston Rockets       · NBA League Pass/KSBI
-    2:05 PM  🏈 Tennessee Titans at Las Vegas Raiders          · Fox · Week 16
-  ★ 2:25 PM  🏈 San Francisco 49ers at Kansas City Chiefs      · CBS · Week 16
-    4:00 PM  🏀 Washington Wizards at Cleveland Cavaliers      · NBA League Pass/DAZN CLE
-    4:00 PM  🏀 Charlotte Hornets at Miami Heat                · NBA League Pass
-    4:00 PM  🏀 Brooklyn Nets at New York Knicks               · NBA League Pass/DAZN (YES)
-    4:00 PM  🏀 Milwaukee Bucks at Orlando Magic               · NBA League Pass/MyMi
-    4:00 PM  🏀 Utah Jazz at Sacramento Kings                  · NBA League Pass/KJZZ-TV
-    5:00 PM  🏀 Portland Trail Blazers at Detroit Pistons      · NBA League Pass/BlazerVision
-  ★ 5:00 PM  🏀 Atlanta Hawks at San Antonio Spurs             · NBA League Pass/DAZN SAS
-  ★ 6:00 PM  🏀 Indiana Pacers at Denver Nuggets               · NBA League Pass/DAZN IND
-    6:20 PM  🏈 Jacksonville Jaguars at Dallas Cowboys         · NBC · Week 16
-    6:30 PM  🏀 Minnesota Timberwolves at Golden State Warriors · NBA League Pass/DAZN MIN
-    7:00 PM  🏀 Philadelphia 76ers at LA Clippers              · NBA League Pass/ClipperVision
-    7:00 PM  🏀 Memphis Grizzlies at Los Angeles Lakers        · NBA TV/Spectrum Sports Net
+IN WINDOW: 88 real games, 16 involving a followed team
 
   Monday, Dec 28
     5:30 PM  🏀 New Orleans Pelicans at Toronto Raptors        · NBA League Pass/GCSEN
@@ -146,4 +118,28 @@ IN WINDOW: 90 real games, 13 involving a followed team
     6:30 PM  🏀 Brooklyn Nets at Golden State Warriors         · NBA League Pass/DAZN (YES)
     7:00 PM  🏀 Sacramento Kings at Phoenix Suns               · NBA League Pass/Suns Live
     8:00 PM  🏀 Boston Celtics at Portland Trail Blazers       · NBA TV/KUNP 16
+
+  Sunday, Jan 3
+    7:00 AM  ⚽ Newcastle United at Chelsea                   
+  ★ 9:30 AM  ⚽ Tottenham Hotspur at Manchester City          
+  ★ 11:00 AM 🏈 Los Angeles Rams at Tampa Bay Buccaneers       · Fox · Week 17
+    11:00 AM 🏈 Buffalo Bills at Miami Dolphins                · CBS · Week 17
+    11:00 AM 🏈 Indianapolis Colts at Cleveland Browns         · Fox · Week 17
+    11:00 AM 🏈 Minnesota Vikings at New York Jets             · CBS · Week 17
+    11:00 AM 🏈 New Orleans Saints at Atlanta Falcons          · Fox · Week 17
+    11:00 AM 🏈 New York Giants at Dallas Cowboys              · Fox · Week 17
+    11:00 AM 🏈 Pittsburgh Steelers at Tennessee Titans        · CBS · Week 17
+  ★ 11:00 AM 🏈 Seattle Seahawks at Carolina Panthers          · CBS · Week 17
+  ★ 2:05 PM  🏈 Las Vegas Raiders at Arizona Cardinals         · CBS · Week 17
+    2:25 PM  🏈 Detroit Lions at Chicago Bears                 · Fox · Week 17
+  ★ 2:25 PM  🏈 Philadelphia Eagles at San Francisco 49ers     · Fox · Week 17
+  ★ 3:00 PM  🏀 Detroit Pistons at Denver Nuggets              · NBA League Pass
+    3:30 PM  🏀 Charlotte Hornets at Milwaukee Bucks           · NBA League Pass/MyMi
+    4:00 PM  🏀 Memphis Grizzlies at Orlando Magic             · NBA League Pass/DAZN MEM
+    5:00 PM  🏀 Los Angeles Lakers at Toronto Raptors          · NBA League Pass/Spectrum Sports Net
+    5:00 PM  🏀 LA Clippers at Washington Wizards              · NBA League Pass/ClipperVision
+    5:00 PM  🏀 Cleveland Cavaliers at Houston Rockets         · NBA League Pass/DAZN CLE
+  ★ 5:00 PM  🏀 San Antonio Spurs at Minnesota Timberwolves    · NBA TV/DAZN MIN
+    6:00 PM  🏀 Sacramento Kings at Oklahoma City Thunder      · NBA League Pass/KSBI
+    6:20 PM  🏈 Denver Broncos at New England Patriots         · NBC · Week 17
 
