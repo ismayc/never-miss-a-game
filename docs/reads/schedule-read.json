@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:10:22.029Z",
+  "generatedAt": "2026-12-29T20:34:49.862Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-29",
@@ -175,11 +175,11 @@
         "401879192",
         "401879180"
       ],
-      "nextGameUtc": "2026-12-29T20:15:00.000Z",
-      "nextGameLocalDay": "2026-12-29",
-      "nextGameLocal": "Tuesday, Dec 29 at 1:15 PM",
-      "nextGameLabel": "Manchester City at Everton",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-03T16:30:00.000Z",
+      "nextGameLocalDay": "2027-01-03",
+      "nextGameLocal": "Sunday, Jan 3 at 9:30 AM",
+      "nextGameLabel": "Tottenham Hotspur at Manchester City",
+      "daysUntilNextGame": 5,
       "note": null
     },
     {
@@ -309,10 +309,10 @@
       "counts": {
         "total": 380,
         "final": 170,
-        "scheduled": 210,
+        "scheduled": 207,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 20,
         "inWindowReal": 20,
         "inWindowFollowed": 4
@@ -321,10 +321,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-29T19:30:00.000Z",
-      "nextGameLocalDay": "2026-12-29",
-      "nextGameLabel": "Brighton & Hove Albion at Tottenham Hotspur",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-30T19:30:00.000Z",
+      "nextGameLocalDay": "2026-12-30",
+      "nextGameLabel": "Brentford at Coventry City",
+      "daysUntilNextGame": 1,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -684,7 +684,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
@@ -710,7 +710,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HUL",
@@ -737,7 +737,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",

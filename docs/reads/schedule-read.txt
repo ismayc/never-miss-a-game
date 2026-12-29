@@ -1,12 +1,13 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Tuesday, Dec 29 through Monday, Jan 4 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-29T18:10:21.586Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-29T20:34:49.421Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 129d (2027-05-07 local)
-  ⚽ Premier League         In season      20 in window     next game today
+  ⚽ Premier League         In season      20 in window     next game in 1d (2026-12-30 local)
+      ⚠ 3 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      16 in window     next game in 2d (2026-12-31 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
@@ -34,7 +35,7 @@ FOLLOWED TEAMS
   Seattle Seahawks         NFL                1 in window    next in 5d, Sunday, Jan 3 at 11:00 AM local — Seattle Seahawks at Carolina Panthers
   San Francisco 49ers      NFL                1 in window    next in 5d, Sunday, Jan 3 at 2:25 PM local — Philadelphia Eagles at San Francisco 49ers
   Los Angeles Rams         NFL                1 in window    next in 5d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
-  Manchester City          Premier League     2 in window    plays today
+  Manchester City          Premier League     2 in window    next in 5d, Sunday, Jan 3 at 9:30 AM local — Tottenham Hotspur at Manchester City
   Liverpool                Premier League     2 in window    next in 1d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
   Denver Nuggets           NBA                3 in window    next in 2d, Thursday, Dec 31 at 2:00 PM local — Denver Nuggets at Minnesota Timberwolves
   San Antonio Spurs        NBA                4 in window    plays today
