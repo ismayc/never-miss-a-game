@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Monday, Dec 28 through Sunday, Jan 3 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-29T01:30:50.493Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-29T06:10:20.595Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -11,8 +11,8 @@ SOURCES
   🏈 NFL                    In season      16 in window     next game in 3d (2026-12-31 local)
       ⚠ 1 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
-  🏀 NBA                    In season      52 in window     next game today
-      ⚠ 2 past matches with no committed result
+  🏀 NBA                    In season      52 in window     next game in 1d (2026-12-29 local)
+      ⚠ 4 past matches with no committed result
   🏀 Men's March Madness    Offseason      0 in window      no upcoming games in committed data
   🏀 Women's March Madness  Offseason      0 in window      no upcoming games in committed data
   ⚽ World Cup              Offseason      0 in window      no upcoming games in committed data
@@ -38,7 +38,7 @@ FOLLOWED TEAMS
   Los Angeles Rams         NFL                1 in window    next in 6d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
   Manchester City          Premier League     2 in window    next in 1d, Tuesday, Dec 29 at 1:15 PM local — Manchester City at Everton
   Liverpool                Premier League     2 in window    next in 2d, Wednesday, Dec 30 at 1:15 PM local — Liverpool at Aston Villa
-  Denver Nuggets           NBA                4 in window    plays today
+  Denver Nuggets           NBA                4 in window    next in 3d, Thursday, Dec 31 at 2:00 PM local — Denver Nuggets at Minnesota Timberwolves
   San Antonio Spurs        NBA                4 in window    next in 1d, Tuesday, Dec 29 at 6:00 PM local — San Antonio Spurs at Memphis Grizzlies
 
 IN WINDOW: 88 real games, 16 involving a followed team
@@ -94,10 +94,10 @@ IN WINDOW: 88 real games, 16 involving a followed team
   Friday, Jan 1
     1:00 PM  ⚽ Everton at Leeds United                       
   ★ 3:00 PM  🏀 San Antonio Spurs at Washington Wizards        · NBA TV/DAZN SAS
-    5:30 PM  🏀 Orlando Magic at Detroit Pistons               · NBA TV
+    5:30 PM  🏀 Orlando Magic at Detroit Pistons              
     5:30 PM  🏀 LA Clippers at Toronto Raptors                 · NBA League Pass/ClipperVision
     6:00 PM  🏀 Philadelphia 76ers at Milwaukee Bucks          · NBA League Pass/MyMi
-    6:30 PM  🏀 Dallas Mavericks at Houston Rockets            · NBA League Pass/KFAA-TV
+    6:30 PM  🏀 Dallas Mavericks at Houston Rockets            · NBA TV/NBA League Pass
     7:30 PM  🏀 Boston Celtics at Utah Jazz                    · NBA League Pass/KJZZ-TV
 
   Saturday, Jan 2
