@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:10:22.055Z",
+  "generatedAt": "2026-12-30T20:00:00.496Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-30",
@@ -309,10 +309,10 @@
       "counts": {
         "total": 380,
         "final": 173,
-        "scheduled": 207,
+        "scheduled": 202,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 5,
         "inWindow": 22,
         "inWindowReal": 22,
         "inWindowFollowed": 4
@@ -321,9 +321,9 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-30T19:30:00.000Z",
+      "nextGameUtc": "2026-12-30T20:15:00.000Z",
       "nextGameLocalDay": "2026-12-30",
-      "nextGameLabel": "Brentford at Coventry City",
+      "nextGameLabel": "Chelsea at Ipswich Town",
       "daysUntilNextGame": 0,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
@@ -684,7 +684,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "COV",
@@ -710,7 +710,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NEW",
@@ -736,7 +736,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MAN",
@@ -762,7 +762,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "FUL",
@@ -788,7 +788,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CRY",
