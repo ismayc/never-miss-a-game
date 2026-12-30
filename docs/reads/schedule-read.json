@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:10:19.169Z",
+  "generatedAt": "2026-12-30T05:07:55.923Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-29",
@@ -238,11 +238,11 @@
         "401910235",
         "401910257"
       ],
-      "nextGameUtc": "2026-12-30T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-29",
-      "nextGameLocal": "Tuesday, Dec 29 at 6:00 PM",
-      "nextGameLabel": "San Antonio Spurs at Memphis Grizzlies",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-31T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-31",
+      "nextGameLocal": "Thursday, Dec 31 at 11:00 AM",
+      "nextGameLabel": "San Antonio Spurs at Charlotte Hornets",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1231,
         "final": 482,
-        "scheduled": 746,
+        "scheduled": 740,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 9,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -405,10 +405,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-30T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-29",
-      "nextGameLabel": "Miami Heat at Dallas Mavericks",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-31T00:00:00.000Z",
+      "nextGameLocalDay": "2026-12-30",
+      "nextGameLabel": "New Orleans Pelicans at Detroit Pistons",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -857,7 +857,7 @@
       "tv": [
         "NBC"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DAL",
@@ -885,7 +885,7 @@
         "DAZN MEM",
         "DAZN SAS"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MEM",
@@ -917,7 +917,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "OKC",
@@ -946,7 +946,7 @@
         "DAZN (YES)",
         "BlazerVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "POR",
@@ -972,7 +972,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",
@@ -1000,7 +1000,7 @@
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LAL",
