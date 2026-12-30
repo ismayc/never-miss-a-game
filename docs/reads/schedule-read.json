@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:34:49.862Z",
+  "generatedAt": "2026-12-30T00:10:19.169Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-29",
@@ -308,11 +308,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 170,
+        "final": 173,
         "scheduled": 207,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 3,
+        "pastUnresolved": 0,
         "inWindow": 20,
         "inWindowReal": 20,
         "inWindowFollowed": 4
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1231,
         "final": 482,
-        "scheduled": 749,
+        "scheduled": 746,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 3,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -405,9 +405,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-30T00:00:00.000Z",
+      "nextGameUtc": "2026-12-30T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-29",
-      "nextGameLabel": "Chicago Bulls at Atlanta Hawks",
+      "nextGameLabel": "Miami Heat at Dallas Mavericks",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -684,11 +684,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOT",
-        "awayAbbr": "BHA"
+        "awayAbbr": "BHA",
+        "score": [
+          1,
+          1
+        ]
       },
       "localDay": "2026-12-29",
       "localWeekday": "Tuesday, Dec 29",
@@ -710,11 +714,15 @@
       "tv": [
         "Peacock"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HUL",
-        "awayAbbr": "LEE"
+        "awayAbbr": "LEE",
+        "score": [
+          0,
+          5
+        ]
       },
       "localDay": "2026-12-29",
       "localWeekday": "Tuesday, Dec 29",
@@ -737,11 +745,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "EVE",
-        "awayAbbr": "MNC"
+        "awayAbbr": "MNC",
+        "score": [
+          0,
+          0
+        ]
       },
       "localDay": "2026-12-29",
       "localWeekday": "Tuesday, Dec 29",
@@ -765,7 +777,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -791,7 +803,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
@@ -819,7 +831,7 @@
         "ClipperVision",
         "DAZN IND"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
