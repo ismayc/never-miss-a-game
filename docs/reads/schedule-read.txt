@@ -1,13 +1,13 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Wednesday, Dec 30 through Tuesday, Jan 5 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-30T19:59:59.812Z
+Sources 10/10 readable · hub tooling: reused · generated 2026-12-30T23:18:03.285Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
   🏀 WNBA                   Offseason      0 in window      next game in 128d (2027-05-07 local)
-  ⚽ Premier League         In season      22 in window     next game today
-      ⚠ 5 past matches with no committed result
+  ⚽ Premier League         In season      22 in window     next game in 2d (2027-01-01 local)
+      ⚠ 7 past matches with no committed result
       · Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC).
   🏈 NFL                    In season      16 in window     next game in 1d (2026-12-31 local)
       · Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC).
@@ -36,7 +36,7 @@ FOLLOWED TEAMS
   San Francisco 49ers      NFL                1 in window    next in 4d, Sunday, Jan 3 at 2:25 PM local — Philadelphia Eagles at San Francisco 49ers
   Los Angeles Rams         NFL                1 in window    next in 4d, Sunday, Jan 3 at 11:00 AM local — Los Angeles Rams at Tampa Bay Buccaneers
   Manchester City          Premier League     1 in window    next in 4d, Sunday, Jan 3 at 9:30 AM local — Tottenham Hotspur at Manchester City
-  Liverpool                Premier League     3 in window    plays today
+  Liverpool                Premier League     3 in window    next in 3d, Saturday, Jan 2 at 8:00 AM local — Coventry City at Liverpool
   Denver Nuggets           NBA                4 in window    next in 1d, Thursday, Dec 31 at 2:00 PM local — Denver Nuggets at Minnesota Timberwolves
   San Antonio Spurs        NBA                3 in window    next in 1d, Thursday, Dec 31 at 11:00 AM local — San Antonio Spurs at Charlotte Hornets
 

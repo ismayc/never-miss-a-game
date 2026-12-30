@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:00:00.496Z",
+  "generatedAt": "2026-12-30T23:18:03.883Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-30",
@@ -195,11 +195,11 @@
         "401879181",
         "401878727"
       ],
-      "nextGameUtc": "2026-12-30T20:15:00.000Z",
-      "nextGameLocalDay": "2026-12-30",
-      "nextGameLocal": "Wednesday, Dec 30 at 1:15 PM",
-      "nextGameLabel": "Liverpool at Aston Villa",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-02T15:00:00.000Z",
+      "nextGameLocalDay": "2027-01-02",
+      "nextGameLocal": "Saturday, Jan 2 at 8:00 AM",
+      "nextGameLabel": "Coventry City at Liverpool",
+      "daysUntilNextGame": 3,
       "note": null
     },
     {
@@ -309,10 +309,10 @@
       "counts": {
         "total": 380,
         "final": 173,
-        "scheduled": 202,
+        "scheduled": 200,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 5,
+        "pastUnresolved": 7,
         "inWindow": 22,
         "inWindowReal": 22,
         "inWindowFollowed": 4
@@ -321,10 +321,10 @@
         "first": "2026-08-21T19:00:00.000Z",
         "last": "2027-05-30T15:00:00.000Z"
       },
-      "nextGameUtc": "2026-12-30T20:15:00.000Z",
-      "nextGameLocalDay": "2026-12-30",
-      "nextGameLabel": "Chelsea at Ipswich Town",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-01T20:00:00.000Z",
+      "nextGameLocalDay": "2027-01-01",
+      "nextGameLabel": "Everton at Leeds United",
+      "daysUntilNextGame": 2,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (06:15 and 18:15 UTC)."
       ]
@@ -814,7 +814,7 @@
       "tv": [
         "Peacock"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IPS",
@@ -841,7 +841,7 @@
         "USA Net",
         "Universo"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "AVL",
