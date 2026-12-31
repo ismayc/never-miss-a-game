@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:21:25.230Z",
+  "generatedAt": "2026-12-31T23:11:35.900Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-31",
@@ -217,11 +217,11 @@
         "401910251",
         "401910272"
       ],
-      "nextGameUtc": "2026-12-31T21:00:00.000Z",
-      "nextGameLocalDay": "2026-12-31",
-      "nextGameLocal": "Thursday, Dec 31 at 2:00 PM",
-      "nextGameLabel": "Denver Nuggets at Minnesota Timberwolves",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-02T22:00:00.000Z",
+      "nextGameLocalDay": "2027-01-02",
+      "nextGameLocal": "Saturday, Jan 2 at 3:00 PM",
+      "nextGameLabel": "New York Knicks at Denver Nuggets",
+      "daysUntilNextGame": 2,
       "note": null
     },
     {
@@ -394,10 +394,10 @@
       "counts": {
         "total": 1231,
         "final": 497,
-        "scheduled": 730,
+        "scheduled": 728,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 4,
+        "pastUnresolved": 6,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,9 +406,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-31T21:00:00.000Z",
+      "nextGameUtc": "2027-01-01T01:00:00.000Z",
       "nextGameLocalDay": "2026-12-31",
-      "nextGameLabel": "Denver Nuggets at Minnesota Timberwolves",
+      "nextGameLabel": "Los Angeles Lakers at New Orleans Pelicans",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -796,7 +796,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
@@ -825,7 +825,7 @@
         "NBA League Pass",
         "DAZN (YES)"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "SAC",
