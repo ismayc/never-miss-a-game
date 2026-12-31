@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:10:21.327Z",
+  "generatedAt": "2026-12-31T20:21:25.230Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-31",
@@ -394,10 +394,10 @@
       "counts": {
         "total": 1231,
         "final": 497,
-        "scheduled": 733,
+        "scheduled": 730,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 4,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,9 +406,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-31T20:00:00.000Z",
+      "nextGameUtc": "2026-12-31T21:00:00.000Z",
       "nextGameLocalDay": "2026-12-31",
-      "nextGameLabel": "Milwaukee Bucks at Atlanta Hawks",
+      "nextGameLabel": "Denver Nuggets at Minnesota Timberwolves",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -716,7 +716,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
@@ -744,7 +744,7 @@
         "DAZN CLE",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
@@ -770,7 +770,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
