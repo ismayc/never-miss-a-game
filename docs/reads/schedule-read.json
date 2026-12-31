@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:10:25.216Z",
+  "generatedAt": "2026-12-31T05:11:55.447Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-30",
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1231,
         "final": 491,
-        "scheduled": 739,
+        "scheduled": 734,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 6,
         "inWindow": 54,
         "inWindowReal": 54,
         "inWindowFollowed": 7
@@ -405,10 +405,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2026-12-31T00:30:00.000Z",
-      "nextGameLocalDay": "2026-12-30",
-      "nextGameLabel": "Washington Wizards at Toronto Raptors",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2026-12-31T18:00:00.000Z",
+      "nextGameLocalDay": "2026-12-31",
+      "nextGameLabel": "San Antonio Spurs at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -926,7 +926,7 @@
         "NBA TV",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -952,7 +952,7 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHI",
@@ -980,7 +980,7 @@
         "Suns Live",
         "Arizona's Family 3TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHX",
@@ -1008,7 +1008,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
@@ -1034,7 +1034,7 @@
       "tv": [
         "NBA TV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "GS",
