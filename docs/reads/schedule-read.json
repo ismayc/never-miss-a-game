@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:11:35.900Z",
+  "generatedAt": "2027-01-01T00:10:24.531Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-31",
@@ -1315,7 +1315,9 @@
       "awayLabel": "Aston Villa",
       "venue": "Vitality Stadium, Bournemouth",
       "tv": [
-        "NBC"
+        "NBC",
+        "Peacock",
+        "Universo"
       ],
       "status": "scheduled",
       "seasonType": "regular",
@@ -1673,7 +1675,10 @@
       "homeLabel": "Chelsea",
       "awayLabel": "Newcastle United",
       "venue": "Stamford Bridge, London",
-      "tv": [],
+      "tv": [
+        "USA Net",
+        "Universo"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {
@@ -1697,7 +1702,9 @@
       "homeLabel": "Manchester City",
       "awayLabel": "Tottenham Hotspur",
       "venue": "Etihad Stadium, Manchester",
-      "tv": [],
+      "tv": [
+        "Peacock"
+      ],
       "status": "scheduled",
       "seasonType": "regular",
       "extra": {

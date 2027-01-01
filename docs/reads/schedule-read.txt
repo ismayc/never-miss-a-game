@@ -1,7 +1,7 @@
 
 GAME-DAY CONCIERGE — schedule read
 Window Thursday, Dec 31 through Wednesday, Jan 6 (7 days) · times in America/Phoenix
-Sources 10/10 readable · hub tooling: reused · generated 2026-12-31T23:11:35.459Z
+Sources 10/10 readable · hub tooling: reused · generated 2027-01-01T00:10:23.817Z
 Following 11: Minnesota Lynx, New York Liberty, Portland Fire, Arizona Cardinals, Seattle Seahawks, San Francisco 49ers, Los Angeles Rams, Manchester City, Liverpool, Denver Nuggets, San Antonio Spurs
 
 SOURCES
@@ -70,7 +70,7 @@ IN WINDOW: 88 real games, 16 involving a followed team
   ★ 8:00 AM  ⚽ Coventry City at Liverpool                     · USA Net/Tele
     8:00 AM  ⚽ Crystal Palace at Brentford                    · Peacock
     8:00 AM  ⚽ Ipswich Town at Arsenal                        · Peacock
-    10:30 AM ⚽ Aston Villa at AFC Bournemouth                 · NBC
+    10:30 AM ⚽ Aston Villa at AFC Bournemouth                 · NBC/Peacock
     11:00 AM 🏀 Cleveland Cavaliers at Charlotte Hornets       · NBA League Pass
     2:30 PM  🏈 Washington Commanders at Jacksonville Jaguars  · NBC · Week 17
   ★ 3:00 PM  🏀 New York Knicks at Denver Nuggets              · NBA TV
@@ -85,8 +85,8 @@ IN WINDOW: 88 real games, 16 involving a followed team
     8:00 PM  🏀 Boston Celtics at Portland Trail Blazers       · NBA TV/KUNP 16
 
   Sunday, Jan 3
-    7:00 AM  ⚽ Newcastle United at Chelsea                   
-  ★ 9:30 AM  ⚽ Tottenham Hotspur at Manchester City          
+    7:00 AM  ⚽ Newcastle United at Chelsea                    · USA Net/Universo
+  ★ 9:30 AM  ⚽ Tottenham Hotspur at Manchester City           · Peacock
   ★ 11:00 AM 🏈 Los Angeles Rams at Tampa Bay Buccaneers       · Fox · Week 17
     11:00 AM 🏈 Buffalo Bills at Miami Dolphins                · CBS · Week 17
     11:00 AM 🏈 Indianapolis Colts at Cleveland Browns         · Fox · Week 17
