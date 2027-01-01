@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:10:24.531Z",
+  "generatedAt": "2027-01-01T05:35:36.263Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2026-12-31",
@@ -352,10 +352,10 @@
       "counts": {
         "total": 272,
         "final": 240,
-        "scheduled": 32,
+        "scheduled": 31,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 16,
         "inWindowReal": 16,
         "inWindowFollowed": 4
@@ -364,10 +364,10 @@
         "first": "2026-09-10T00:20:00.000Z",
         "last": "2027-01-10T05:00:00.000Z"
       },
-      "nextGameUtc": "2027-01-01T01:15:00.000Z",
-      "nextGameLocalDay": "2026-12-31",
-      "nextGameLabel": "Baltimore Ravens at Cincinnati Bengals",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-02T21:30:00.000Z",
+      "nextGameLocalDay": "2027-01-02",
+      "nextGameLabel": "Washington Commanders at Jacksonville Jaguars",
+      "daysUntilNextGame": 2,
       "notes": [
         "Scores are committed by the repo's own ESPN refresh, twice a day (09:15 and 19:15 UTC)."
       ]
@@ -393,11 +393,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 497,
-        "scheduled": 728,
+        "final": 502,
+        "scheduled": 725,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 6,
+        "pastUnresolved": 4,
         "inWindow": 53,
         "inWindowReal": 53,
         "inWindowFollowed": 8
@@ -406,10 +406,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2027-01-01T01:00:00.000Z",
-      "nextGameLocalDay": "2026-12-31",
-      "nextGameLabel": "Los Angeles Lakers at New Orleans Pelicans",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-01T22:00:00.000Z",
+      "nextGameLocalDay": "2027-01-01",
+      "nextGameLabel": "San Antonio Spurs at Washington Wizards",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -686,11 +686,15 @@
         "NBA TV",
         "DAZN SAS"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CHA",
-        "awayAbbr": "SA"
+        "awayAbbr": "SA",
+        "score": [
+          93,
+          115
+        ]
       },
       "localDay": "2026-12-31",
       "localWeekday": "Thursday, Dec 31",
@@ -716,11 +720,15 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "ATL",
-        "awayAbbr": "MIL"
+        "awayAbbr": "MIL",
+        "score": [
+          128,
+          111
+        ]
       },
       "localDay": "2026-12-31",
       "localWeekday": "Thursday, Dec 31",
@@ -744,11 +752,15 @@
         "DAZN CLE",
         "ClipperVision"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CLE",
-        "awayAbbr": "LAC"
+        "awayAbbr": "LAC",
+        "score": [
+          135,
+          123
+        ]
       },
       "localDay": "2026-12-31",
       "localWeekday": "Thursday, Dec 31",
@@ -770,11 +782,15 @@
       "tv": [
         "NBA League Pass"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "IND",
-        "awayAbbr": "ORL"
+        "awayAbbr": "ORL",
+        "score": [
+          110,
+          135
+        ]
       },
       "localDay": "2026-12-31",
       "localWeekday": "Thursday, Dec 31",
@@ -796,11 +812,15 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIN",
-        "awayAbbr": "DEN"
+        "awayAbbr": "DEN",
+        "score": [
+          114,
+          123
+        ]
       },
       "localDay": "2026-12-31",
       "localWeekday": "Thursday, Dec 31",
@@ -855,7 +875,7 @@
         "GCSEN",
         "Pelicans.com"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "NO",
@@ -883,7 +903,7 @@
         "KSBI",
         "Thunder App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "OKC",
@@ -909,7 +929,7 @@
       "tv": [
         "Prime Video"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "CIN",
@@ -938,7 +958,7 @@
         "Arizona's Family 3TV",
         "Suns Live"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "PHX",
