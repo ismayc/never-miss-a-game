@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:38:25.532Z",
+  "generatedAt": "2027-01-01T23:17:22.871Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2027-01-01",
@@ -238,11 +238,11 @@
         "401910257",
         "401910277"
       ],
-      "nextGameUtc": "2027-01-01T22:00:00.000Z",
-      "nextGameLocalDay": "2027-01-01",
-      "nextGameLocal": "Friday, Jan 1 at 3:00 PM",
-      "nextGameLabel": "San Antonio Spurs at Washington Wizards",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-04T00:00:00.000Z",
+      "nextGameLocalDay": "2027-01-03",
+      "nextGameLocal": "Sunday, Jan 3 at 5:00 PM",
+      "nextGameLabel": "San Antonio Spurs at Minnesota Timberwolves",
+      "daysUntilNextGame": 2,
       "note": null
     }
   ],
@@ -393,10 +393,10 @@
       "counts": {
         "total": 1231,
         "final": 506,
-        "scheduled": 725,
+        "scheduled": 724,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 0,
+        "pastUnresolved": 1,
         "inWindow": 56,
         "inWindowReal": 56,
         "inWindowFollowed": 7
@@ -405,9 +405,9 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2027-01-01T22:00:00.000Z",
+      "nextGameUtc": "2027-01-02T00:30:00.000Z",
       "nextGameLocalDay": "2027-01-01",
-      "nextGameLabel": "San Antonio Spurs at Washington Wizards",
+      "nextGameLabel": "Orlando Magic at Detroit Pistons",
       "daysUntilNextGame": 0,
       "notes": []
     },
@@ -713,7 +713,7 @@
         "DAZN SAS",
         "MNMT"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
