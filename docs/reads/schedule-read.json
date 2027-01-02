@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:10:19.943Z",
+  "generatedAt": "2027-01-02T04:59:34.324Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2027-01-01",
@@ -392,11 +392,11 @@
       "commitsScores": true,
       "counts": {
         "total": 1231,
-        "final": 506,
-        "scheduled": 724,
+        "final": 507,
+        "scheduled": 719,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 5,
         "inWindow": 56,
         "inWindowReal": 56,
         "inWindowFollowed": 7
@@ -405,10 +405,10 @@
         "first": "2026-10-20T19:00:00.000Z",
         "last": "2027-04-12T00:30:00.000Z"
       },
-      "nextGameUtc": "2027-01-02T00:30:00.000Z",
-      "nextGameLocalDay": "2027-01-01",
-      "nextGameLabel": "Orlando Magic at Detroit Pistons",
-      "daysUntilNextGame": 0,
+      "nextGameUtc": "2027-01-02T18:00:00.000Z",
+      "nextGameLocalDay": "2027-01-02",
+      "nextGameLabel": "Cleveland Cavaliers at Charlotte Hornets",
+      "daysUntilNextGame": 1,
       "notes": []
     },
     {
@@ -717,11 +717,15 @@
         "DAZN SAS",
         "MNMT"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "WSH",
-        "awayAbbr": "SA"
+        "awayAbbr": "SA",
+        "score": [
+          101,
+          120
+        ]
       },
       "localDay": "2027-01-01",
       "localWeekday": "Friday, Jan 1",
@@ -743,7 +747,7 @@
       "awayLabel": "Orlando Magic",
       "venue": "Little Caesars Arena, Detroit",
       "tv": [],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "DET",
@@ -770,7 +774,7 @@
         "NBA League Pass",
         "ClipperVision"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "TOR",
@@ -798,7 +802,7 @@
         "MyMi",
         "Bucks App"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "MIL",
@@ -827,7 +831,7 @@
         "KFAA-TV",
         "MavsTV"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "HOU",
@@ -855,7 +859,7 @@
         "KJZZ-TV",
         "Jazz+"
       ],
-      "status": "scheduled",
+      "status": "past-unresolved",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "UTAH",
