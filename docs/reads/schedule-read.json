@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:17:22.871Z",
+  "generatedAt": "2027-01-02T00:10:19.943Z",
   "tz": "America/Phoenix",
   "window": {
     "from": "2027-01-01",
@@ -308,11 +308,11 @@
       "commitsScores": true,
       "counts": {
         "total": 380,
-        "final": 180,
+        "final": 181,
         "scheduled": 199,
         "placeholder": 0,
         "postponed": 0,
-        "pastUnresolved": 1,
+        "pastUnresolved": 0,
         "inWindow": 20,
         "inWindowReal": 20,
         "inWindowFollowed": 4
@@ -685,11 +685,15 @@
         "USA Net",
         "Universo"
       ],
-      "status": "past-unresolved",
+      "status": "final",
       "seasonType": "regular",
       "extra": {
         "homeAbbr": "LEE",
-        "awayAbbr": "EVE"
+        "awayAbbr": "EVE",
+        "score": [
+          3,
+          1
+        ]
       },
       "localDay": "2027-01-01",
       "localWeekday": "Friday, Jan 1",
@@ -1423,7 +1427,7 @@
       "awayLabel": "Tottenham Hotspur",
       "venue": "Etihad Stadium, Manchester",
       "tv": [
-        "Peacock"
+        "USA Net"
       ],
       "status": "scheduled",
       "seasonType": "regular",
